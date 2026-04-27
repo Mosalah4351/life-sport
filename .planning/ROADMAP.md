@@ -1,8 +1,8 @@
-# Roadmap: Life Sport 2
+# Roadmap: Life Sport
 
 ## Overview
 
-Life Sport 2 digitizes a physical therapy clinic's daily operations — from patient registration through check-in, clinical alerting, and billing. The journey starts with a secure, bilingual foundation (auth + RTL + security), builds the data core (patients + companies + balance), enables the primary workflow (check-in with atomic balance decrement), layers clinical features and real-time alerts on top, adds automated absence detection, surfaces aggregation views (dashboard + portal), and finishes with non-functional hardening (performance, reliability, test coverage). Each phase delivers a verifiable capability that the next phase depends on.
+Life Sport digitizes a physical therapy clinic's daily operations — from patient registration through check-in, clinical alerting, and billing. The journey starts with a secure, bilingual foundation (auth + RTL + security), builds the data core (patients + companies + balance), enables the primary workflow (check-in with atomic balance decrement), layers clinical features and real-time alerts on top, adds automated absence detection, surfaces aggregation views (dashboard + portal), and finishes with non-functional hardening (performance, reliability, test coverage). Each phase delivers a verifiable capability that the next phase depends on.
 
 ## Phases
 
@@ -12,7 +12,7 @@ Life Sport 2 digitizes a physical therapy clinic's daily operations — from pat
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Auth & Security Foundation** - Phone-based JWT auth, RBAC, security middleware chain
+- [x] **Phase 1: Auth & Security Foundation** - Phone-based JWT auth, RBAC, security middleware chain (completed 2026-04-27)
 - [ ] **Phase 2: Bilingual Infrastructure** - RTL/LTR i18n, responsive layout, accessibility baseline
 - [ ] **Phase 3: Patient & Company Data** - Patient registration, QR codes, company contracts, session balance, self-pay pricing
 - [ ] **Phase 4: Check-in & Attendance** - QR scan, manual check-in, atomic balance decrement, session limits, offline queue
@@ -143,7 +143,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Auth & Security Foundation | 0/? | Not started | - |
+| 1. Auth & Security Foundation | 5/5 | Complete   | 2026-04-27 |
 | 2. Bilingual Infrastructure | 0/? | Not started | - |
 | 3. Patient & Company Data | 0/? | Not started | - |
 | 4. Check-in & Attendance | 0/? | Not started | - |
