@@ -62,6 +62,31 @@
     "selectContract": "اختر العقد",
     "back": "رجوع"
   },
+  "companies": {
+    "title": "الشركات",
+    "addCompany": "إضافة شركة",
+    "addContract": "إضافة عقد",
+    "noCompanies": "لا توجد شركات مسجلة",
+    "fields": {
+      "name": "اسم الشركة",
+      "contactPerson": "مسؤول التواصل",
+      "packageSize": "حجم الباقة (جلسات)",
+      "pricePerSession": "سعر الجلسة (ج.م)"
+    },
+    "contractCount": "عقد",
+    "sessions": "جلسة",
+    "confirmDeactivate": "إلغاء تفعيل العقد"
+  },
+  "balance": {
+    "title": "الرصيد",
+    "addSessions": "إضافة جلسات",
+    "amount": "عدد الجلسات",
+    "addMode": "إضافة فوق الرصيد الحالي",
+    "resetMode": "إعادة تعيين للإجمالي الجديد",
+    "confirm": "تأكيد",
+    "cancel": "إلغاء",
+    "print": "طباعة"
+  },
   "language": {
     "toggle": "English",
     "current": "العربية"

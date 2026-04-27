@@ -5,6 +5,8 @@ import LoginPage from './pages/auth/LoginPage';
 import LanguageToggle from './components/atoms/LanguageToggle';
 import PatientsListPage from './pages/patients/PatientsListPage';
 import PatientRegistrationPage from './pages/patients/PatientRegistrationPage';
+import PatientProfilePage from './pages/patients/PatientProfilePage';
+import CompaniesPage from './pages/companies/CompaniesPage';
 
 function ProtectedRoute({ children }) {
   const { isAuthenticated } = useAuth();
@@ -28,6 +30,7 @@ function DashboardLayout() {
         <div className="flex items-center gap-6">
           <nav className="hidden md:flex items-center gap-4 text-sm font-medium text-surface-600">
             <button onClick={() => navigate('/patients')} className="hover:text-primary-600 transition-colors">{t('nav.patients')}</button>
+            <button onClick={() => navigate('/companies')} className="hover:text-primary-600 transition-colors">{t('nav.companies')}</button>
           </nav>
           <div className="flex items-center gap-3 border-s border-surface-200 ps-4">
             <LanguageToggle />
@@ -76,6 +79,8 @@ function App() {
           <Route index element={<DashboardPlaceholder />} />
           <Route path="patients" element={<PatientsListPage />} />
           <Route path="patients/new" element={<PatientRegistrationPage />} />
+          <Route path="patients/:id" element={<PatientProfilePage />} />
+          <Route path="companies" element={<CompaniesPage />} />
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

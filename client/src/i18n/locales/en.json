@@ -57,6 +57,17 @@
     "status": { "active": "Active", "on_hold": "On Hold", "discharged": "Discharged" },
     "noBilling": "No Company (Self-pay)", "selectContract": "Select Contract", "back": "Back"
   },
+  "companies": {
+    "title": "Companies", "addCompany": "Add Company", "addContract": "Add Contract",
+    "noCompanies": "No companies registered",
+    "fields": { "name": "Company Name", "contactPerson": "Contact Person", "packageSize": "Package Size (sessions)", "pricePerSession": "Price/Session (EGP)" },
+    "contractCount": "contract", "sessions": "sessions", "confirmDeactivate": "Deactivate Contract"
+  },
+  "balance": {
+    "title": "Balance", "addSessions": "Add Sessions", "amount": "Number of sessions",
+    "addMode": "Add on top of remaining", "resetMode": "Reset to new total",
+    "confirm": "Confirm", "cancel": "Cancel", "print": "Print"
+  },
   "language": {
     "toggle": "العربية",
     "current": "English"
