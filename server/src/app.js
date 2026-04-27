@@ -19,6 +19,8 @@ const headersMiddleware = require('./middleware/headers');
 // Import routes
 const authRoutes = require('./routes/auth.routes');
 const adminRoutes = require('./routes/admin.routes');
+const patientRoutes = require('./routes/patients');
+const companyRoutes = require('./routes/companies');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -92,6 +94,8 @@ app.get('/health', (req, res) => {
 // API routes
 app.use('/api/auth', authRoutes);
 app.use('/api/admin', adminRoutes);
+app.use('/api/patients', patientRoutes);
+app.use('/api/companies', companyRoutes);
 
 // 404 handler
 app.use((req, res) => {
