@@ -3,16 +3,16 @@
 **Defined:** 2026-04-27
 **Core Value:** Every check-in decrements the session balance accurately and surfaces critical clinical information to the physiotherapist — no more miscounted sessions and no more missed patient alerts.
 
-## v1 Requirements
+## Current Requirements
 
 Requirements for initial release. Each maps to roadmap phases.
 
 ### Authentication
 
-- [ ] **AUTH-01**: User can log in with Egyptian phone number (010x/011x/012x/015x + 8 digits) and password
-- [ ] **AUTH-02**: System issues JWT token with role claim (admin/physio/patient) and 8-hour expiry
-- [ ] **AUTH-03**: System performs refresh token rotation on every new session
-- [ ] **AUTH-04**: System locks account for 15 minutes after 5 consecutive failed login attempts
+- [x] **AUTH-01**: User can log in with Egyptian phone number (010x/011x/012x/015x + 8 digits) and password
+- [x] **AUTH-02**: System issues JWT token with role claim (admin/physio/patient) and 8-hour expiry
+- [x] **AUTH-03**: System performs refresh token rotation on every new session
+- [x] **AUTH-04**: System locks account for 15 minutes after 5 consecutive failed login attempts
 - [ ] **AUTH-05**: System redirects user to role-specific dashboard after login (admin → admin dashboard, physio → physio dashboard, patient → patient portal)
 - [ ] **AUTH-06**: Admin can create staff accounts (admin, physio) with phone number and password
 - [ ] **AUTH-07**: Admin sets patient phone number and initial password during patient registration
@@ -141,7 +141,7 @@ Requirements for initial release. Each maps to roadmap phases.
 - [ ] **NFR-MAINT-02**: ≥70% unit test coverage for service-layer functions
 - [ ] **NFR-MAINT-03**: All endpoints in shared Postman collection, updated each phase
 
-## v2 Requirements
+## Future Requirements
 
 Deferred to future release. Tracked but not in current roadmap.
 
@@ -176,7 +176,7 @@ Deferred to future release. Tracked but not in current roadmap.
 |---------|--------|
 | Real-time chat between physio and admin | Not needed for clinical workflow; adds significant complexity |
 | Video content or media uploads beyond QR codes | Storage/bandwidth cost; not core to PT operations |
-| Mobile native app | Web-first with responsive design; native app is v2+ |
+| Mobile native app | Web-first with responsive design; native app is a future enhancement |
 | OAuth/social login | Phone + password is the only auth method for Egyptian context |
 | Insurance claims automation | Egyptian market uses prepaid sessions, not insurance claims |
 | HEP video library | Western PT feature; not relevant to Egyptian clinic model |
@@ -192,10 +192,10 @@ Deferred to future release. Tracked but not in current roadmap.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| AUTH-01 | Phase 1 | Pending |
-| AUTH-02 | Phase 1 | Pending |
-| AUTH-03 | Phase 1 | Pending |
-| AUTH-04 | Phase 1 | Pending |
+| AUTH-01 | Phase 1 | Complete |
+| AUTH-02 | Phase 1 | Complete |
+| AUTH-03 | Phase 1 | Complete |
+| AUTH-04 | Phase 1 | Complete |
 | AUTH-05 | Phase 1 | Pending |
 | AUTH-06 | Phase 1 | Pending |
 | AUTH-07 | Phase 1 | Pending |
@@ -289,7 +289,7 @@ Deferred to future release. Tracked but not in current roadmap.
 | NFR-MAINT-03 | Phase 8 | Pending |
 
 **Coverage:**
-- v1 requirements: 95 total
+- current requirements: 95 total
 - Mapped to phases: 95
 - Unmapped: 0 ✓
 
