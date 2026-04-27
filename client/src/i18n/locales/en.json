@@ -1,0 +1,46 @@
+{
+  "app": {
+    "name": "Life Sport",
+    "tagline": "Physical Therapy Center"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "patients": "Patients",
+    "checkin": "Check-in",
+    "companies": "Companies",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "auth": {
+    "login": "Login",
+    "phone": "Phone Number",
+    "password": "Password",
+    "phonePlaceholder": "01012345678",
+    "loginButton": "Sign In",
+    "loginError": "Invalid phone number or password",
+    "accountLocked": "Account locked. Try again in 15 minutes.",
+    "welcome": "Welcome to Life Sport"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "loading": "Loading...",
+    "noResults": "No results found",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "close": "Close",
+    "yes": "Yes",
+    "no": "No",
+    "error": "Error",
+    "success": "Success"
+  },
+  "language": {
+    "toggle": "العربية",
+    "current": "English"
+  }
+}

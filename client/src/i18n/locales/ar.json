@@ -1,0 +1,46 @@
+{
+  "app": {
+    "name": "لايف سبورت",
+    "tagline": "مركز العلاج الطبيعي"
+  },
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "patients": "المرضى",
+    "checkin": "تسجيل الحضور",
+    "companies": "الشركات",
+    "settings": "الإعدادات",
+    "logout": "تسجيل الخروج"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "phone": "رقم الهاتف",
+    "password": "كلمة المرور",
+    "phonePlaceholder": "01012345678",
+    "loginButton": "دخول",
+    "loginError": "رقم الهاتف أو كلمة المرور غير صحيحة",
+    "accountLocked": "تم قفل الحساب. حاول مرة أخرى بعد 15 دقيقة.",
+    "welcome": "مرحباً بك في لايف سبورت"
+  },
+  "common": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "search": "بحث",
+    "loading": "جاري التحميل...",
+    "noResults": "لا توجد نتائج",
+    "confirm": "تأكيد",
+    "back": "رجوع",
+    "next": "التالي",
+    "submit": "إرسال",
+    "close": "إغلاق",
+    "yes": "نعم",
+    "no": "لا",
+    "error": "خطأ",
+    "success": "تم بنجاح"
+  },
+  "language": {
+    "toggle": "English",
+    "current": "العربية"
+  }
+}
