@@ -1,0 +1,99 @@
+/**
+ * Auth Controller
+ * Phase 1: Auth & Security Foundation
+ * 
+ * Handles authentication endpoints:
+ * - POST /login - User login with phone/password
+ * - POST /refresh - Refresh access token
+ * - POST /logout - Logout and revoke session
+ */
+
+const authService = require('../services/AuthService');
+
+/**
+ * Wrap async route handlers for error handling
+ */
+const asyncHandler = (fn) => (req, res, next) => {
+  Promise.resolve(fn(req, res, next)).catch(next);
+};
+
+/**
+ * POST /login - Authenticate user
+ * Body: { phone, password }
+ */
+const login = asyncHandler(async (req, res) => {
+  const { phone, password } = req.body;
+  
+  // Validate required fields
+  if (!phone || !password) {
+    return res.status(400).json({ 
+      error: 'Phone number and password are required' 
+    });
+  }
+  
+  // Get client info for audit
+  const userAgent = req.headers['user-agent'];
+  const ipAddress = req.ip || req.connection.remoteAddress;
+  
+  // Attempt login
+  const result = await authService.login(phone, password, userAgent, ipAddress);
+  
+  // Set refresh token in HttpOnly cookie
+  res.cookie('refreshToken', result.refreshToken, {
+    httpOnly: true,
+    secure: process.env.NODE_ENV === 'production',
+    sameSite: 'lax',
+    path: '/',
+    maxAge: 7 * 24 * 60 * 60 * 1000 // 7 days
+  });
+  
+  // Return access token and user data
+  res.json({
+    accessToken: result.accessToken,
+    user: result.user
+  });
+});
+
+/**
+ * POST /refresh - Refresh access token
+ * Cookies: refreshToken
+ */
+const refresh = asyncHandler(async (req, res) => {
+  const refreshToken = req.cookies.refreshToken;
+  
+  if (!refreshToken) {
+    return res.status(401).json({ error: 'Refresh token required' });
+  }
+  
+  const result = await authService.refreshAccessToken(refreshToken);
+  
+  res.json({
+    accessToken: result.accessToken,
+    user: result.user
+  });
+});
+
+/**
+ * POST /logout - Revoke current session
+ * Cookies: refreshToken
+ */
+const logout = asyncHandler(async (req, res) => {
+  const refreshToken = req.cookies.refreshToken;
+  
+  if (refreshToken) {
+    await authService.logout(refreshToken);
+  }
+  
+  // Clear refresh token cookie
+  res.clearCookie('refreshToken', {
+    path: '/'
+  });
+  
+  res.json({ success: true });
+});
+
+module.exports = {
+  login,
+  refresh,
+  logout
+};

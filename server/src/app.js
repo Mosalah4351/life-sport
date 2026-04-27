@@ -1,0 +1,120 @@
+/**
+ * Life Sport Server - Express Application Entry Point
+ * Phase 1: Auth & Security Foundation
+ * 
+ * Security middleware chain order (per RESEARCH.md):
+ * cors → helmet → mongoSanitize → rateLimiter → auth → routes → errorHandler
+ */
+
+const express = require('express');
+const helmet = require('helmet');
+const mongoSanitize = require('express-mongo-sanitize');
+const cors = require('cors');
+const cookieParser = require('cookie-parser');
+
+// Import security middleware
+const securityGate = require('./middleware/security');
+const headersMiddleware = require('./middleware/headers');
+
+// Import routes
+const authRoutes = require('./routes/auth.routes');
+const adminRoutes = require('./routes/admin.routes');
+
+const app = express();
+const PORT = process.env.PORT || 3000;
+
+// Trust proxy for rate limiting behind reverse proxy
+app.set('trust proxy', 1);
+
+// ============================================
+// Security Middleware (Task 1)
+// ============================================
+
+// CORS - must be first
+app.use(cors({
+  origin: process.env.FRONTEND_URL || 'https://your-frontend-origin',
+  credentials: true,
+  methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH'],
+  allowedHeaders: ['Content-Type', 'Authorization']
+}));
+
+// Helmet security headers
+app.use(helmet({
+  contentSecurityPolicy: {
+    directives: {
+      defaultSrc: ["'self'"],
+      styleSrc: ["'self'", "'unsafe-inline'"],
+      scriptSrc: ["'self'"],
+      imgSrc: ["'self'", 'data:', 'https:']
+    }
+  },
+  crossOriginEmbedderPolicy: false
+}));
+
+// MongoDB sanitization - prevents NoSQL injection
+app.use(mongoSanitize({
+  replaceWith: '_'
+}));
+
+// Cookie parser for refresh token
+app.use(cookieParser());
+
+// JSON body parser
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+
+// Custom security gate middleware
+app.use(securityGate);
+
+// Custom headers middleware
+app.use(headersMiddleware);
+
+// ============================================
+// Routes
+// ============================================
+
+// Health check
+app.get('/health', (req, res) => {
+  res.json({ status: 'ok', timestamp: new Date().toISOString() });
+});
+
+// API routes
+app.use('/api/auth', authRoutes);
+app.use('/api/admin', adminRoutes);
+
+// 404 handler
+app.use((req, res) => {
+  res.status(404).json({ error: 'Not found' });
+});
+
+// Error handler
+app.use((err, req, res, next) => {
+  console.error('Error:', err);
+  
+  if (res.headersSent) {
+    return next(err);
+  }
+  
+  res.status(err.status || 500).json({
+    error: process.env.NODE_ENV === 'production' 
+      ? 'Internal server error' 
+      : err.message
+  });
+});
+
+// ============================================
+// Start Server
+// ============================================
+
+// Export for testing
+module.exports = app;
+
+// Start server if run directly
+if (require.main === module) {
+  const server = app.listen(PORT, () => {
+    console.log(`Server running on port ${PORT}`);
+    console.log(`Environment: ${process.env.NODE_ENV || 'development'}`);
+  });
+  
+  module.exports.server = server;
+}
