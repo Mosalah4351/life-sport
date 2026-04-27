@@ -1,6 +1,7 @@
 # Phase 02: Bilingual Infrastructure - Context
 
 **Gathered:** 2026-04-27
+**Updated:** 2026-04-28
 **Status:** Ready for planning
 
 <domain>
@@ -12,7 +13,7 @@ Deliverables:
 1. Vite + React 18 project initialized in `client/` with Tailwind CSS 3
 2. i18n setup with react-i18next (Arabic default, English secondary)
 3. RTL/LTR auto-toggling via HTML `dir` attribute
-4. Responsive layout shell (sidebar + content area, usable at 375px)
+4. Responsive top-bar layout shell (usable at 375px)
 5. Reusable atom components (Button, Input, LanguageToggle) using logical CSS properties
 6. Accessibility baseline (4.5:1 contrast, keyboard navigation)
 7. Redux Toolkit store with auth slice skeleton
@@ -23,6 +24,33 @@ Deliverables:
 
 <decisions>
 ## Implementation Decisions
+
+### Login Page Design
+- Minimal and clean design — centered card on white/light background
+- No clinic imagery or split-screen layout
+- Simple brand logo/icon + app name at top of card
+- Phone + password fields, login button, language toggle
+- Must look polished in both AR and EN
+
+### Navigation & Layout
+- **Top-bar navigation** (NOT sidebar) for all roles
+- Top bar contains: app name/logo (start), nav links (center/inline), language toggle + user menu (end)
+- On mobile (<768px): hamburger menu for nav links
+- Content area below top bar, full-width
+- Clean, spacious layout with generous whitespace
+
+### Color & Brand Identity
+- **White as the main/dominant color** — clean, clinical feel
+- **Blue as the accent/sub-color** — used for buttons, links, active states, highlights
+- Palette: white backgrounds, light gray borders/surfaces, blue interactive elements
+- No heavy use of color — keep it light and professional
+- Error states: red. Success: green. Warnings: amber. All muted, not saturated.
+
+### Arabic Font
+- **Cairo** from Google Fonts — clean, modern, designed for Arabic, professional clinic feel
+- English fallback: Inter (already paired well with Cairo)
+- Font stack: `'Cairo', 'Inter', sans-serif`
+- In RTL mode: Cairo takes priority. In LTR mode: Inter takes priority.
 
 ### i18n Architecture
 - Use react-i18next + i18next@26 with JSON translation files
@@ -36,12 +64,6 @@ Deliverables:
 - Tailwind CSS 3 `rtl:` variant for directional overrides
 - Use logical CSS properties (ms-/me-/ps-/pe-) instead of physical (ml-/mr-/pl-/pr-) everywhere
 - I18N-04 is mandatory: NO physical margin/padding properties
-
-### Layout
-- Admin layout: collapsible sidebar + top bar + main content
-- Responsive: sidebar collapses to hamburger menu at <768px
-- Minimum supported width: 375px (RESP-01)
-- Font: Inter from Google Fonts (supports Arabic glyphs)
 
 ### Accessibility
 - A11Y-01: 4.5:1 contrast ratio minimum on all text
@@ -59,8 +81,8 @@ Deliverables:
 - Axios 1.15.x
 
 ### Agent's Discretion
-- Color palette and design tokens
-- Specific animation choices
+- Specific blue shade (recommended: soft medical blue, not saturated)
+- Micro-animation choices (keep subtle)
 - Component file organization within atoms/molecules structure
 - Tailwind config customization details
 
@@ -85,10 +107,10 @@ Deliverables:
 <specifics>
 ## Specific Ideas
 
-- Language toggle component should be a simple AR/EN button in the top bar
-- Arabic font should be Noto Sans Arabic or Cairo (Google Fonts)
-- Dark mode NOT in scope for Phase 2 (can add later)
-- Login page is the first visible page — must look polished in both AR and EN
+- Language toggle: simple AR/EN text button in the top bar end section
+- Login card: white card with subtle shadow, rounded corners, on a very light gray or gradient background
+- Top bar: white background, thin bottom border, not too tall
+- Blue accent: use for primary buttons, active nav links, focus rings — NOT for large background areas
 
 </specifics>
 
@@ -96,6 +118,7 @@ Deliverables:
 ## Deferred Ideas
 
 - Dark mode toggle
+- Sidebar navigation (may reconsider for admin in later phases if needed)
 - Full page translations for clinical content (Phase 5+)
 - RTL animations and transitions (can enhance later)
 
@@ -104,4 +127,4 @@ Deliverables:
 ---
 
 *Phase: 02-bilingual-infrastructure*
-*Context gathered: 2026-04-27 via plan-phase*
+*Context gathered: 2026-04-27, updated 2026-04-28 via discuss-phase*
