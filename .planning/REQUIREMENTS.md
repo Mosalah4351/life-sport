@@ -192,31 +192,107 @@ Deferred to future release. Tracked but not in current roadmap.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| AUTH-01 through AUTH-09 | Phase 1 | Pending |
-| PAT-01 through PAT-12 | Phase 2 | Pending |
-| CHK-01 through CHK-10 | Phase 2 | Pending |
-| BIL-01 through BIL-05 | Phase 2 | Pending |
-| CLN-01 through CLN-04 | Phase 3 | Pending |
-| DOC-01 through DOC-05 | Phase 3 | Pending |
-| TRT-01 through TRT-03 | Phase 3 | Pending |
-| ABS-01 through ABS-06 | Phase 3 | Pending |
-| RTL-01 through RTL-03 | Phase 3 | Pending |
-| DASH-01 through DASH-05 | Phase 4 | Pending |
-| PRTL-01 through PRTL-07 | Phase 4 | Pending |
-| I18N-01 through I18N-04 | Phase 1 | Pending |
-| RESP-01 | Phase 1 | Pending |
-| A11Y-01 | Phase 1 | Pending |
-| NFR-PERF-01 through NFR-PERF-04 | Phase 5 | Pending |
-| NFR-SEC-01 through NFR-SEC-07 | Phase 1 | Pending |
-| NFR-REL-01 through NFR-REL-03 | Phase 5 | Pending |
-| NFR-SCALE-01 through NFR-SCALE-03 | Phase 1 | Pending |
-| NFR-MAINT-01 through NFR-MAINT-03 | Phase 5 | Pending |
+| AUTH-01 | Phase 1 | Pending |
+| AUTH-02 | Phase 1 | Pending |
+| AUTH-03 | Phase 1 | Pending |
+| AUTH-04 | Phase 1 | Pending |
+| AUTH-05 | Phase 1 | Pending |
+| AUTH-06 | Phase 1 | Pending |
+| AUTH-07 | Phase 1 | Pending |
+| AUTH-08 | Phase 1 | Pending |
+| AUTH-09 | Phase 1 | Pending |
+| NFR-SEC-01 | Phase 1 | Pending |
+| NFR-SEC-05 | Phase 1 | Pending |
+| NFR-SEC-06 | Phase 1 | Pending |
+| NFR-SEC-07 | Phase 1 | Pending |
+| NFR-SCALE-03 | Phase 1 | Pending |
+| I18N-01 | Phase 2 | Pending |
+| I18N-02 | Phase 2 | Pending |
+| I18N-03 | Phase 2 | Pending |
+| I18N-04 | Phase 2 | Pending |
+| RESP-01 | Phase 2 | Pending |
+| A11Y-01 | Phase 2 | Pending |
+| PAT-01 | Phase 3 | Pending |
+| PAT-02 | Phase 3 | Pending |
+| PAT-03 | Phase 3 | Pending |
+| PAT-04 | Phase 3 | Pending |
+| PAT-05 | Phase 3 | Pending |
+| PAT-06 | Phase 3 | Pending |
+| PAT-07 | Phase 3 | Pending |
+| PAT-08 | Phase 3 | Pending |
+| PAT-09 | Phase 3 | Pending |
+| PAT-10 | Phase 3 | Pending |
+| PAT-11 | Phase 3 | Pending |
+| PAT-12 | Phase 3 | Pending |
+| BIL-01 | Phase 3 | Pending |
+| BIL-02 | Phase 3 | Pending |
+| BIL-03 | Phase 3 | Pending |
+| BIL-04 | Phase 3 | Pending |
+| CHK-01 | Phase 4 | Pending |
+| CHK-02 | Phase 4 | Pending |
+| CHK-03 | Phase 4 | Pending |
+| CHK-04 | Phase 4 | Pending |
+| CHK-05 | Phase 4 | Pending |
+| CHK-06 | Phase 4 | Pending |
+| CHK-07 | Phase 4 | Pending |
+| CHK-08 | Phase 4 | Pending |
+| CHK-09 | Phase 4 | Pending |
+| CHK-10 | Phase 4 | Pending |
+| NFR-SEC-03 | Phase 4 | Pending |
+| NFR-SEC-04 | Phase 4 | Pending |
+| CLN-01 | Phase 5 | Pending |
+| CLN-02 | Phase 5 | Pending |
+| CLN-03 | Phase 5 | Pending |
+| CLN-04 | Phase 5 | Pending |
+| DOC-01 | Phase 5 | Pending |
+| DOC-02 | Phase 5 | Pending |
+| DOC-03 | Phase 5 | Pending |
+| DOC-04 | Phase 5 | Pending |
+| DOC-05 | Phase 5 | Pending |
+| TRT-01 | Phase 5 | Pending |
+| TRT-02 | Phase 5 | Pending |
+| TRT-03 | Phase 5 | Pending |
+| RTL-01 | Phase 6 | Pending |
+| RTL-02 | Phase 6 | Pending |
+| RTL-03 | Phase 6 | Pending |
+| ABS-01 | Phase 6 | Pending |
+| ABS-02 | Phase 6 | Pending |
+| ABS-03 | Phase 6 | Pending |
+| ABS-04 | Phase 6 | Pending |
+| ABS-05 | Phase 6 | Pending |
+| ABS-06 | Phase 6 | Pending |
+| DASH-01 | Phase 7 | Pending |
+| DASH-02 | Phase 7 | Pending |
+| DASH-03 | Phase 7 | Pending |
+| DASH-04 | Phase 7 | Pending |
+| DASH-05 | Phase 7 | Pending |
+| PRTL-01 | Phase 7 | Pending |
+| PRTL-02 | Phase 7 | Pending |
+| PRTL-03 | Phase 7 | Pending |
+| PRTL-04 | Phase 7 | Pending |
+| PRTL-05 | Phase 7 | Pending |
+| PRTL-06 | Phase 7 | Pending |
+| PRTL-07 | Phase 7 | Pending |
+| BIL-05 | Phase 7 | Pending |
+| NFR-PERF-01 | Phase 8 | Pending |
+| NFR-PERF-02 | Phase 8 | Pending |
+| NFR-PERF-03 | Phase 8 | Pending |
+| NFR-PERF-04 | Phase 8 | Pending |
+| NFR-SEC-02 | Phase 8 | Pending |
+| NFR-REL-01 | Phase 8 | Pending |
+| NFR-REL-02 | Phase 8 | Pending |
+| NFR-REL-03 | Phase 8 | Pending |
+| NFR-SCALE-01 | Phase 8 | Pending |
+| NFR-SCALE-02 | Phase 8 | Pending |
+| NFR-MAINT-01 | Phase 8 | Pending |
+| NFR-MAINT-02 | Phase 8 | Pending |
+| NFR-MAINT-03 | Phase 8 | Pending |
 
 **Coverage:**
-- v1 requirements: 62 total
-- Mapped to phases: 62
+- v1 requirements: 95 total
+- Mapped to phases: 95
 - Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-04-27*
-*Last updated: 2026-04-27 after initial definition*
+*Last updated: 2026-04-27 after roadmap creation*
