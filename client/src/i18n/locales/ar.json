@@ -39,6 +39,29 @@
     "error": "خطأ",
     "success": "تم بنجاح"
   },
+  "patients": {
+    "title": "المرضى",
+    "register": "تسجيل مريض",
+    "noPatients": "لا يوجد مرضى مسجلون",
+    "noPatientsSub": "ابدأ بتسجيل أول مريض",
+    "duplicatePhone": "رقم الهاتف مسجل مسبقاً. هل تريد المتابعة؟",
+    "balanceCritical": "نفد الرصيد",
+    "balanceWarning": "رصيد منخفض",
+    "sections": { "profile": "بيانات المريض", "billing": "الفوترة", "schedule": "الجدول والحدود" },
+    "fields": {
+      "name": "الاسم", "phone": "رقم الهاتف", "password": "كلمة المرور",
+      "address": "العنوان", "age": "العمر", "job": "الوظيفة",
+      "referringDoctor": "الطبيب المحوِّل", "injuryDescription": "وصف الإصابة",
+      "company": "الشركة", "contract": "العقد", "selfPayPrice": "سعر الجلسة (ج.م)",
+      "weeklySchedule": "الجدول الأسبوعي",
+      "maxPerDay": "أقصى عدد يومياً", "maxPerWeek": "أقصى عدد أسبوعياً", "maxPerMonth": "أقصى عدد شهرياً"
+    },
+    "days": { "Saturday": "السبت", "Sunday": "الأحد", "Monday": "الإثنين", "Tuesday": "الثلاثاء", "Wednesday": "الأربعاء", "Thursday": "الخميس", "Friday": "الجمعة" },
+    "status": { "active": "نشط", "on_hold": "متوقف", "discharged": "مُخرَّج" },
+    "noBilling": "بدون شركة (دفع ذاتي)",
+    "selectContract": "اختر العقد",
+    "back": "رجوع"
+  },
   "language": {
     "toggle": "English",
     "current": "العربية"

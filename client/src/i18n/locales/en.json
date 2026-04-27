@@ -39,6 +39,24 @@
     "error": "Error",
     "success": "Success"
   },
+  "patients": {
+    "title": "Patients", "register": "Register Patient",
+    "noPatients": "No patients registered yet", "noPatientsSub": "Start by registering the first patient",
+    "duplicatePhone": "Phone number already exists. Continue anyway?",
+    "balanceCritical": "No Balance", "balanceWarning": "Low Balance",
+    "sections": { "profile": "Patient Profile", "billing": "Billing", "schedule": "Schedule & Limits" },
+    "fields": {
+      "name": "Name", "phone": "Phone", "password": "Password",
+      "address": "Address", "age": "Age", "job": "Job",
+      "referringDoctor": "Referring Doctor", "injuryDescription": "Injury Description",
+      "company": "Company", "contract": "Contract", "selfPayPrice": "Session Price (EGP)",
+      "weeklySchedule": "Weekly Schedule",
+      "maxPerDay": "Max/Day", "maxPerWeek": "Max/Week", "maxPerMonth": "Max/Month"
+    },
+    "days": { "Saturday": "Sat", "Sunday": "Sun", "Monday": "Mon", "Tuesday": "Tue", "Wednesday": "Wed", "Thursday": "Thu", "Friday": "Fri" },
+    "status": { "active": "Active", "on_hold": "On Hold", "discharged": "Discharged" },
+    "noBilling": "No Company (Self-pay)", "selectContract": "Select Contract", "back": "Back"
+  },
   "language": {
     "toggle": "العربية",
     "current": "English"
