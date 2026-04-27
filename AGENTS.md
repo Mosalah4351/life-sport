@@ -15,8 +15,8 @@ Life Sport is a full-stack web application that digitizes the daily operations o
 - **Architecture**: Strict MVC + Service Layer enforced — no business logic in routes/controllers (NFR-06.1)
 - **Deployment**: Vercel (frontend) + Render (backend, Frankfurt region) — split required for Socket.IO + node-cron
 - **Auth**: Phone-based only (Egyptian format 010x/011x/012x/015x) — no email, no OAuth
-- **Bilingual**: Arabic RTL (default) + English from day one — i18n infrastructure is v1
-- **SMS**: Twilio integration required in v1 for absence alerts
+- **Bilingual**: Arabic RTL (default) + English from day one — i18n infrastructure is in current scope
+- **SMS**: Twilio integration required in current scope for absence alerts
 - **Offline**: Must handle QR check-in offline with queue and sync — adds complexity
 - **Scale**: Small clinic (under 200 patients) — no need for horizontal scaling yet
 - **Budget**: Course project — minimize paid service usage (Twilio trial credits, Render free tier, MongoDB Atlas free tier)
@@ -65,7 +65,7 @@ Life Sport is a full-stack web application that digitizes the daily operations o
 | express-rate-limit | 7.x | Rate limiting middleware | **Use v7, NOT v8.** v8.4.1 exists but is ESM-only (`"type": "module"`). If the project uses CJS (`require()`), v7 is the last CJS-compatible version. Prevents brute force on auth endpoints (5 failed attempts → 15min lockout). | HIGH |
 | dotenv | 16.x+ | Environment variable loading | Project spec. v17 exists but adds CLI features not needed. v16 is stable and widely used. Use `dotenv.config()` at server entry point. | HIGH |
 | morgan | 1.10.x | HTTP request logging | Project spec. Lightweight request logger for Express. Use `dev` format in development, `combined` in production. | HIGH |
-| multer | 1.4.x | Multipart form data handling | **Use v1, NOT v2.** Multer v2.1.1 exists but is a breaking rewrite. v1.4.7 is the proven, documented version. Use only if file uploads are needed (QR code images, though likely not — QR is generated, not uploaded). | MEDIUM |
+| multer | 1.4.x | Multipart form data handling | **Use 1.x, not 2.x.** Multer 2.1.1 exists but is a breaking rewrite. 1.4.7 is the proven, documented version. Use only if file uploads are needed (QR code images, though likely not — QR is generated, not uploaded). | MEDIUM |
 | twilio | 5.x | SMS API | **Use v5, NOT v6.** Twilio v6.0.0 requires Node ≥20. If on Node 18, use v5. If on Node 20+, v6 is fine. Used for absence alert SMS notifications. Twilio trial credits are free for development. | HIGH |
 ### Development & Testing
 | Tool | Version | Purpose | Notes | Confidence |
@@ -94,7 +94,7 @@ Life Sport is a full-stack web application that digitizes the daily operations o
 | Jest 29 | Jest 30 | Only after Jest 30 stabilizes and `ts-jest`/`babel-jest` catch up. v30 is too new for a deadline project. |
 | bcrypt 6 | bcryptjs 3 | If `node-gyp` native compilation fails on Windows. bcryptjs is pure JS (slower but no build step). For a small clinic with <200 patients, the performance difference is negligible. |
 | express-rate-limit 7 | express-rate-limit 8 | Only if the server uses ESM (`"type": "module"` in package.json). v8 is ESM-only; v7 works with both CJS and ESM. |
-| multer 1.4 | multer 2.x | Only if you need Multer v2's new busboy integration. v1.4 handles standard multipart uploads fine for QR code workflows. |
+| multer 1.4 | multer 2.x | Only if you need Multer major version 2's new busboy integration. 1.4 handles standard multipart uploads fine for QR code workflows. |
 | Axios | Fetch API | Only if minimizing bundle size is critical. Axios provides interceptors (for JWT injection), automatic error wrapping, and request cancellation — worth the 13KB for a management app. |
 | RTK (Redux Toolkit) | Zustand | Only if the project has minimal global state. This project has auth state, alert system, real-time Socket.IO updates, and multiple user roles — Redux's structure and DevTools are worth it. |
 ## What NOT to Use

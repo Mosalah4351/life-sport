@@ -11,16 +11,16 @@
 const express = require('express');
 const router = express.Router();
 
-// Import security and auth middleware
 const securityGate = require('../middleware/security');
+const { loginLimiter } = require('../middleware/rateLimit');
 const authController = require('../controllers/auth.controller');
 
 /**
  * POST /login - Authenticate user with phone and password
- * Protected by security gate middleware
+ * Rate limited to 20 attempts per 15 minutes per IP
  * Body: { phone, password }
  */
-router.post('/login', securityGate, authController.login);
+router.post('/login', loginLimiter, securityGate, authController.login);
 
 /**
  * POST /refresh - Refresh access token using refresh token

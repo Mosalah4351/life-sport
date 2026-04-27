@@ -42,12 +42,12 @@ Every check-in decrements the session balance accurately and surfaces critical c
 
 ### Out of Scope
 
-- Multi-branch support — branch_id is reserved for future; v1 is single-branch only
+- Multi-branch support — branch_id is reserved for future; current scope is single-branch only
 - Real-time chat between physio and admin — not needed for clinical workflow
 - Video content or media uploads beyond QR codes — storage/bandwidth concern
 - Mobile native app — web-first, responsive design suffices
 - OAuth/social login — phone + password is the only auth method
-- Redis caching — defer to v2, dashboard pre-aggregation sufficient for small clinic scale
+- Redis caching — defer to a future phase, dashboard pre-aggregation sufficient for small clinic scale
 - Auto-discharge on zero balance — admin manually decides with system alerts
 - Scheduled-day check-in restriction — schedule is for absence tracking only, patients can check in any day
 - Rehab Captain as distinct role — same permissions as physio, just a title distinction
@@ -123,8 +123,8 @@ Every check-in decrements the session balance accurately and surfaces critical c
 - **Architecture**: Strict MVC + Service Layer enforced — no business logic in routes/controllers (NFR-06.1)
 - **Deployment**: Vercel (frontend) + Render (backend, Frankfurt region) — split required for Socket.IO + node-cron
 - **Auth**: Phone-based only (Egyptian format 010x/011x/012x/015x) — no email, no OAuth
-- **Bilingual**: Arabic RTL (default) + English from day one — i18n infrastructure is v1
-- **SMS**: Twilio integration required in v1 for absence alerts
+- **Bilingual**: Arabic RTL (default) + English from day one — i18n infrastructure is in current scope
+- **SMS**: Twilio integration required in current scope for absence alerts
 - **Offline**: Must handle QR check-in offline with queue and sync — adds complexity
 - **Scale**: Small clinic (under 200 patients) — no need for horizontal scaling yet
 - **Budget**: Course project — minimize paid service usage (Twilio trial credits, Render free tier, MongoDB Atlas free tier)
@@ -142,7 +142,7 @@ Every check-in decrements the session balance accurately and surfaces critical c
 | Manual balance entry (not auto from contract) | Admin needs flexibility; contract is reference not rule | — Pending |
 | Admin chooses add-on-top or reset on renewal | Different companies/patients need different renewal behavior | — Pending |
 | On-hold = warn but allow check-in | Practical flexibility; admin can still discharge if needed | — Pending |
-| Bilingual from v1 | Arabic is primary language for Egyptian clinic staff | — Pending |
+| Bilingual from current scope | Arabic is primary language for Egyptian clinic staff | — Pending |
 | EventBus + Socket.IO for alerts | Decoupled architecture; alerts push in real-time | — Pending |
 | Vercel (frontend) + Render (backend) | Vercel serverless breaks Socket.IO and node-cron; Render provides persistent process | — Pending |
 | Strict MVC + Service Layer | NFR-06.1 course requirement; all business logic in service classes | — Pending |

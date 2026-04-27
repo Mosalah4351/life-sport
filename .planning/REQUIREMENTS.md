@@ -13,11 +13,11 @@ Requirements for initial release. Each maps to roadmap phases.
 - [x] **AUTH-02**: System issues JWT token with role claim (admin/physio/patient) and 8-hour expiry
 - [x] **AUTH-03**: System performs refresh token rotation on every new session
 - [x] **AUTH-04**: System locks account for 15 minutes after 5 consecutive failed login attempts
-- [ ] **AUTH-05**: System redirects user to role-specific dashboard after login (admin → admin dashboard, physio → physio dashboard, patient → patient portal)
-- [ ] **AUTH-06**: Admin can create staff accounts (admin, physio) with phone number and password
-- [ ] **AUTH-07**: Admin sets patient phone number and initial password during patient registration
-- [ ] **AUTH-08**: Admin can reset any user's password at any time
-- [ ] **AUTH-09**: All API endpoints enforce role-based access control server-side
+- [x] **AUTH-05**: System redirects user to role-specific dashboard after login (admin → admin dashboard, physio → physio dashboard, patient → patient portal)
+- [x] **AUTH-06**: Admin can create staff accounts (admin, physio) with phone number and password
+- [x] **AUTH-07**: Admin sets patient phone number and initial password during patient registration
+- [x] **AUTH-08**: Admin can reset any user's password at any time
+- [x] **AUTH-09**: All API endpoints enforce role-based access control server-side
 
 ### Patient Management
 
@@ -124,12 +124,12 @@ Requirements for initial release. Each maps to roadmap phases.
 - [ ] **NFR-PERF-02**: Dashboard page load time ≤2 seconds on 10 Mbps connection
 - [ ] **NFR-PERF-03**: Absence alert generated within 2 hours of missed session window
 - [ ] **NFR-PERF-04**: System handles ≥50 concurrent sessions without degradation
-- [ ] **NFR-SEC-01**: All passwords hashed with bcrypt minimum 10 salt rounds
+- [x] **NFR-SEC-01**: All passwords hashed with bcrypt minimum 10 salt rounds
 - [ ] **NFR-SEC-02**: JWT expiry ≤8 hours; refresh token rotation
 - [ ] **NFR-SEC-03**: All communication over HTTPS/TLS 1.2 or higher
 - [ ] **NFR-SEC-04**: Patient data in MongoDB Atlas with encryption at rest
 - [ ] **NFR-SEC-05**: Role-based access enforced server-side on every API endpoint
-- [ ] **NFR-SEC-06**: Every manual check-in and admin override logged with user ID, action, timestamp
+- [x] **NFR-SEC-06**: Every manual check-in and admin override logged with user ID, action, timestamp
 - [ ] **NFR-SEC-07**: Protection against XSS, NoSQL injection, CSRF via Helmet.js and express-mongo-sanitize
 - [ ] **NFR-REL-01**: ≥99% uptime during operating hours (8AM-8PM Cairo, UTC+2)
 - [ ] **NFR-REL-02**: Manual check-in queued locally during outage; syncs on reconnect
@@ -196,14 +196,14 @@ Deferred to future release. Tracked but not in current roadmap.
 | AUTH-02 | Phase 1 | Complete |
 | AUTH-03 | Phase 1 | Complete |
 | AUTH-04 | Phase 1 | Complete |
-| AUTH-05 | Phase 1 | Pending |
-| AUTH-06 | Phase 1 | Pending |
-| AUTH-07 | Phase 1 | Pending |
-| AUTH-08 | Phase 1 | Pending |
-| AUTH-09 | Phase 1 | Pending |
-| NFR-SEC-01 | Phase 1 | Pending |
+| AUTH-05 | Phase 1 | Complete |
+| AUTH-06 | Phase 1 | Complete |
+| AUTH-07 | Phase 1 | Complete |
+| AUTH-08 | Phase 1 | Complete |
+| AUTH-09 | Phase 1 | Complete |
+| NFR-SEC-01 | Phase 1 | Complete |
 | NFR-SEC-05 | Phase 1 | Pending |
-| NFR-SEC-06 | Phase 1 | Pending |
+| NFR-SEC-06 | Phase 1 | Complete |
 | NFR-SEC-07 | Phase 1 | Pending |
 | NFR-SCALE-03 | Phase 1 | Pending |
 | I18N-01 | Phase 2 | Pending |

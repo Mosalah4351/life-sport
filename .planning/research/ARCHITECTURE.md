@@ -651,7 +651,7 @@ Patient (core entity)
  ├── customPrice: Number (self-pay patients)
  ├── status: 'active' | 'on-hold' | 'discharged'
  ├── qrCode: String (patient ID encoded, generated client-side)
- └── branchId: String (reserved for future, v1 unused)
+ └── branchId: String (reserved for future, unused in current scope)
 
 Company (billing entity)
  ├── name: String
@@ -714,7 +714,7 @@ Alert (system-generated)
 
 4. **`status` field on Patient (not computed):** On-hold and discharged are admin-manual states with system alerts. Not auto-derived from balance (admin can override). Enables the requirement that "on-hold patients can still check in (system warns but allows)."
 
-5. **`branchId` reserved but unused in v1:** Field exists on Patient for future multi-branch support. All v1 queries ignore it. Adding it now prevents a future schema migration.
+5. **`branchId` reserved but unused in current scope:** Field exists on Patient for future multi-branch support. All current-scope queries ignore it. Adding it now prevents a future schema migration.
 
 ## Sources
 
@@ -727,5 +727,5 @@ Alert (system-generated)
 - PROJECT.md architecture section — MVC + Service Layer, Atomic Design, EventBus, Strategy pattern, deployment split rationale
 
 ---
-*Architecture research for: Life Sport 2 — Physical Therapy Clinic Management System*
+*Architecture research for: Life Sport — Physical Therapy Clinic Management System*
 *Researched: 2026-04-27*

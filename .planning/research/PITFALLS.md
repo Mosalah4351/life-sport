@@ -325,5 +325,5 @@ Singletons persist across test files in Jest (same process). The `EventBus.on('c
 - Personal domain knowledge: RTL/bidirectional layout in web applications, Egyptian healthcare context, clinic management workflows
 
 ---
-*Pitfalls research for: Life Sport 2 — Physical Therapy Clinic Management System*
+*Pitfalls research for: Life Sport — Physical Therapy Clinic Management System*
 *Researched: 2026-04-27*

@@ -1,13 +1,13 @@
 # Project Research Summary
 
-**Project:** Life Sport 2 — Physical Therapy Clinic Management System
+**Project:** Life Sport — Physical Therapy Clinic Management System
 **Domain:** Healthcare operations / Clinic management (Egyptian market, MERN stack)
 **Researched:** 2026-04-27
 **Confidence:** HIGH
 
 ## Executive Summary
 
-Life Sport 2 is a physical therapy clinic management system for a single-branch Egyptian clinic, replacing paper-based patient tracking with a digital MERN-stack platform serving three roles: admin/receptionist, physiotherapist, and patient. Unlike Western PT software (WebPT, Fusion) built for US insurance-based billing and appointment scheduling, this product serves a fundamentally different market: prepaid session balances, walk-in check-in culture, company-contracted billing in EGP, phone-based authentication, and Arabic RTL as the primary language. The recommended architecture is a strict MVC + Service Layer backend (Express 4 on Render) paired with an Atomic Design React frontend (Vite on Vercel), connected via EventBus → Socket.IO for real-time clinical alert push and node-cron for daily absence detection.
+Life Sport is a physical therapy clinic management system for a single-branch Egyptian clinic, replacing paper-based patient tracking with a digital MERN-stack platform serving three roles: admin/receptionist, physiotherapist, and patient. Unlike Western PT software (WebPT, Fusion) built for US insurance-based billing and appointment scheduling, this product serves a fundamentally different market: prepaid session balances, walk-in check-in culture, company-contracted billing in EGP, phone-based authentication, and Arabic RTL as the primary language. The recommended architecture is a strict MVC + Service Layer backend (Express 4 on Render) paired with an Atomic Design React frontend (Vite on Vercel), connected via EventBus → Socket.IO for real-time clinical alert push and node-cron for daily absence detection.
 
 The single most critical technical decision is **atomic session balance management** — every check-in must decrement balance via `findOneAndUpdate` with `$inc`, never read-then-write, wrapped in a MongoDB transaction alongside attendance record creation. The two highest-risk implementation challenges are the **offline QR check-in queue** (must persist to IndexedDB, not in-memory, with idempotency keys for deduplication) and **RTL Arabic from day one** (using Tailwind logical properties `ms-`/`me-`/`pe-`/`ps-` instead of `ml-`/`mr-`/`pl-`/`pr-`, with `dir="rtl"` on `<html>` from the first render). These are not features to retrofit — they are architectural constraints that must exist in the foundation.
 
@@ -50,9 +50,9 @@ Use conservative, battle-tested versions across the board. React 18 (not 19), Ex
 - Offline queue with IndexedDB persistence (Western cloud SaaS assumes always-on internet)
 - Prepaid session balance model (Western uses insurance authorization tracking)
 - Automated absence detection with 2-consecutive-missed threshold (Western does appointment reminders)
-- Arabic RTL bilingual from v1 (Western is English-only)
+- Arabic RTL bilingual from current scope (Western is English-only)
 
-**Defer (v2+):**
+**Defer (Later Scope):**
 - Appointment scheduling, HEP exercise library, telehealth, multi-branch, AI documentation, insurance claims — all explicitly out of scope or anti-features per PROJECT.md
 
 ### Architecture Approach
