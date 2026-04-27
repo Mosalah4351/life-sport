@@ -118,7 +118,7 @@ export default function PatientProfilePage() {
             <h3 className="text-sm font-semibold text-surface-700 mb-3">{t('balance.title')}</h3>
             <div className="text-center mb-4">
               <span className="text-4xl font-bold text-surface-900">{patient.sessionBalance}</span>
-              <p className="text-xs text-surface-500 mt-1">جلسات متبقية</p>
+              <p className="text-xs text-surface-500 mt-1">{t('balance.remaining')}</p>
             </div>
             {patient.balanceAlert && (
               <div className="mb-3">
@@ -151,7 +151,7 @@ export default function PatientProfilePage() {
 
           {/* Status change */}
           <div className="bg-white rounded-xl border border-surface-200 p-5">
-            <h3 className="text-sm font-semibold text-surface-700 mb-3">الحالة</h3>
+            <h3 className="text-sm font-semibold text-surface-700 mb-3">{t('patients.statusHeader')}</h3>
             <select id="select-status" value={patient.status} onChange={handleStatusChange}
               className="w-full border border-surface-200 rounded-lg px-3 py-2 text-sm">
               {STATUS_OPTIONS.map(s => <option key={s} value={s}>{t(`patients.status.${s}`)}</option>)}
@@ -161,7 +161,7 @@ export default function PatientProfilePage() {
       </div>
 
       {/* Add Sessions Modal */}
-      <Modal open={balanceModal} onClose={() => setBalanceModal(false)} title={t('balance.addSessions')}>
+      <Modal isOpen={balanceModal} onClose={() => setBalanceModal(false)} title={t('balance.addSessions')}>
         <div className="space-y-4">
           <div>
             <label className="block text-sm font-medium text-surface-700 mb-1">{t('balance.amount')}</label>

@@ -148,7 +148,7 @@ export default function CompaniesPage() {
       </div>
 
       {/* Add Company Modal */}
-      <Modal open={companyModal} onClose={() => setCompanyModal(false)} title={t('companies.addCompany')}>
+      <Modal isOpen={companyModal} onClose={() => setCompanyModal(false)} title={t('companies.addCompany')}>
         <div className="space-y-4">
           <Input id="input-company-name" label={t('companies.fields.name')}
             value={companyForm.name} onChange={e => setCompanyForm(f => ({ ...f, name: e.target.value }))} />

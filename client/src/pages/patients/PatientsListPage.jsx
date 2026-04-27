@@ -42,9 +42,9 @@ export default function PatientsListPage() {
           <table className="w-full text-sm">
             <thead className="bg-surface-50 border-b border-surface-200">
               <tr>
-                {['fields.name','fields.phone','sessionBalance','status','fields.company',''].map((k, i) => (
+                {['fields.name','fields.phone','sessionBalance','statusHeader','fields.company',''].map((k, i) => (
                   <th key={i} className="px-4 py-3 text-start font-semibold text-surface-700">
-                    {k === 'sessionBalance' || k === 'status' ? t(`patients.${k}`) || '' : k ? t(`patients.${k}`) : ''}
+                    {k ? t(`patients.${k}`) : ''}
                   </th>
                 ))}
               </tr>
@@ -66,7 +66,7 @@ export default function PatientsListPage() {
                   <td className="px-4 py-3 text-surface-600">{p.companyId?.name || '—'}</td>
                   <td className="px-4 py-3">
                     <Button id={`btn-view-${p._id}`} variant="ghost" size="sm" onClick={() => navigate(`/patients/${p._id}`)}>
-                      عرض
+                      {t('common.view')}
                     </Button>
                   </td>
                 </tr>

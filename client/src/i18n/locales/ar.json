@@ -37,7 +37,8 @@
     "yes": "نعم",
     "no": "لا",
     "error": "خطأ",
-    "success": "تم بنجاح"
+    "success": "تم بنجاح",
+    "view": "عرض"
   },
   "patients": {
     "title": "المرضى",
@@ -47,6 +48,8 @@
     "duplicatePhone": "رقم الهاتف مسجل مسبقاً. هل تريد المتابعة؟",
     "balanceCritical": "نفد الرصيد",
     "balanceWarning": "رصيد منخفض",
+    "sessionBalance": "الرصيد",
+    "statusHeader": "الحالة",
     "sections": { "profile": "بيانات المريض", "billing": "الفوترة", "schedule": "الجدول والحدود" },
     "fields": {
       "name": "الاسم", "phone": "رقم الهاتف", "password": "كلمة المرور",
@@ -55,6 +58,11 @@
       "company": "الشركة", "contract": "العقد", "selfPayPrice": "سعر الجلسة (ج.م)",
       "weeklySchedule": "الجدول الأسبوعي",
       "maxPerDay": "أقصى عدد يومياً", "maxPerWeek": "أقصى عدد أسبوعياً", "maxPerMonth": "أقصى عدد شهرياً"
+    },
+    "errors": {
+      "required": "مطلوب",
+      "invalidPhone": "رقم غير صحيح",
+      "minPassword": "حد أدنى 8 أحرف"
     },
     "days": { "Saturday": "السبت", "Sunday": "الأحد", "Monday": "الإثنين", "Tuesday": "الثلاثاء", "Wednesday": "الأربعاء", "Thursday": "الخميس", "Friday": "الجمعة" },
     "status": { "active": "نشط", "on_hold": "متوقف", "discharged": "مُخرَّج" },
@@ -75,7 +83,13 @@
     },
     "contractCount": "عقد",
     "sessions": "جلسة",
-    "confirmDeactivate": "إلغاء تفعيل العقد"
+    "confirmDeactivate": "إلغاء تفعيل العقد",
+    "status": "الحالة",
+    "currency": "ج.م",
+    "active": "نشط",
+    "inactive": "ملغى",
+    "deactivate": "إلغاء تفعيل",
+    "noContracts": "لا توجد عقود"
   },
   "balance": {
     "title": "الرصيد",
@@ -85,7 +99,8 @@
     "resetMode": "إعادة تعيين للإجمالي الجديد",
     "confirm": "تأكيد",
     "cancel": "إلغاء",
-    "print": "طباعة"
+    "print": "طباعة",
+    "remaining": "جلسات متبقية"
   },
   "language": {
     "toggle": "English",

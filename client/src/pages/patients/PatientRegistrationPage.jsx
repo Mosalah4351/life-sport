@@ -74,11 +74,11 @@ export default function PatientRegistrationPage() {
           <SectionTitle label={t('patients.sections.profile')} />
           <div className="space-y-4">
             <Controller name="name" control={control} rules={{ required: true }}
-              render={({ field }) => <Input {...field} id="input-name" label={t('patients.fields.name')} error={errors.name ? 'مطلوب' : ''} />} />
+              render={({ field }) => <Input {...field} id="input-name" label={t('patients.fields.name')} error={errors.name ? t('patients.errors.required') : ''} />} />
             <Controller name="phone" control={control} rules={{ required: true, pattern: /^(010|011|012|015)\d{8}$/ }}
-              render={({ field }) => <Input {...field} id="input-phone" label={t('patients.fields.phone')} dir="ltr" error={errors.phone ? 'رقم غير صحيح' : ''} />} />
+              render={({ field }) => <Input {...field} id="input-phone" label={t('patients.fields.phone')} dir="ltr" error={errors.phone ? t('patients.errors.invalidPhone') : ''} />} />
             <Controller name="password" control={control} rules={{ required: true, minLength: 8 }}
-              render={({ field }) => <Input {...field} id="input-password" type="password" label={t('patients.fields.password')} error={errors.password ? 'حد أدنى 8 أحرف' : ''} />} />
+              render={({ field }) => <Input {...field} id="input-password" type="password" label={t('patients.fields.password')} error={errors.password ? t('patients.errors.minPassword') : ''} />} />
             <div className="grid grid-cols-2 gap-4">
               <Controller name="age" control={control} render={({ field }) => <Input {...field} id="input-age" type="number" label={t('patients.fields.age')} />} />
               <Controller name="job" control={control} render={({ field }) => <Input {...field} id="input-job" label={t('patients.fields.job')} />} />
@@ -122,8 +122,8 @@ export default function PatientRegistrationPage() {
               </div>
             )}
             {!selectedCompany && (
-              <Controller name="selfPayPrice" control={control}
-                render={({ field }) => <Input {...field} id="input-self-pay" type="number" label={t('patients.fields.selfPayPrice')} dir="ltr" />} />
+              <Controller name="selfPayPrice" control={control} rules={{ required: !selectedCompany }}
+                render={({ field }) => <Input {...field} id="input-self-pay" type="number" min="0" label={t('patients.fields.selfPayPrice')} dir="ltr" error={errors.selfPayPrice ? t('patients.errors.required') : ''} />} />
             )}
           </div>
         </div>
@@ -151,9 +151,9 @@ export default function PatientRegistrationPage() {
                 )} />
             </div>
             <div className="grid grid-cols-3 gap-4">
-              <Controller name="maxSessionsPerDay" control={control} render={({ field }) => <Input {...field} id="input-max-day" type="number" label={t('patients.fields.maxPerDay')} />} />
-              <Controller name="maxSessionsPerWeek" control={control} render={({ field }) => <Input {...field} id="input-max-week" type="number" label={t('patients.fields.maxPerWeek')} />} />
-              <Controller name="maxSessionsPerMonth" control={control} render={({ field }) => <Input {...field} id="input-max-month" type="number" label={t('patients.fields.maxPerMonth')} />} />
+              <Controller name="maxSessionsPerDay" control={control} render={({ field }) => <Input {...field} id="input-max-day" type="number" min="1" label={t('patients.fields.maxPerDay')} />} />
+              <Controller name="maxSessionsPerWeek" control={control} render={({ field }) => <Input {...field} id="input-max-week" type="number" min="1" label={t('patients.fields.maxPerWeek')} />} />
+              <Controller name="maxSessionsPerMonth" control={control} render={({ field }) => <Input {...field} id="input-max-month" type="number" min="1" label={t('patients.fields.maxPerMonth')} />} />
             </div>
           </div>
         </div>
