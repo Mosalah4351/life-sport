@@ -53,7 +53,7 @@ export default function PatientsListPage() {
               {patients.map(p => (
                 <tr key={p._id} className="border-b border-surface-100 hover:bg-surface-50 transition-colors">
                   <td className="px-4 py-3 font-medium text-surface-900">{p.name}</td>
-                  <td className="px-4 py-3 text-surface-600 dir-ltr text-end">{p.phone}</td>
+                  <td className="px-4 py-3 text-surface-600"><span dir="ltr">{p.phone}</span></td>
                   <td className="px-4 py-3">
                     {p.balanceAlert
                       ? <Badge variant={p.balanceAlert}>{p.balanceAlert === 'critical' ? t('patients.balanceCritical') : t('patients.balanceWarning')}</Badge>

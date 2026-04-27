@@ -78,7 +78,9 @@ export default function PatientProfilePage() {
               ].map(([key, val, ltr]) => val && (
                 <div key={key}>
                   <dt className="text-surface-500 text-xs">{t(`patients.${key}`)}</dt>
-                  <dd className={`font-medium text-surface-900 ${ltr ? 'dir-ltr text-end' : ''}`}>{val}</dd>
+                  <dd className="font-medium text-surface-900">
+                    {ltr ? <span dir="ltr">{val}</span> : val}
+                  </dd>
                 </div>
               ))}
             </dl>
