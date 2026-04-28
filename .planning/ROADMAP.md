@@ -14,8 +14,8 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Auth & Security Foundation** - Phone-based JWT auth, RBAC, security middleware chain (completed 2026-04-27)
 - [x] **Phase 2: Bilingual Infrastructure** - RTL/LTR i18n, responsive layout, accessibility baseline (completed 2026-04-28)
-- [ ] **Phase 3: Patient & Company Data** - Patient registration, QR codes, company contracts, session balance, self-pay pricing
-- [ ] **Phase 4: Check-in & Attendance** - QR scan, manual check-in, atomic balance decrement, session limits, offline queue
+- [x] **Phase 3: Patient & Company Data** - Patient registration, QR codes, company contracts, session balance, self-pay pricing (completed 2026-04-28)
+- [x] **Phase 4: Check-in & Attendance** - QR scan, manual check-in, atomic balance decrement, session limits, offline queue (completed 2026-04-28)
 - [ ] **Phase 5: Clinical Features** - Clinical notes, doctor visit notes, treatment programs
 - [ ] **Phase 6: Real-Time Alerts & Absence Detection** - Socket.IO push, EventBus, cron absence checker, SMS via Twilio
 - [ ] **Phase 7: Dashboard & Patient Portal** - Admin dashboard, read-only patient self-service portal
@@ -145,8 +145,8 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8
 |-------|----------------|--------|-----------|
 | 1. Auth & Security Foundation | 5/5 | Complete   | 2026-04-27 |
 | 2. Bilingual Infrastructure | 3/3 | Complete   | 2026-04-28 |
-| 3. Patient & Company Data | 0/? | Not started | - |
-| 4. Check-in & Attendance | 0/? | Not started | - |
+| 3. Patient & Company Data | 4/4 | Complete   | 2026-04-28 |
+| 4. Check-in & Attendance | 4/4 | Complete   | 2026-04-28 |
 | 5. Clinical Features | 0/? | Not started | - |
 | 6. Real-Time Alerts & Absence Detection | 0/? | Not started | - |
 | 7. Dashboard & Patient Portal | 0/? | Not started | - |
