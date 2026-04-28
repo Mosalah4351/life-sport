@@ -17,7 +17,7 @@ const userSchema = new mongoose.Schema({
   },
   role: {
     type: String,
-    enum: ['admin', 'physio', 'patient'],
+    enum: ['admin', 'physio', 'patient', 'receptionist'],
     required: true
   },
   active: {
