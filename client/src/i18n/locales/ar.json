@@ -6,7 +6,7 @@
   "nav": {
     "dashboard": "لوحة التحكم",
     "patients": "المرضى",
-    "checkin": "تسجيل الحضور",
+    "checkins": "تسجيل الحضور",
     "companies": "الشركات",
     "settings": "الإعدادات",
     "logout": "تسجيل الخروج"
@@ -105,5 +105,51 @@
   "language": {
     "toggle": "English",
     "current": "العربية"
+  },
+  "checkins": {
+    "title": "تسجيل حضور المرضى",
+    "subtitle": "امسح رمز QR أو ابحث يدوياً",
+    "tab_qr": "ماسح QR",
+    "tab_manual": "بحث يدوي",
+    "initializing_camera": "جاري تشغيل الكاميرا...",
+    "manual_search_label": "بحث عن مريض",
+    "manual_search_placeholder": "الاسم أو رقم الهاتف...",
+    "checked_in_successfully": "تم تسجيل الحضور بنجاح",
+    "queued_successfully": "تم حفظ الحضور (أوفلاين)",
+    "next_checkin": "التالي",
+    "will_sync_on_reconnect": "سيتم المزامنة عند عودة الإنترنت",
+    "pending_sync": "حضور معلق للمزامنة",
+    "override_required": "تجاوز مطلوب",
+    "warnings_detected": "تنبيهات تم رصدها",
+    "override_reason_label": "سبب التجاوز",
+    "override_reason_placeholder": "مثال: موافقة الطبيب على جلسة إضافية",
+    "override_audit_warning": "سيتم تسجيل هذا الإجراء في سجل التدقيق.",
+    "confirm_checkin": "تأكيد تسجيل الحضور",
+    "checkin_blocked": "التسجيل مرفوض",
+    "top_up_required": "يرجى شحن الجلسات للمتابعة.",
+    "sync_queue_title": "قائمة المزامنة",
+    "sync_queue_subtitle": "معالجة الحضور الذي فشلت مزامنته",
+    "no_failed_syncs": "لا يوجد حضور معلق للمعالجة",
+    "back_to_scanning": "العودة للماسح",
+    "scanned_at": "وقت المسح",
+    "failure_reason": "سبب الفشل",
+    "retry_with_override": "إعادة مع تجاوز",
+    "method_qr": "رمز QR",
+    "method_manual": "يدوي",
+    "errors": {
+      "camera_denied": "تم رفض الوصول للكاميرا",
+      "scanner_error": "خطأ في الوصول للكاميرا",
+      "use_manual_fallback": "يرجى استخدام البحث اليدوي أدناه."
+    },
+    "warnings": {
+      "on_hold": "المريض متوقف مؤقتاً",
+      "daily_limit": "تم الوصول للحد اليومي",
+      "weekly_limit": "تم الوصول للحد الأسبوعي",
+      "monthly_limit": "تم الوصول للحد الشهري"
+    },
+    "blocked_reasons": {
+      "zero_balance": "الرصيد غير كافٍ",
+      "unknown": "خطأ غير معروف"
+    }
   }
 }

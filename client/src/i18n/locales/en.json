@@ -6,7 +6,7 @@
   "nav": {
     "dashboard": "Dashboard",
     "patients": "Patients",
-    "checkin": "Check-in",
+    "checkins": "Check-in",
     "companies": "Companies",
     "settings": "Settings",
     "logout": "Logout"
@@ -79,5 +79,51 @@
   "language": {
     "toggle": "العربية",
     "current": "English"
+  },
+  "checkins": {
+    "title": "Patient Check-in",
+    "subtitle": "Scan QR code or search manually",
+    "tab_qr": "QR Scanner",
+    "tab_manual": "Manual Search",
+    "initializing_camera": "Initializing camera...",
+    "manual_search_label": "Search Patient",
+    "manual_search_placeholder": "Name or phone number...",
+    "checked_in_successfully": "Checked in successfully",
+    "queued_successfully": "Check-in queued (Offline)",
+    "next_checkin": "Next Check-in",
+    "will_sync_on_reconnect": "Will sync when internet is back",
+    "pending_sync": "pending syncs",
+    "override_required": "Override Required",
+    "warnings_detected": "Warnings Detected",
+    "override_reason_label": "Reason for override",
+    "override_reason_placeholder": "e.g. Doctor approved extra session",
+    "override_audit_warning": "This action will be logged for audit.",
+    "confirm_checkin": "Confirm Check-in",
+    "checkin_blocked": "Check-in Blocked",
+    "top_up_required": "Please top up sessions to continue.",
+    "sync_queue_title": "Offline Sync Queue",
+    "sync_queue_subtitle": "Resolve check-ins that failed to sync",
+    "no_failed_syncs": "No failed syncs to resolve",
+    "back_to_scanning": "Back to Scanning",
+    "scanned_at": "Scanned At",
+    "failure_reason": "Failure Reason",
+    "retry_with_override": "Retry with Override",
+    "method_qr": "QR Code",
+    "method_manual": "Manual",
+    "errors": {
+      "camera_denied": "Camera permission denied",
+      "scanner_error": "Error accessing camera",
+      "use_manual_fallback": "Please use manual search below."
+    },
+    "warnings": {
+      "on_hold": "Patient is On Hold",
+      "daily_limit": "Daily limit reached",
+      "weekly_limit": "Weekly limit reached",
+      "monthly_limit": "Monthly limit reached"
+    },
+    "blocked_reasons": {
+      "zero_balance": "Insufficient balance",
+      "unknown": "Unknown error"
+    }
   }
 }

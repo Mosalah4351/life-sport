@@ -7,6 +7,8 @@ import PatientsListPage from './pages/patients/PatientsListPage';
 import PatientRegistrationPage from './pages/patients/PatientRegistrationPage';
 import PatientProfilePage from './pages/patients/PatientProfilePage';
 import CompaniesPage from './pages/companies/CompaniesPage';
+import CheckinPage from './pages/checkins/CheckinPage';
+import QueuePage from './pages/checkins/QueuePage';
 
 function ProtectedRoute({ children }) {
   const { isAuthenticated } = useAuth();
@@ -31,6 +33,7 @@ function DashboardLayout() {
           <nav className="hidden md:flex items-center gap-4 text-sm font-medium text-surface-600">
             <button onClick={() => navigate('/patients')} className="hover:text-primary-600 transition-colors">{t('nav.patients')}</button>
             <button onClick={() => navigate('/companies')} className="hover:text-primary-600 transition-colors">{t('nav.companies')}</button>
+            <button onClick={() => navigate('/checkins')} className="hover:text-primary-600 transition-colors">{t('nav.checkins')}</button>
           </nav>
           <div className="flex items-center gap-3 border-s border-surface-200 ps-4">
             <LanguageToggle />
@@ -81,6 +84,8 @@ function App() {
           <Route path="patients/new" element={<PatientRegistrationPage />} />
           <Route path="patients/:id" element={<PatientProfilePage />} />
           <Route path="companies" element={<CompaniesPage />} />
+          <Route path="checkins" element={<CheckinPage />} />
+          <Route path="checkins/queue" element={<QueuePage />} />
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
