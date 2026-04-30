@@ -11,6 +11,7 @@ const helmet = require('helmet');
 const mongoSanitize = require('express-mongo-sanitize');
 const cors = require('cors');
 const cookieParser = require('cookie-parser');
+const morgan = require('morgan');
 
 // Import security middleware
 const securityGate = require('./middleware/security');
@@ -21,12 +22,18 @@ const authRoutes = require('./routes/auth.routes');
 const adminRoutes = require('./routes/admin.routes');
 const patientRoutes = require('./routes/patients');
 const companyRoutes = require('./routes/companies');
+const checkinRoutes = require('./routes/checkins');
+const clinicalRoutes = require('./routes/clinical');
+const alertRoutes = require('./routes/alerts');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
 
 // Trust proxy for rate limiting behind reverse proxy
 app.set('trust proxy', 1);
+
+// Logging
+app.use(morgan('dev'));
 
 // ============================================
 // Security Middleware (Task 1)
@@ -37,6 +44,8 @@ const ALLOWED_ORIGINS = [
   process.env.FRONTEND_URL,
   'http://localhost:5173',
   'http://localhost:5174',
+  'http://localhost:5175',
+  'http://localhost:5176',
 ].filter(Boolean);
 
 app.use(cors({
@@ -96,6 +105,9 @@ app.use('/api/auth', authRoutes);
 app.use('/api/admin', adminRoutes);
 app.use('/api/patients', patientRoutes);
 app.use('/api/companies', companyRoutes);
+app.use('/api/checkins', checkinRoutes);
+app.use('/api/clinical', clinicalRoutes);
+app.use('/api/alerts', alertRoutes);
 
 // 404 handler
 app.use((req, res) => {
