@@ -1,5 +1,7 @@
 import { BrowserRouter, Routes, Route, Navigate, Outlet, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { useEffect } from 'react';
+import { useDispatch } from 'react-redux';
 import { useAuth } from './hooks/useAuth';
 import LoginPage from './pages/auth/LoginPage';
 import LanguageToggle from './components/atoms/LanguageToggle';
@@ -14,6 +16,21 @@ function ProtectedRoute({ children }) {
   const { isAuthenticated } = useAuth();
   if (!isAuthenticated) return <Navigate to="/login" replace />;
   return children;
+}
+
+function SocketManager() {
+  const { isAuthenticated } = useAuth();
+  const dispatch = useDispatch();
+
+  useEffect(() => {
+    if (isAuthenticated) {
+      dispatch({ type: 'socket/connect' });
+    } else {
+      dispatch({ type: 'socket/disconnect' });
+    }
+  }, [isAuthenticated, dispatch]);
+
+  return null;
 }
 
 // Layout wrapper for all protected pages
@@ -69,6 +86,7 @@ function DashboardPlaceholder() {
 function App() {
   return (
     <BrowserRouter>
+      <SocketManager />
       <Routes>
         <Route path="/login" element={<LoginPage />} />
         <Route
