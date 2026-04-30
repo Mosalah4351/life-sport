@@ -5,6 +5,7 @@ const jwt = require('jsonwebtoken');
 const app = require('./src/app');
 const connectDB = require('./src/config/database');
 const initSocketBridge = require('./src/events/socketBridge');
+const initAbsenceDetection = require('./src/jobs/absenceDetection');
 require('dotenv').config();
 
 const PORT = process.env.PORT || 3001;
@@ -65,6 +66,11 @@ async function startServer() {
 
     // Initialize EventBus -> Socket Bridge
     initSocketBridge(io);
+
+    // Initialize cron jobs
+    if (process.env.CRON_ENABLED !== 'false') {
+      initAbsenceDetection();
+    }
 
     const server = httpServer.listen(PORT, HOST, () => {
       console.log(`Life Sport API server running on http://${HOST}:${PORT}`);
