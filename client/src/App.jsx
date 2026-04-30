@@ -1,10 +1,14 @@
 import { BrowserRouter, Routes, Route, Navigate, Outlet, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useEffect } from 'react';
-import { useDispatch } from 'react-redux';
+import { useDispatch, useSelector } from 'react-redux';
+import { Bell } from 'lucide-react';
 import { useAuth } from './hooks/useAuth';
 import LoginPage from './pages/auth/LoginPage';
 import LanguageToggle from './components/atoms/LanguageToggle';
+import AlertBadge from './components/atoms/AlertBadge';
+import AlertContainer from './components/organisms/AlertContainer';
+import { markAlertsRead } from './store/slices/alertSlice';
 import PatientsListPage from './pages/patients/PatientsListPage';
 import PatientRegistrationPage from './pages/patients/PatientRegistrationPage';
 import PatientProfilePage from './pages/patients/PatientProfilePage';
@@ -38,6 +42,13 @@ function DashboardLayout() {
   const { t } = useTranslation();
   const { logout } = useAuth();
   const navigate = useNavigate();
+  const dispatch = useDispatch();
+  const unreadCount = useSelector((state) => state.alerts.unreadCount);
+
+  const handleNotificationsClick = () => {
+    dispatch(markAlertsRead());
+    // In the future: navigate('/dashboard/alerts') or open a popover
+  };
 
   return (
     <div className="min-h-screen bg-surface-50">
@@ -53,6 +64,15 @@ function DashboardLayout() {
             <button onClick={() => navigate('/checkins')} className="hover:text-primary-600 transition-colors">{t('nav.checkins')}</button>
           </nav>
           <div className="flex items-center gap-3 border-s border-surface-200 ps-4">
+            <button
+              type="button"
+              onClick={handleNotificationsClick}
+              className="relative p-2 text-surface-500 hover:text-surface-700 hover:bg-surface-100 rounded-full transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500"
+              aria-label={t('alerts.notifications', 'Notifications')}
+            >
+              <Bell className="w-5 h-5" />
+              <AlertBadge count={unreadCount} />
+            </button>
             <LanguageToggle />
             <button
               type="button"
@@ -68,6 +88,7 @@ function DashboardLayout() {
       <main>
         <Outlet />
       </main>
+      <AlertContainer />
     </div>
   );
 }
