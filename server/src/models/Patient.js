@@ -1,5 +1,78 @@
 const mongoose = require('mongoose');
 
+const clinicalNoteSchema = new mongoose.Schema({
+  body: {
+    type: String,
+    required: true
+  },
+  severity: {
+    type: String,
+    enum: ['info', 'warning', 'critical'],
+    default: 'info'
+  },
+  isActive: {
+    type: Boolean,
+    default: true
+  },
+  createdBy: {
+    type: mongoose.Schema.Types.ObjectId,
+    ref: 'User',
+    required: true
+  },
+  deactivatedAt: {
+    type: Date,
+    default: null
+  },
+  deactivatedBy: {
+    type: mongoose.Schema.Types.ObjectId,
+    ref: 'User',
+    default: null
+  }
+}, { timestamps: true });
+
+const doctorVisitNoteSchema = new mongoose.Schema({
+  body: {
+    type: String,
+    required: true
+  },
+  doctorType: {
+    type: String,
+    required: true
+  },
+  visitDate: {
+    type: Date,
+    default: Date.now
+  },
+  instructions: {
+    type: String,
+    default: null
+  },
+  // DOC-03/04: Acknowledgment status
+  acknowledged: {
+    type: Boolean,
+    default: false
+  },
+  acknowledgedBy: {
+    type: mongoose.Schema.Types.ObjectId,
+    ref: 'User',
+    default: null
+  },
+  acknowledgedAt: {
+    type: Date,
+    default: null
+  },
+  ackComment: {
+    type: String,
+    trim: true,
+    default: null
+  },
+  createdBy: {
+    type: mongoose.Schema.Types.ObjectId,
+    ref: 'User',
+    required: true
+  }
+}, { timestamps: true });
+
 const patientSchema = new mongoose.Schema({
   // Core fields (populated in Phase 3)
   name: {
@@ -87,6 +160,38 @@ const patientSchema = new mongoose.Schema({
     type: String,
     default: null
   },
+
+  // Clinical artifacts (Phase 5)
+  clinicalNotes: [clinicalNoteSchema],
+
+  doctorVisitNotes: [doctorVisitNoteSchema],
+
+  treatmentProgram: [{
+    modality: {
+      type: String,
+      required: [true, 'Modality name is required']
+    },
+    durationMinutes: {
+      type: Number,
+      required: [function() {
+        return this.isActive === true;
+      }, 'Duration is required for active modalities'],
+      validate: {
+        validator: function(v) {
+          // If not active, null/undefined is fine. If active, must be integer > 0.
+          if (this.isActive) {
+            return Number.isInteger(v) && v > 0;
+          }
+          return v === null || v === undefined || (Number.isInteger(v) && v >= 0);
+        },
+        message: 'Active treatment rows must have an integer duration greater than 0'
+      }
+    },
+    isActive: {
+      type: Boolean,
+      default: true
+    }
+  }],
 
   // Reserved for future multi-branch support (NFR-SCALE-03)
   branch_id: {

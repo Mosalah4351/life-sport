@@ -16,8 +16,8 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 2: Bilingual Infrastructure** - RTL/LTR i18n, responsive layout, accessibility baseline (completed 2026-04-28)
 - [x] **Phase 3: Patient & Company Data** - Patient registration, QR codes, company contracts, session balance, self-pay pricing (completed 2026-04-28)
 - [x] **Phase 4: Check-in & Attendance** - QR scan, manual check-in, atomic balance decrement, session limits, offline queue (completed 2026-04-28)
-- [ ] **Phase 5: Clinical Features** - Clinical notes, doctor visit notes, treatment programs
-- [ ] **Phase 6: Real-Time Alerts & Absence Detection** - Socket.IO push, EventBus, cron absence checker, SMS via Twilio
+- [x] **Phase 5: Clinical Features** - Clinical notes, doctor visit notes, treatment programs (completed 2026-04-30)
+- [x] **Phase 6: Real-Time Alerts & Absence Detection** - Socket.IO push, EventBus, cron absence checker, SMS via Twilio (completed 2026-04-30)
 - [ ] **Phase 7: Dashboard & Patient Portal** - Admin dashboard, read-only patient self-service portal
 - [ ] **Phase 8: NFR Hardening** - Performance targets, reliability, scalability, 70% service test coverage, Postman docs
 
@@ -147,7 +147,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8
 | 2. Bilingual Infrastructure | 3/3 | Complete   | 2026-04-28 |
 | 3. Patient & Company Data | 4/4 | Complete   | 2026-04-28 |
 | 4. Check-in & Attendance | 4/4 | Complete   | 2026-04-28 |
-| 5. Clinical Features | 0/? | Not started | - |
-| 6. Real-Time Alerts & Absence Detection | 0/? | Not started | - |
+| 5. Clinical Features | 3/3 | Complete | 2026-04-30 |
+| 6. Real-Time Alerts & Absence Detection | 6/6 | Complete | 2026-04-30 |
 | 7. Dashboard & Patient Portal | 0/? | Not started | - |
 | 8. NFR Hardening | 0/? | Not started | - |

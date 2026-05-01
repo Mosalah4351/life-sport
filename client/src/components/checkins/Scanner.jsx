@@ -15,9 +15,17 @@ const Scanner = ({ onScan, active = true }) => {
   const containerId = 'qr-reader';
 
   useEffect(() => {
+    let isMounted = true;
+
     if (!active) {
       if (scannerRef.current) {
-        scannerRef.current.stop().catch(err => console.warn('Error stopping scanner:', err));
+        try {
+          const scanner = scannerRef.current;
+          const isScanning = scanner.isScanning || (typeof scanner.getState === 'function' && scanner.getState() === 2);
+          if (isScanning) {
+            scanner.stop().catch(err => console.warn('Error stopping scanner:', err));
+          }
+        } catch (e) {}
       }
       return;
     }
@@ -33,7 +41,7 @@ const Scanner = ({ onScan, active = true }) => {
         const config = {
           fps: 10,
           qrbox: { width: 250, height: 250 },
-          aspectRatio: 1.0, // Better compatibility with iOS
+          aspectRatio: 1.0, 
           formatsToSupport: [Html5QrcodeSupportedFormats.QR_CODE]
         };
 
@@ -41,30 +49,53 @@ const Scanner = ({ onScan, active = true }) => {
           { facingMode: "environment" },
           config,
           (decodedText) => {
-            // Success: decodedText is the patient ID
-            onScan(decodedText);
+            if (isMounted) onScan(decodedText);
           },
-          (errorMessage) => {
-            // Silence common scanning noise (e.g. "QR code not found")
-          }
+          () => {} // Ignore scan errors
         );
         
-        setInitializing(false);
+        if (!isMounted) {
+          // Component unmounted while the camera was starting up.
+          // Stop it immediately so it doesn't stay open in the background.
+          html5QrCode.stop().then(() => {
+            try { html5QrCode.clear(); } catch(e) {}
+          }).catch(() => {});
+        } else {
+          setInitializing(false);
+        }
       } catch (err) {
-        console.error('Scanner Error:', err);
-        setError(err.name === 'NotAllowedError' ? 'camera_denied' : 'scanner_error');
-        setInitializing(false);
+        console.error('Scanner Start Error:', err);
+        // Only show error if we are still active
+        if (isMounted && active) {
+          setError(err.name === 'NotAllowedError' ? 'camera_denied' : 'scanner_error');
+          setInitializing(false);
+        }
       }
     };
 
     startScanner();
 
     return () => {
-      if (scannerRef.current && scannerRef.current.isScanning) {
-        scannerRef.current.stop().catch(err => console.warn('Cleanup error:', err));
+      isMounted = false;
+      if (scannerRef.current) {
+        const scanner = scannerRef.current;
+        const isScanning = scanner.isScanning || (typeof scanner.getState === 'function' && scanner.getState() === 2);
+        
+        if (isScanning) {
+          scanner.stop()
+            .then(() => {
+              try { scanner.clear(); } catch(e) {}
+            })
+            .catch(() => {
+              // Silently ignore cleanup errors during unmount to prevent React flicker
+            });
+        } else {
+          try { scanner.clear(); } catch(e) {}
+        }
+        scannerRef.current = null;
       }
     };
-  }, [active, onScan]);
+  }, [active, onScan, containerId]);
 
   return (
     <div className="flex flex-col items-center justify-center w-full max-w-md mx-auto overflow-hidden rounded-xl border-2 border-slate-200 bg-slate-50 aspect-square relative">

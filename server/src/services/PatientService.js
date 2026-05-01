@@ -184,6 +184,7 @@ class PatientService {
   _formatPatient(patient) {
     const p = patient.toObject ? patient.toObject() : patient;
     const balance = p.sessionBalance ?? 0;
+    p.id = p._id.toString();
     p.balanceAlert = balance === 0 ? 'critical' : balance <= 2 ? 'warning' : null;
     return p;
   }

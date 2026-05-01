@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route, Navigate, Outlet, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { Bell } from 'lucide-react';
 import { useAuth } from './hooks/useAuth';
@@ -8,6 +8,7 @@ import LoginPage from './pages/auth/LoginPage';
 import LanguageToggle from './components/atoms/LanguageToggle';
 import AlertBadge from './components/atoms/AlertBadge';
 import AlertContainer from './components/organisms/AlertContainer';
+import AlertPopover from './components/organisms/AlertPopover';
 import { markAlertsRead } from './store/slices/alertSlice';
 import PatientsListPage from './pages/patients/PatientsListPage';
 import PatientRegistrationPage from './pages/patients/PatientRegistrationPage';
@@ -45,9 +46,11 @@ function DashboardLayout() {
   const dispatch = useDispatch();
   const unreadCount = useSelector((state) => state.alerts.unreadCount);
 
+  const [isPopoverOpen, setIsPopoverOpen] = useState(false);
+
   const handleNotificationsClick = () => {
     dispatch(markAlertsRead());
-    // In the future: navigate('/dashboard/alerts') or open a popover
+    setIsPopoverOpen(!isPopoverOpen);
   };
 
   return (
@@ -63,7 +66,7 @@ function DashboardLayout() {
             <button onClick={() => navigate('/companies')} className="hover:text-primary-600 transition-colors">{t('nav.companies')}</button>
             <button onClick={() => navigate('/checkins')} className="hover:text-primary-600 transition-colors">{t('nav.checkins')}</button>
           </nav>
-          <div className="flex items-center gap-3 border-s border-surface-200 ps-4">
+          <div className="flex items-center gap-3 border-s border-surface-200 ps-4 relative">
             <button
               type="button"
               onClick={handleNotificationsClick}
@@ -73,6 +76,11 @@ function DashboardLayout() {
               <Bell className="w-5 h-5" />
               <AlertBadge count={unreadCount} />
             </button>
+            
+            <AlertPopover 
+              isOpen={isPopoverOpen} 
+              onClose={() => setIsPopoverOpen(false)} 
+            />
             <LanguageToggle />
             <button
               type="button"

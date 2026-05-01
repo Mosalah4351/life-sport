@@ -8,6 +8,7 @@ import Badge from '../../components/atoms/Badge';
 import Button from '../../components/atoms/Button';
 import Modal from '../../components/atoms/Modal';
 import Spinner from '../../components/atoms/Spinner';
+import ClinicalManagement from '../../components/patients/ClinicalManagement';
 
 const STATUS_OPTIONS = ['active', 'on_hold', 'discharged'];
 const STATUS_VARIANT = { active: 'success', on_hold: 'warning', discharged: 'neutral' };
@@ -111,6 +112,14 @@ export default function PatientProfilePage() {
               </div>
             </div>
           )}
+
+          {/* Clinical Management Section (Phase 5) */}
+          <div className="no-print">
+            <ClinicalManagement 
+              patient={patient} 
+              onUpdate={() => dispatch(fetchPatient(id))} 
+            />
+          </div>
         </div>
 
         {/* Sidebar */}

@@ -1,6 +1,8 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import { useTranslation } from 'react-i18next';
+import { useNavigate } from 'react-router-dom';
 import Badge from '../atoms/Badge';
+import Button from '../atoms/Button';
 
 /**
  * Confirmation Card for successful check-ins.
@@ -8,11 +10,7 @@ import Badge from '../atoms/Badge';
  */
 const ConfirmationCard = ({ patient, status, onDismiss }) => {
   const { t } = useTranslation();
-
-  useEffect(() => {
-    const timer = setTimeout(onDismiss, 3000);
-    return () => clearTimeout(timer);
-  }, [onDismiss]);
+  const navigate = useNavigate();
 
   const isQueued = status === 'queued';
 
@@ -35,20 +33,37 @@ const ConfirmationCard = ({ patient, status, onDismiss }) => {
         {isQueued ? t('checkins.queued_successfully') : t('checkins.checked_in_successfully')}
       </p>
 
-      <div className="flex items-center gap-3 bg-slate-50 px-4 py-2 rounded-full border border-slate-100">
+      <div className="flex items-center gap-3 bg-slate-50 px-4 py-2 rounded-full border border-slate-100 mb-6">
         <span className="text-sm font-medium text-slate-500">{t('patients.sessionBalance')}:</span>
         <Badge 
-          variant={patient.sessionBalance <= 2 ? (patient.sessionBalance === 0 ? 'error' : 'warning') : 'success'}
+          variant={patient.sessionBalance <= 2 ? (patient.sessionBalance === 0 ? 'critical' : 'warning') : 'success'}
         >
           {patient.sessionBalance}
         </Badge>
       </div>
 
       {isQueued && (
-        <Badge variant="warning" className="mt-4">
+        <Badge variant="warning" className="mb-6">
           {t('checkins.will_sync_on_reconnect')}
         </Badge>
       )}
+
+      <div className="w-full flex flex-col gap-3">
+        <Button 
+          fullWidth
+          onClick={() => navigate(`/patients/${patient.id}`)}
+        >
+          {t('patients.viewProfile')}
+        </Button>
+        
+        <Button 
+          fullWidth 
+          variant="secondary"
+          onClick={onDismiss}
+        >
+          {t('checkins.next_checkin')}
+        </Button>
+      </div>
     </div>
   );
 };

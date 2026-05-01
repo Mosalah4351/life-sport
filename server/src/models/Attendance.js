@@ -34,7 +34,11 @@ const attendanceSchema = new mongoose.Schema({
     type: String,
     required: true,
     index: true
-  }
+  },
+  acknowledgedClinicalNotes: [{
+    type: mongoose.Schema.Types.ObjectId,
+    ref: 'Patient.clinicalNotes'
+  }]
 }, {
   timestamps: true
 });

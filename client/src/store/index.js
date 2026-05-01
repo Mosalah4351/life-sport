@@ -3,6 +3,7 @@ import authReducer from './slices/authSlice';
 import patientReducer from './slices/patientSlice';
 import checkinReducer from './slices/checkinSlice';
 import alertReducer from './slices/alertSlice';
+import clinicalReducer from './slices/clinicalSlice';
 import socketMiddleware from './middleware/socketMiddleware';
 
 export const store = configureStore({
@@ -11,6 +12,7 @@ export const store = configureStore({
     patients: patientReducer,
     checkin: checkinReducer,
     alerts: alertReducer,
+    clinical: clinicalReducer,
   },
   middleware: (getDefaultMiddleware) => 
     getDefaultMiddleware().concat(socketMiddleware),

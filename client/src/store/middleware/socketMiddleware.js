@@ -15,7 +15,11 @@ const socketMiddleware = (store) => {
         const token = store.getState().auth.token;
         if (!token) break;
 
-        socket = io(import.meta.env.VITE_API_URL || '/', {
+        const apiUrl = import.meta.env.VITE_API_URL || '/';
+        // Extract origin to avoid connecting to an invalid namespace (e.g. /api)
+        const socketUrl = apiUrl.startsWith('http') ? new URL(apiUrl).origin : '/';
+
+        socket = io(socketUrl, {
           auth: { token },
           reconnection: true,
           reconnectionAttempts: Infinity,

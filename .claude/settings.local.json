@@ -2,7 +2,10 @@
   "permissions": {
     "allow": [
       "Skill(gsd-quick)",
-      "Bash(node *)"
+      "Bash(node *)",
+      "WebFetch(domain:mongoosejs.com)",
+      "WebFetch(domain:react-hook-form.com)",
+      "Skill(gsd-ui-phase)"
     ]
   }
 }

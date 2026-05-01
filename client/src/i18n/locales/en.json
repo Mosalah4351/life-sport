@@ -1,7 +1,9 @@
 {
   "app": {
     "name": "Life Sport",
-    "tagline": "Physical Therapy Center"
+    "tagline": "Physical Therapy Center",
+    "action_dismiss": "Dismiss",
+    "view_all": "View all activity"
   },
   "nav": {
     "dashboard": "Dashboard",
@@ -10,6 +12,13 @@
     "companies": "Companies",
     "settings": "Settings",
     "logout": "Logout"
+  },
+  "alerts": {
+    "notifications": "Notifications",
+    "empty": "No notifications right now.",
+    "action_contacted": "Contacted",
+    "action_dismiss": "Dismiss",
+    "view_all": "View all activity"
   },
   "auth": {
     "login": "Login",
@@ -62,7 +71,8 @@
     },
     "days": { "Saturday": "Sat", "Sunday": "Sun", "Monday": "Mon", "Tuesday": "Tue", "Wednesday": "Wed", "Thursday": "Thu", "Friday": "Fri" },
     "status": { "active": "Active", "on_hold": "On Hold", "discharged": "Discharged" },
-    "noBilling": "No Company (Self-pay)", "selectContract": "Select Contract", "back": "Back"
+    "noBilling": "No Company (Self-pay)", "selectContract": "Select Contract", "back": "Back",
+    "viewProfile": "View Profile"
   },
   "companies": {
     "title": "Companies", "addCompany": "Add Company", "addContract": "Add Contract",
@@ -123,7 +133,40 @@
     },
     "blocked_reasons": {
       "zero_balance": "Insufficient balance",
+      "unread_doctor_notes": "Unread doctor notes require acknowledgment",
       "unknown": "Unknown error"
+    },
+    "session": {
+      "title": "Clinical Session Summary",
+      "proceed": "Proceed to Session",
+      "acknowledge": "Acknowledge",
+      "acknowledged": "Acknowledged",
+      "minutes": "min",
+      "clinical_notes": "Clinical Alerts & Notes",
+      "doctor_notes": "Doctor Visit Notes",
+      "treatment_program": "Treatment Program",
+      "unread": "Unread",
+      "critical": "Critical",
+      "warning": "Warning",
+      "info": "Information",
+      "no_notes": "No notes for this session",
+      "no_program": "No active treatment program",
+      "modality": "Modality",
+      "duration": "Duration (min)"
     }
+  },
+  "clinical": {
+    "clinical_notes": "Clinical Notes",
+    "doctor_notes": "Doctor Visit Notes",
+    "treatment_program": "Treatment Program",
+    "add_note": "Add Clinical Note",
+    "add_doctor_visit": "Add Doctor Visit",
+    "update_treatment": "Add Modality",
+    "deactivate": "Deactivate",
+    "severity": "Severity",
+    "visit_date": "Visit Date",
+    "doctor_type": "Doctor Type",
+    "instructions": "Instructions",
+    "save_success": "Saved successfully"
   }
 }

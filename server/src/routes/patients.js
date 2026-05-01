@@ -4,9 +4,9 @@ const PatientController = require('../controllers/PatientController');
 const { authenticate } = require('../middleware/auth');
 const { guard } = require('../middleware/rbac');
 
-// All patient routes require authentication and admin role
+// All patient routes require authentication
 router.use(authenticate);
-router.use(guard(['admin']));
+router.use(guard(['admin', 'receptionist', 'physio']));
 
 // Duplicate phone check (GET /api/patients/check-phone?phone=...)
 router.get('/check-phone', PatientController.checkDuplicatePhone.bind(PatientController));

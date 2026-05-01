@@ -4,6 +4,10 @@ const Patient = require('../models/Patient');
 const Attendance = require('../models/Attendance');
 const AuditLog = require('../models/AuditLog');
 const eventBus = require('../events/eventBus');
+const ClinicalSessionService = require('./ClinicalSessionService');
+
+// In-memory lock to prevent parallel race conditions on the same patient
+const processingPatients = new Set();
 
 class CheckinService {
   /**
@@ -16,13 +20,42 @@ class CheckinService {
    * @returns {Object} - Result object containing status (success/warn/blocked) and data.
    */
   async checkIn(patientId, method, actorId, override = null) {
-    const patient = await Patient.findById(patientId);
+    // 0. Memory Guard: Prevent parallel processing for same patient
+    if (processingPatients.has(patientId)) {
+      console.log(`[CheckinService] Blocked parallel request for Patient: ${patientId}`);
+      return { status: 'loading', message: 'processing_already' };
+    }
+
+    try {
+      processingPatients.add(patientId);
+      console.log(`[CheckinService] Starting check-in for Patient ID: ${patientId}, Method: ${method}, Actor: ${actorId}, Override: ${override}`);
+      
+      // 1a. Deduplication Guard: Check for duplicate scan within 5 seconds in DB
+      const now = new Date();
+      const recentAttendance = await Attendance.findOne({
+        patientId,
+        timestamp: { $gte: new Date(now.getTime() - 5000) }
+      });
+      if (recentAttendance) {
+        console.log(`[CheckinService] Deduplicated (DB): Patient ${patientId} checked in ${now.getTime() - recentAttendance.timestamp.getTime()}ms ago.`);
+        const patient = await Patient.findById(patientId);
+        return { 
+          status: 'success', 
+          duplicate: true,
+          patient: this._formatPatientSummary(patient),
+          attendance: recentAttendance
+        };
+      }
+      
+      const patient = await Patient.findById(patientId);
     if (!patient) {
+      console.warn(`[CheckinService] Patient NOT FOUND: ${patientId}`);
       throw new Error('Patient not found');
     }
 
+    console.log(`[CheckinService] Found Patient: ${patient.name}, Balance: ${patient.sessionBalance}, Status: ${patient.status}`);
+
     const CAIRO_TZ = 'Africa/Cairo';
-    const now = new Date();
     const dayKey = formatInTimeZone(now, CAIRO_TZ, 'yyyy-MM-dd');
     
     // Compute week and month boundaries in Cairo time for limit checks
@@ -36,6 +69,18 @@ class CheckinService {
       return { 
         status: 'blocked', 
         reason: 'zero_balance',
+        patient: this._formatPatientSummary(patient)
+      };
+    }
+
+    // 1.5 Hard Block: Unread Doctor Notes (DOC-03)
+    // D-12: Blocking gate for unread doctor notes.
+    const clinicalGate = await ClinicalSessionService.checkProceedGate(patientId);
+    if (!clinicalGate.canProceed) {
+      console.log(`[CheckinService] (X) Blocked by Clinical Gate: ${clinicalGate.reason}`);
+      return {
+        status: 'blocked',
+        reason: clinicalGate.reason,
         patient: this._formatPatientSummary(patient)
       };
     }
@@ -91,21 +136,27 @@ class CheckinService {
     }
 
     // 4. Atomic Decrement (D-04/5)
-    // We only decrement if balance > 0 to prevent race conditions.
-    const updatedPatient = await Patient.findOneAndUpdate(
-      { _id: patientId, sessionBalance: { $gt: 0 } },
-      { $inc: { sessionBalance: -1 } },
-      { new: true }
+    // We use updateOne with $inc for maximum atomicity and performance
+    const mongoose = require('mongoose');
+    const updateResult = await Patient.updateOne(
+      { _id: new mongoose.Types.ObjectId(patientId), sessionBalance: { $gt: 0 } },
+      { $inc: { sessionBalance: -1 } }
     );
 
-    if (!updatedPatient) {
-      // Re-evaluate if we raced to zero
-      return { 
-        status: 'blocked', 
-        reason: 'zero_balance',
-        patient: this._formatPatientSummary(patient)
-      };
+    if (updateResult.modifiedCount === 0) {
+      // Re-fetch to see if balance hit zero
+      const rePatient = await Patient.findById(patientId);
+      if (rePatient.sessionBalance <= 0) {
+        return { 
+          status: 'blocked', 
+          reason: 'zero_balance',
+          patient: this._formatPatientSummary(rePatient)
+        };
+      }
+      throw new Error('Update failed');
     }
+
+    const updatedPatient = await Patient.findById(patientId);
 
     // 5. Create Attendance Record
     const attendance = await Attendance.create({
@@ -145,7 +196,11 @@ class CheckinService {
       patient: this._formatPatientSummary(updatedPatient),
       attendance
     };
+  } finally {
+    // Always release the memory lock
+    processingPatients.delete(patientId);
   }
+}
 
   /**
    * Formats patient data for check-in response.

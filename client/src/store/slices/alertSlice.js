@@ -7,7 +7,7 @@ export const fetchCatchupAlerts = createAsyncThunk(
   async (_, { rejectWithValue }) => {
     try {
       // Assuming we fetch active alerts
-      const response = await api.get('/api/alerts', { params: { status: 'active' } });
+      const response = await api.get('/alerts', { params: { status: 'active' } });
       return response.data.data;
     } catch (error) {
       return rejectWithValue(error.response?.data?.error || 'Failed to fetch alerts');
@@ -20,7 +20,7 @@ export const acknowledgeAlert = createAsyncThunk(
   'alerts/acknowledge',
   async (alertId, { rejectWithValue }) => {
     try {
-      const response = await api.put(`/api/alerts/${alertId}/acknowledge`);
+      const response = await api.put(`/alerts/${alertId}/acknowledge`);
       return response.data.data;
     } catch (error) {
       return rejectWithValue(error.response?.data?.error || 'Failed to acknowledge alert');
@@ -33,7 +33,7 @@ export const resolveAlert = createAsyncThunk(
   'alerts/resolve',
   async ({ alertId, action }, { rejectWithValue }) => {
     try {
-      const response = await api.put(`/api/alerts/${alertId}/resolve`, { action });
+      const response = await api.put(`/alerts/${alertId}/resolve`, { action });
       return response.data.data;
     } catch (error) {
       return rejectWithValue(error.response?.data?.error || 'Failed to resolve alert');

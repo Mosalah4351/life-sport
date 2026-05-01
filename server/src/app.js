@@ -25,6 +25,8 @@ const companyRoutes = require('./routes/companies');
 const checkinRoutes = require('./routes/checkins');
 const clinicalRoutes = require('./routes/clinical');
 const alertRoutes = require('./routes/alerts');
+const dashboardRoutes = require('./routes/dashboardRoutes');
+const patientPortalRoutes = require('./routes/patientPortalRoutes');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -108,6 +110,8 @@ app.use('/api/companies', companyRoutes);
 app.use('/api/checkins', checkinRoutes);
 app.use('/api/clinical', clinicalRoutes);
 app.use('/api/alerts', alertRoutes);
+app.use('/api/dashboard', dashboardRoutes);
+app.use('/api/portal', patientPortalRoutes);
 
 // 404 handler
 app.use((req, res) => {

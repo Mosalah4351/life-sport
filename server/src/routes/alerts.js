@@ -1,9 +1,9 @@
 const express = require('express');
 const router = express.Router();
 const AlertController = require('../controllers/AlertController');
-const { protect } = require('../middleware/auth');
+const { authenticate } = require('../middleware/auth');
 
-router.use(protect);
+router.use(authenticate);
 
 router.get('/', AlertController.getAlerts);
 router.put('/:id/acknowledge', AlertController.acknowledgeAlert);

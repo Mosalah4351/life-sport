@@ -13,6 +13,9 @@ import Scanner from '../../components/checkins/Scanner';
 import ManualSearch from '../../components/checkins/ManualSearch';
 import ConfirmationCard from '../../components/checkins/ConfirmationCard';
 import OverrideModal from '../../components/checkins/OverrideModal';
+import CheckinClinicalModal from '../../components/clinical/CheckinClinicalModal';
+import SessionClinicalSummary from '../../components/clinical/SessionClinicalSummary';
+import { fetchClinicalSession, openModal, resetClinicalSession } from '../../store/slices/clinicalSlice';
 import Modal from '../../components/atoms/Modal';
 import Button from '../../components/atoms/Button';
 import Badge from '../../components/atoms/Badge';
@@ -30,36 +33,88 @@ const CheckinPage = () => {
     currentPatient, 
     warnings, 
     pendingSyncCount,
-    error 
+    error,
+    attendance,
+    isSyncing
   } = useSelector((state) => state.checkin);
+  const { user } = useSelector((state) => state.auth);
 
   const [activeTab, setActiveTab] = useState('qr'); // 'qr' | 'manual'
   const [targetPatientId, setTargetPatientId] = useState(null);
+  const scanInProgress = React.useRef(false);
+  const lastScannedId = React.useRef(null);
+  const lastScannedAt = React.useRef(0);
+  const lastInteractionAt = React.useRef(0);
+
+  // Mount/Unmount tracking for debugging
+
 
   // Load initial pending count
   useEffect(() => {
     dispatch(fetchPendingCount());
     
     // Auto-sync attempt on mount
-    if (navigator.onLine) {
+    if (navigator.onLine && !isSyncing) {
       dispatch(syncOfflineQueue());
     }
 
     // Window online listener for auto-sync
-    const handleOnline = () => dispatch(syncOfflineQueue());
+    const handleOnline = () => {
+      if (!isSyncing) dispatch(syncOfflineQueue());
+    };
     window.addEventListener('online', handleOnline);
-    return () => window.removeEventListener('online', handleOnline);
-  }, [dispatch]);
+    return () => {
+      window.removeEventListener('online', handleOnline);
+    };
+  }, [dispatch, isSyncing]);
 
   // Handle Scan
-  const handleScan = (patientId) => {
-    if (status === 'loading' || status === 'success') return;
-    setTargetPatientId(patientId);
-    dispatch(performCheckin({ patientId, method: 'qr' }));
-  };
+  const handleScan = React.useCallback((patientId) => {
+    // Global lock check (survives re-mounts)
+    if (window.__SCAN_LOCK || status !== 'idle') return;
+    
+    const now = Date.now();
+    // Interaction guard: ignore everything for 1 second after a manual reset/close
+    if (now - lastInteractionAt.current < 1000) {
+      return;
+    }
+    
+    // Trim whitespace/newlines
+    let cleanId = patientId?.trim();
+    if (!cleanId) return;
+
+    // Smart Extraction
+    if (cleanId.includes('/')) {
+      const parts = cleanId.split('/');
+      const filteredParts = parts.filter(p => p.length > 0);
+      cleanId = filteredParts[filteredParts.length - 1];
+    }
+
+    console.log('[CheckinPage] QR Scanned (Processing):', cleanId);
+    
+    // Cooldown check: ignore same ID within 3 seconds
+    if (cleanId === lastScannedId.current && (now - lastScannedAt.current) < 3000) {
+      return;
+    }
+
+    lastScannedId.current = cleanId;
+    lastScannedAt.current = now;
+    
+    window.__SCAN_LOCK = true; // Set global lock
+    setTargetPatientId(cleanId);
+    dispatch(performCheckin({ patientId: cleanId, method: 'qr' }));
+  }, [status, dispatch]);
+
+  // Reset scan lock only when the user explicitly resets the view
+  useEffect(() => {
+    if (status === 'idle') {
+      window.__SCAN_LOCK = false;
+    }
+  }, [status]);
 
   // Handle Manual Selection
   const handleManualSelect = (patient) => {
+    if (scanInProgress.current) return;
     setTargetPatientId(patient.id);
     dispatch(performCheckin({ patientId: patient.id, method: 'manual' }));
   };
@@ -71,6 +126,31 @@ const CheckinPage = () => {
       method: activeTab, 
       override: reason 
     }));
+  };
+
+  // Effect to handle clinical modal trigger (D-02, D-04)
+  useEffect(() => {
+    const isClinicalUser = user?.role === 'admin' || user?.role === 'physio';
+    const isBlockedByDoc = status === 'blocked' && error?.reason === 'unread_doctor_notes';
+    const activePatientId = targetPatientId || currentPatient?.id;
+    
+    if (isClinicalUser && (status === 'success' || isBlockedByDoc) && activePatientId) {
+      dispatch(fetchClinicalSession(activePatientId)).unwrap().then((payload) => {
+        const hasData = payload.clinicalNotes?.length > 0 || 
+                        payload.doctorVisitNotes?.length > 0 || 
+                        payload.treatmentProgram?.length > 0;
+        if (hasData) {
+          dispatch(openModal());
+        }
+      }).catch(err => console.error("Failed to fetch session", err));
+    }
+  }, [status, user, error, targetPatientId, currentPatient, dispatch]);
+
+  const handleClose = () => {
+    // Standard "Next" button resets everything
+    lastInteractionAt.current = Date.now();
+    dispatch(resetCheckin());
+    dispatch(resetClinicalSession());
   };
 
   return (
@@ -118,30 +198,31 @@ const CheckinPage = () => {
         {/* Content */}
         <div className="min-h-[400px]">
           {activeTab === 'qr' ? (
-            <Scanner onScan={handleScan} active={status === 'idle' || status === 'loading'} />
+            <div className={status === 'success' || status === 'queued' ? 'hidden' : 'block'}>
+              <Scanner onScan={handleScan} active={status === 'idle' || status === 'loading'} />
+            </div>
           ) : (
             <ManualSearch onSelect={handleManualSelect} />
           )}
         </div>
 
-        {/* Reset Button (Visible after check-in) */}
-        {(status === 'success' || status === 'queued') && (
-          <div className="mt-8 flex justify-center">
-            <Button onClick={() => dispatch(resetCheckin())} variant="secondary">
-              {t('checkins.next_checkin')}
-            </Button>
-          </div>
-        )}
       </div>
 
       {/* Popups & Modals */}
       {(status === 'success' || status === 'queued') && currentPatient && (
-        <ConfirmationCard 
-          patient={currentPatient} 
-          status={status}
-          onDismiss={() => dispatch(resetCheckin())} 
-        />
+        <div className="space-y-4">
+          <ConfirmationCard 
+            patient={currentPatient}
+            status={status}
+            onDismiss={handleClose}
+          />
+          <SessionClinicalSummary />
+        </div>
       )}
+
+      <CheckinClinicalModal
+        patientId={targetPatientId || currentPatient?.id}
+      />
 
       <OverrideModal
         isOpen={status === 'warn'}
@@ -152,7 +233,7 @@ const CheckinPage = () => {
       />
 
       <Modal
-        isOpen={status === 'blocked'}
+        isOpen={status === 'blocked' && error?.reason !== 'unread_doctor_notes'}
         onClose={() => dispatch(resetCheckin())}
         title={t('checkins.checkin_blocked')}
       >
@@ -178,7 +259,7 @@ const CheckinPage = () => {
           onClose={() => dispatch(resetCheckin())}
           title={t('common.error')}
         >
-          <p className="text-slate-600 mb-6">{error?.message || t('common.unknown_error')}</p>
+          <p className="text-slate-600 mb-6">{error?.message || error?.error || t('common.unknown_error')}</p>
           <Button onClick={() => dispatch(resetCheckin())} variant="primary" className="w-full">
             {t('common.retry')}
           </Button>

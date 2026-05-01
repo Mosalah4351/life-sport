@@ -11,6 +11,13 @@
     "settings": "الإعدادات",
     "logout": "تسجيل الخروج"
   },
+  "alerts": {
+    "notifications": "الإشعارات",
+    "empty": "لا توجد إشعارات حالياً.",
+    "action_contacted": "تم التواصل",
+    "action_dismiss": "تجاهل",
+    "view_all": "عرض كل النشاط"
+  },
   "auth": {
     "login": "تسجيل الدخول",
     "phone": "رقم الهاتف",
@@ -68,7 +75,8 @@
     "status": { "active": "نشط", "on_hold": "متوقف", "discharged": "مُخرَّج" },
     "noBilling": "بدون شركة (دفع ذاتي)",
     "selectContract": "اختر العقد",
-    "back": "رجوع"
+    "back": "رجوع",
+    "viewProfile": "عرض الملف الشخصي"
   },
   "companies": {
     "title": "الشركات",
@@ -149,7 +157,41 @@
     },
     "blocked_reasons": {
       "zero_balance": "الرصيد غير كافٍ",
+      "unread_doctor_notes": "توجد ملاحظات طبيب غير مقروءة تتطلب التأكيد",
       "unknown": "خطأ غير معروف"
+    },
+    "session": {
+      "title": "ملخص الجلسة العلاجية",
+      "proceed": "المتابعة للجلسة",
+      "acknowledge": "تأكيد القراءة",
+      "acknowledged": "تم التأكيد",
+      "clinical_notes": "التنبيهات والملاحظات الطبية",
+      "doctor_notes": "ملاحظات زيارة الطبيب",
+      "treatment_program": "البرنامج العلاجي",
+      "unread": "غير مقروء",
+      "critical": "هام جداً",
+      "warning": "تنبيه",
+      "info": "معلومة",
+      "no_notes": "لا توجد ملاحظات لهذه الجلسة",
+      "no_program": "لا يوجد برنامج علاجي نشط",
+      "modality": "الوسيلة",
+      "duration": "المدة (دقيقة)"
     }
+  },
+  "clinical": {
+    "clinical_notes": "الملاحظات الطبية",
+    "doctor_notes": "ملاحظات زيارة الطبيب",
+    "treatment_program": "البرنامج العلاجي",
+    "add_note": "إضافة ملاحظة طبية",
+    "add_doctor_visit": "إضافة زيارة طبيب",
+    "update_treatment": "إضافة وسيلة",
+    "deactivate": "إيقاف",
+    "severity": "الخطورة",
+    "visit_date": "تاريخ الزيارة",
+    "doctor_type": "تخصص الطبيب",
+    "instructions": "التعليمات",
+    "acknowledge": "تأكيد القراءة",
+    "minutes": "دقيقة",
+    "save_success": "تم الحفظ بنجاح"
   }
 }

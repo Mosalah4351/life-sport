@@ -1,3 +1,4 @@
+require('dotenv').config();
 const http = require('http');
 const { Server } = require('socket.io');
 const jwt = require('jsonwebtoken');
@@ -6,7 +7,6 @@ const app = require('./src/app');
 const connectDB = require('./src/config/database');
 const initSocketBridge = require('./src/events/socketBridge');
 const initAbsenceDetection = require('./src/jobs/absenceDetection');
-require('dotenv').config();
 
 const PORT = process.env.PORT || 3001;
 const HOST = process.env.HOST || '0.0.0.0';
@@ -46,6 +46,7 @@ async function startServer() {
         socket.user = decoded; // { id, role }
         next();
       } catch (err) {
+        console.error('Socket authentication failed:', err.message);
         next(new Error('Authentication error'));
       }
     });

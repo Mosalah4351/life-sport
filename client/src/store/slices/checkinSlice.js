@@ -40,6 +40,7 @@ const checkinSlice = createSlice({
     warnings: [],
     pendingSyncCount: 0,
     error: null,
+    isSyncing: false,
   },
   reducers: {
     resetCheckin: (state) => {
@@ -61,13 +62,15 @@ const checkinSlice = createSlice({
         state.error = null;
       })
       .addCase(performCheckin.fulfilled, (state, action) => {
-        const { status, patient, attendance, conditions } = action.payload;
+        const { status, patient, attendance, conditions, reason } = action.payload;
         state.status = status;
         state.currentPatient = patient;
         state.attendance = attendance || null;
         state.warnings = conditions || [];
         
-        if (status === 'queued') {
+        if (status === 'blocked') {
+          state.error = { reason };
+        } else if (status === 'queued') {
           state.pendingSyncCount += 1;
         }
       })
@@ -77,8 +80,14 @@ const checkinSlice = createSlice({
       })
       
       // Sync Queue
+      .addCase(syncOfflineQueue.pending, (state) => {
+        state.isSyncing = true;
+      })
       .addCase(syncOfflineQueue.fulfilled, (state) => {
-        // After sync, we update the count
+        state.isSyncing = false;
+      })
+      .addCase(syncOfflineQueue.rejected, (state) => {
+        state.isSyncing = false;
       })
       
       // Pending Count

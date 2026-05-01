@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { AlertCircle, Info, AlertTriangle, UserMinus } from 'lucide-react';
 import { useDispatch } from 'react-redux';
 import { useTranslation } from 'react-i18next';
-import { acknowledgeAlert } from '../../../store/slices/alertSlice';
+import { acknowledgeAlert } from '../../store/slices/alertSlice';
 
 const AlertToast = ({ alert }) => {
   const { t } = useTranslation();
