@@ -5,6 +5,7 @@ import checkinReducer from './slices/checkinSlice';
 import alertReducer from './slices/alertSlice';
 import clinicalReducer from './slices/clinicalSlice';
 import socketMiddleware from './middleware/socketMiddleware';
+import { dashboardApi } from './api/dashboardApi';
 
 export const store = configureStore({
   reducer: {
@@ -13,7 +14,8 @@ export const store = configureStore({
     checkin: checkinReducer,
     alerts: alertReducer,
     clinical: clinicalReducer,
+    [dashboardApi.reducerPath]: dashboardApi.reducer,
   },
   middleware: (getDefaultMiddleware) => 
-    getDefaultMiddleware().concat(socketMiddleware),
+    getDefaultMiddleware().concat(socketMiddleware, dashboardApi.middleware),
 });

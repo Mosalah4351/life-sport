@@ -1,32 +1,16 @@
-import { io } from 'socket.io-client';
+import { getSocket, disconnectSocket } from '../../services/socket';
 import { alertReceived, fetchCatchupAlerts } from '../slices/alertSlice';
 import { logout } from '../slices/authSlice';
 
 const socketMiddleware = (store) => {
-  let socket = null;
-
   return (next) => (action) => {
     switch (action.type) {
       case 'socket/connect': {
-        if (socket) {
-          socket.disconnect();
-        }
-
         const token = store.getState().auth.token;
         if (!token) break;
 
-        const apiUrl = import.meta.env.VITE_API_URL || '/';
-        // Extract origin to avoid connecting to an invalid namespace (e.g. /api)
-        const socketUrl = apiUrl.startsWith('http') ? new URL(apiUrl).origin : '/';
-
-        socket = io(socketUrl, {
-          auth: { token },
-          reconnection: true,
-          reconnectionAttempts: Infinity,
-          reconnectionDelay: 1000,
-          reconnectionDelayMax: 5000,
-          randomizationFactor: 0.5
-        });
+        const socket = getSocket(token);
+        if (!socket) break;
 
         socket.on('connect', () => {
           console.log('[Socket.IO] Connected');
@@ -74,10 +58,7 @@ const socketMiddleware = (store) => {
       }
 
       case 'socket/disconnect':
-        if (socket) {
-          socket.disconnect();
-          socket = null;
-        }
+        disconnectSocket();
         break;
         
       default:
