@@ -16,6 +16,8 @@ import PatientProfilePage from './pages/patients/PatientProfilePage';
 import CompaniesPage from './pages/companies/CompaniesPage';
 import CheckinPage from './pages/checkins/CheckinPage';
 import QueuePage from './pages/checkins/QueuePage';
+import AdminDashboard from './pages/dashboard/AdminDashboard';
+import PatientPortal from './pages/portal/PatientPortal';
 
 function ProtectedRoute({ children }) {
   const { isAuthenticated } = useAuth();
@@ -41,7 +43,7 @@ function SocketManager() {
 // Layout wrapper for all protected pages
 function DashboardLayout() {
   const { t } = useTranslation();
-  const { logout } = useAuth();
+  const { user, logout } = useAuth();
   const navigate = useNavigate();
   const dispatch = useDispatch();
   const unreadCount = useSelector((state) => state.alerts.unreadCount);
@@ -62,9 +64,13 @@ function DashboardLayout() {
         </span>
         <div className="flex items-center gap-6">
           <nav className="hidden md:flex items-center gap-4 text-sm font-medium text-surface-600">
-            <button onClick={() => navigate('/patients')} className="hover:text-primary-600 transition-colors">{t('nav.patients')}</button>
-            <button onClick={() => navigate('/companies')} className="hover:text-primary-600 transition-colors">{t('nav.companies')}</button>
-            <button onClick={() => navigate('/checkins')} className="hover:text-primary-600 transition-colors">{t('nav.checkins')}</button>
+            {user?.role !== 'patient' && (
+              <>
+                <button onClick={() => navigate('/patients')} className="hover:text-primary-600 transition-colors">{t('nav.patients')}</button>
+                <button onClick={() => navigate('/companies')} className="hover:text-primary-600 transition-colors">{t('nav.companies')}</button>
+                <button onClick={() => navigate('/checkins')} className="hover:text-primary-600 transition-colors">{t('nav.checkins')}</button>
+              </>
+            )}
           </nav>
           <div className="flex items-center gap-3 border-s border-surface-200 ps-4 relative">
             <button
@@ -101,12 +107,20 @@ function DashboardLayout() {
   );
 }
 
-function DashboardPlaceholder() {
-  const { t } = useTranslation();
+function DashboardSwitcher() {
   const { user } = useAuth();
+  
+  if (user?.role === 'patient') {
+    return <PatientPortal />;
+  }
+  
+  if (user?.role === 'admin' || user?.role === 'receptionist') {
+    return <AdminDashboard />;
+  }
+  
   return (
     <div className="p-6">
-      <p className="text-surface-900 font-medium">{t('auth.welcome')}</p>
+      <p className="text-surface-900 font-medium">Welcome, {user?.name}</p>
       <p className="text-surface-500 mt-1 text-sm">Role: {user?.role}</p>
     </div>
   );
@@ -126,7 +140,7 @@ function App() {
             </ProtectedRoute>
           }
         >
-          <Route index element={<DashboardPlaceholder />} />
+          <Route index element={<DashboardSwitcher />} />
           <Route path="patients" element={<PatientsListPage />} />
           <Route path="patients/new" element={<PatientRegistrationPage />} />
           <Route path="patients/:id" element={<PatientProfilePage />} />
