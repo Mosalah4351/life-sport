@@ -3,7 +3,8 @@
     "name": "Life Sport",
     "tagline": "Physical Therapy Center",
     "action_dismiss": "Dismiss",
-    "view_all": "View all activity"
+    "view_all": "View all activity",
+    "print_brand": "Life Sport"
   },
   "nav": {
     "dashboard": "Dashboard",
@@ -18,7 +19,14 @@
     "empty": "No notifications right now.",
     "action_contacted": "Contacted",
     "action_dismiss": "Dismiss",
-    "view_all": "View all activity"
+    "view_all": "View all activity",
+    "type": {
+      "clinical": "Clinical Alert",
+      "doctor_note": "Doctor Note",
+      "absence": "Frequent Absence",
+      "low_balance": "Low Balance",
+      "zero_balance": "Zero Balance"
+    }
   },
   "auth": {
     "login": "Login",
@@ -28,6 +36,7 @@
     "loginButton": "Sign In",
     "loginError": "Invalid phone number or password",
     "accountLocked": "Account locked. Try again in 15 minutes.",
+    "accountInactive": "This account is inactive. Please contact the clinic administrator.",
     "welcome": "Welcome to Life Sport"
   },
   "common": {
@@ -47,44 +56,109 @@
     "no": "No",
     "error": "Error",
     "success": "Success",
-    "view": "View"
+    "view": "View",
+    "sessions": "Sessions",
+    "profile": "Profile",
+    "action": "Action",
+    "view_all": "View All",
+    "view_details": "View Details",
+    "view_profile": "View Profile",
+    "balance": "Balance",
+    "view_full_history": "View Full Visit History",
+    "select_action": "Please use the navigation bar above to get started.",
+    "none": "None"
   },
   "patients": {
-    "title": "Patients", "register": "Register Patient",
-    "noPatients": "No patients registered yet", "noPatientsSub": "Start by registering the first patient",
+    "title": "Patients",
+    "register": "Register Patient",
+    "noPatients": "No patients registered yet",
+    "noPatientsSub": "Start by registering the first patient",
     "duplicatePhone": "Phone number already exists. Continue anyway?",
-    "balanceCritical": "No Balance", "balanceWarning": "Low Balance",
-    "sessionBalance": "Balance", "statusHeader": "Status",
-    "sections": { "profile": "Patient Profile", "billing": "Billing", "schedule": "Schedule & Limits" },
+    "balanceCritical": "No Balance",
+    "balanceWarning": "Low Balance",
+    "sessionBalance": "Balance",
+    "statusHeader": "Status",
+    "sections": {
+      "profile": "Patient Profile",
+      "billing": "Billing",
+      "schedule": "Schedule & Limits"
+    },
     "fields": {
-      "name": "Name", "phone": "Phone", "password": "Password",
-      "address": "Address", "age": "Age", "job": "Job",
-      "referringDoctor": "Referring Doctor", "injuryDescription": "Injury Description",
-      "company": "Company", "contract": "Contract", "selfPayPrice": "Session Price (EGP)",
+      "name": "Name",
+      "phone": "Phone",
+      "password": "Password",
+      "address": "Address",
+      "age": "Age",
+      "job": "Job",
+      "referringDoctor": "Referring Doctor",
+      "injuryDescription": "Injury Description",
+      "notes": "Notes",
+      "company": "Company",
+      "contract": "Contract",
+      "selfPayPrice": "Session Price (EGP)",
       "weeklySchedule": "Weekly Schedule",
-      "maxPerDay": "Max/Day", "maxPerWeek": "Max/Week", "maxPerMonth": "Max/Month"
+      "maxPerDay": "Max/Day",
+      "maxPerWeek": "Max/Week",
+      "maxPerMonth": "Max/Month"
     },
     "errors": {
       "required": "Required",
       "invalidPhone": "Invalid phone",
       "minPassword": "Min 8 characters"
     },
-    "days": { "Saturday": "Sat", "Sunday": "Sun", "Monday": "Mon", "Tuesday": "Tue", "Wednesday": "Wed", "Thursday": "Thu", "Friday": "Fri" },
-    "status": { "active": "Active", "on_hold": "On Hold", "discharged": "Discharged" },
-    "noBilling": "No Company (Self-pay)", "selectContract": "Select Contract", "back": "Back",
-    "viewProfile": "View Profile"
+    "days": {
+      "Saturday": "Sat",
+      "Sunday": "Sun",
+      "Monday": "Mon",
+      "Tuesday": "Tue",
+      "Wednesday": "Wed",
+      "Thursday": "Thu",
+      "Friday": "Fri"
+    },
+    "status": {
+      "active": "Active",
+      "on_hold": "On Hold",
+      "discharged": "Discharged"
+    },
+    "noBilling": "No Company (Self-pay)",
+    "selectContract": "Select Contract",
+    "back": "Back",
+    "viewProfile": "View Profile",
+    "duplicateContinue": "Continue",
+    "contractSession": "session",
+    "currency": "EGP"
   },
   "companies": {
-    "title": "Companies", "addCompany": "Add Company", "addContract": "Add Contract",
+    "title": "Companies",
+    "addCompany": "Add Company",
+    "addContract": "Add Contract",
     "noCompanies": "No companies registered",
-    "fields": { "name": "Company Name", "contactPerson": "Contact Person", "packageSize": "Package Size (sessions)", "pricePerSession": "Price/Session (EGP)" },
-    "contractCount": "contract", "sessions": "sessions", "confirmDeactivate": "Deactivate Contract",
-    "status": "Status", "currency": "EGP", "active": "Active", "inactive": "Inactive", "deactivate": "Deactivate", "noContracts": "No contracts found"
+    "fields": {
+      "name": "Company Name",
+      "contactPerson": "Contact Person",
+      "packageSize": "Package Size (sessions)",
+      "pricePerSession": "Price/Session (EGP)"
+    },
+    "contractCount": "contract",
+    "sessions": "sessions",
+    "confirmDeactivate": "Deactivate Contract",
+    "status": "Status",
+    "currency": "EGP",
+    "active": "Active",
+    "inactive": "Inactive",
+    "deactivate": "Deactivate",
+    "noContracts": "No contracts found"
   },
   "balance": {
-    "title": "Balance", "addSessions": "Add Sessions", "amount": "Number of sessions",
-    "addMode": "Add on top of remaining", "resetMode": "Reset to new total",
-    "confirm": "Confirm", "cancel": "Cancel", "print": "Print", "remaining": "Remaining Sessions"
+    "title": "Balance",
+    "addSessions": "Add Sessions",
+    "amount": "Number of sessions",
+    "addMode": "Add on top of remaining",
+    "resetMode": "Reset to new total",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "print": "Print",
+    "remaining": "Remaining Sessions"
   },
   "language": {
     "toggle": "العربية",
@@ -120,6 +194,7 @@
     "retry_with_override": "Retry with Override",
     "method_qr": "QR Code",
     "method_manual": "Manual",
+    "method_excused": "Excused absence",
     "errors": {
       "camera_denied": "Camera permission denied",
       "scanner_error": "Error accessing camera",
@@ -167,6 +242,59 @@
     "visit_date": "Visit Date",
     "doctor_type": "Doctor Type",
     "instructions": "Instructions",
+    "minutes": "min",
     "save_success": "Saved successfully"
+  },
+  "dashboard": {
+    "admin_title": "Operational Command Center",
+    "admin_subtitle": "Live overview of clinic performance and patient status",
+    "physio_title": "Clinical Management",
+    "physio_subtitle": "Patient queue and clinical monitoring",
+    "daily_revenue": "Today's Revenue",
+    "weekly_revenue": "Last 7 Days",
+    "monthly_revenue": "Last 30 Days",
+    "active_patients": "Active Patients",
+    "today_checkins": "Today's Check-ins",
+    "today_patients": "Patients Today",
+    "patient_queue": "Patient Queue",
+    "active_alerts": "Active Alerts",
+    "clinical_alerts": "Clinical Alerts",
+    "refill_required": "Refill Required",
+    "est_revenue": "Monthly Revenue",
+    "revenue_by_company": "Revenue by Company",
+    "recent_activity": "Recent Activity",
+    "no_checkins_today": "No check-ins recorded yet today",
+    "no_billing_data": "No billing data for current month",
+    "critical_alerts": "Critical Alerts",
+    "no_alerts": "No active alerts",
+    "refill_queue": "Refill Queue",
+    "sessions_left": "sessions",
+    "no_refills_needed": "All active patients have sessions",
+    "checkin_history": "Check-in History",
+    "history_subtitle": "Comprehensive log of all patient attendances",
+    "revenue": "Revenue",
+    "visit_date": "Visit Date"
+  },
+  "portal": {
+    "unread": "Unread",
+    "doctor_notes": "Doctor Visit Notes",
+    "no_doctor_notes": "No doctor visit notes recorded yet",
+    "private": "Private",
+    "remaining_sessions": "Remaining Sessions",
+    "new_doctor_note": "New Message from Doctor",
+    "check_history_below": "Please check your visit history below",
+    "clinical_notes": "Health Reminders",
+    "treatment_program": "Treatment Program",
+    "current_plan": "Active Program",
+    "no_program_desc": "Your personalized program is being updated by your physiotherapist.",
+    "recent_visits": "Visit History",
+    "no_visits": "No visits recorded yet",
+    "error": "Error loading portal data"
+  },
+  "roles": {
+    "admin": "Admin",
+    "receptionist": "Receptionist",
+    "physio": "Physiotherapist",
+    "patient": "Patient"
   }
 }

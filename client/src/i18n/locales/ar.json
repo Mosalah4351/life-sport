@@ -1,7 +1,8 @@
 {
   "app": {
     "name": "لايف سبورت",
-    "tagline": "مركز العلاج الطبيعي"
+    "tagline": "مركز العلاج الطبيعي",
+    "print_brand": "لايف سبورت — Life Sport"
   },
   "nav": {
     "dashboard": "لوحة التحكم",
@@ -16,7 +17,14 @@
     "empty": "لا توجد إشعارات حالياً.",
     "action_contacted": "تم التواصل",
     "action_dismiss": "تجاهل",
-    "view_all": "عرض كل النشاط"
+    "view_all": "عرض كل النشاط",
+    "type": {
+      "clinical": "تنبيه طبي",
+      "doctor_note": "ملاحظة طبيب",
+      "absence": "غياب متكرر",
+      "low_balance": "رصيد منخفض",
+      "zero_balance": "نفد الرصيد"
+    }
   },
   "auth": {
     "login": "تسجيل الدخول",
@@ -26,6 +34,7 @@
     "loginButton": "دخول",
     "loginError": "رقم الهاتف أو كلمة المرور غير صحيحة",
     "accountLocked": "تم قفل الحساب. حاول مرة أخرى بعد 15 دقيقة.",
+    "accountInactive": "هذا الحساب غير نشط. يرجى التواصل مع مسؤول العيادة.",
     "welcome": "مرحباً بك في لايف سبورت"
   },
   "common": {
@@ -45,7 +54,24 @@
     "no": "لا",
     "error": "خطأ",
     "success": "تم بنجاح",
-    "view": "عرض"
+    "view": "عرض",
+    "sessions": "جلسات",
+    "profile": "الملف الشخصي",
+    "action": "إجراء",
+    "view_all": "عرض الكل",
+    "view_full_history": "عرض سجل الزيارات كاملاً",
+    "view_details": "عرض التفاصيل",
+    "view_profile": "عرض الملف الشخصي",
+    "balance": "الرصيد",
+    "select_action": "يرجى استخدام شريط التنقل أعلاه للبدء.",
+    "none": "لا يوجد",
+    "type": {
+      "clinical": "تنبيه طبي",
+      "doctor_note": "ملاحظة طبيب",
+      "absence": "غياب متكرر",
+      "low_balance": "رصيد منخفض",
+      "zero_balance": "نفد الرصيد"
+    }
   },
   "patients": {
     "title": "المرضى",
@@ -57,26 +83,55 @@
     "balanceWarning": "رصيد منخفض",
     "sessionBalance": "الرصيد",
     "statusHeader": "الحالة",
-    "sections": { "profile": "بيانات المريض", "billing": "الفوترة", "schedule": "الجدول والحدود" },
+    "sections": {
+      "profile": "بيانات المريض",
+      "billing": "الفوترة",
+      "schedule": "الجدول والحدود"
+    },
     "fields": {
-      "name": "الاسم", "phone": "رقم الهاتف", "password": "كلمة المرور",
-      "address": "العنوان", "age": "العمر", "job": "الوظيفة",
-      "referringDoctor": "الطبيب المحوِّل", "injuryDescription": "وصف الإصابة",
-      "company": "الشركة", "contract": "العقد", "selfPayPrice": "سعر الجلسة (ج.م)",
+      "name": "الاسم",
+      "phone": "رقم الهاتف",
+      "password": "كلمة المرور",
+      "address": "العنوان",
+      "age": "العمر",
+      "job": "الوظيفة",
+      "referringDoctor": "الطبيب المحوِّل",
+      "injuryDescription": "وصف الإصابة",
+      "company": "الشركة",
+      "contract": "العقد",
+      "selfPayPrice": "سعر الجلسة (ج.م)",
       "weeklySchedule": "الجدول الأسبوعي",
-      "maxPerDay": "أقصى عدد يومياً", "maxPerWeek": "أقصى عدد أسبوعياً", "maxPerMonth": "أقصى عدد شهرياً"
+      "maxPerDay": "أقصى عدد يومياً",
+      "maxPerWeek": "أقصى عدد أسبوعياً",
+      "maxPerMonth": "أقصى عدد شهرياً",
+      "notes": "ملاحظات"
     },
     "errors": {
       "required": "مطلوب",
       "invalidPhone": "رقم غير صحيح",
       "minPassword": "حد أدنى 8 أحرف"
     },
-    "days": { "Saturday": "السبت", "Sunday": "الأحد", "Monday": "الإثنين", "Tuesday": "الثلاثاء", "Wednesday": "الأربعاء", "Thursday": "الخميس", "Friday": "الجمعة" },
-    "status": { "active": "نشط", "on_hold": "متوقف", "discharged": "مُخرَّج" },
+    "days": {
+      "Saturday": "السبت",
+      "Sunday": "الأحد",
+      "Monday": "الإثنين",
+      "Tuesday": "الثلاثاء",
+      "Wednesday": "الأربعاء",
+      "Thursday": "الخميس",
+      "Friday": "الجمعة"
+    },
+    "status": {
+      "active": "نشط",
+      "on_hold": "متوقف",
+      "discharged": "مُخرَّج"
+    },
     "noBilling": "بدون شركة (دفع ذاتي)",
     "selectContract": "اختر العقد",
     "back": "رجوع",
-    "viewProfile": "عرض الملف الشخصي"
+    "viewProfile": "عرض الملف الشخصي",
+    "duplicateContinue": "متابعة",
+    "contractSession": "جلسة",
+    "currency": "ج.م"
   },
   "companies": {
     "title": "الشركات",
@@ -176,7 +231,8 @@
       "no_program": "لا يوجد برنامج علاجي نشط",
       "modality": "الوسيلة",
       "duration": "المدة (دقيقة)"
-    }
+    },
+    "method_excused": "غياب مبرر"
   },
   "clinical": {
     "clinical_notes": "الملاحظات الطبية",
@@ -193,5 +249,54 @@
     "acknowledge": "تأكيد القراءة",
     "minutes": "دقيقة",
     "save_success": "تم الحفظ بنجاح"
+  },
+  "dashboard": {
+    "admin_title": "مركز العمليات التشغيلي",
+    "admin_subtitle": "نظرة مباشرة على أداء المركز وحالة المرضى",
+    "physio_title": "الإدارة الإكلينيكية",
+    "physio_subtitle": "قائمة المرضى والمتابعة الطبية",
+    "daily_revenue": "إيرادات اليوم",
+    "weekly_revenue": "إيرادات آخر ٧ أيام",
+    "monthly_revenue": "إيرادات آخر ٣٠ يوم",
+    "active_patients": "المرضى النشطون",
+    "today_checkins": "حضور اليوم",
+    "today_patients": "مرضى اليوم",
+    "patient_queue": "قائمة الانتظار",
+    "active_alerts": "تنبيهات نشطة",
+    "clinical_alerts": "تنبيهات إكلينيكية",
+    "revenue_by_company": "الإيرادات حسب الشركة",
+    "recent_activity": "أحدث النشاطات",
+    "no_checkins_today": "لم يتم تسجيل حضور اليوم بعد",
+    "no_billing_data": "لا توجد بيانات فوترة للشهر الحالي",
+    "critical_alerts": "تنبيهات حرجة",
+    "no_alerts": "لا توجد تنبيهات نشطة",
+    "refill_queue": "قائمة التجديد",
+    "sessions_left": "جلسات",
+    "no_refills_needed": "جميع المرضى النشطين لديهم جلسات",
+    "checkin_history": "سجل الحضور",
+    "history_subtitle": "سجل شامل لجميع زيارات المرضى",
+    "revenue": "الإيرادات"
+  },
+  "portal": {
+    "remaining_sessions": "الجلسات المتبقية",
+    "new_doctor_note": "رسالة جديدة من الطبيب",
+    "check_history_below": "يرجى مراجعة سجل الزيارات بالأسفل",
+    "clinical_notes": "تذكيرات صحية",
+    "treatment_program": "البرنامج العلاجي",
+    "current_plan": "البرنامج الحالي",
+    "no_program_desc": "يتم حالياً تحديث برنامجك المخصص من قبل أخصائي العلاج الطبيعي.",
+    "recent_visits": "سجل الزيارات",
+    "no_visits": "لا توجد زيارات مسجلة بعد",
+    "error": "خطأ في تحميل بيانات البوابة",
+    "unread": "غير مقروء",
+    "doctor_notes": "ملاحظات زيارة الطبيب",
+    "no_doctor_notes": "لا توجد ملاحظات زيارة طبيب بعد",
+    "private": "خاص"
+  },
+  "roles": {
+    "admin": "مسؤول",
+    "receptionist": "موظف استقبال",
+    "physio": "أخصائي علاج طبيعي",
+    "patient": "مريض"
   }
 }

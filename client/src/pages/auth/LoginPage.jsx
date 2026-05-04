@@ -9,6 +9,7 @@ import LanguageToggle from '../../components/atoms/LanguageToggle';
 // Role → route mapping
 const ROLE_ROUTES = {
   admin: '/',
+  receptionist: '/checkins',
   physio: '/physio',
   patient: '/portal',
 };
@@ -35,6 +36,7 @@ export default function LoginPage() {
   // Map API error messages to i18n keys
   const getErrorKey = (msg = '') => {
     if (msg.toLowerCase().includes('lock')) return 'auth.accountLocked';
+    if (msg.toLowerCase().includes('inactive')) return 'auth.accountInactive';
     return 'auth.loginError';
   };
 
