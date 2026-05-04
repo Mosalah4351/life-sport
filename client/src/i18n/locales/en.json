@@ -145,7 +145,7 @@
       "on_hold": "On Hold",
       "discharged": "Discharged"
     },
-    "noBilling": "No Company (Self-pay)",
+    "noBilling": "Self-pay",
     "selectContract": "Select Contract",
     "back": "Back",
     "viewProfile": "View Profile",
