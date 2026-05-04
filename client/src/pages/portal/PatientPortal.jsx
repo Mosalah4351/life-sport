@@ -24,6 +24,16 @@ const PatientPortal = () => {
 
   const { data, isLoading, error } = useGetPortalDataQuery();
 
+  // ALL hooks must be called before any early returns (Rules of Hooks)
+  const sessionsThisMonth = useMemo(() => {
+    const history = data?.data?.attendanceHistory || [];
+    const cutoff = new Date();
+    cutoff.setDate(cutoff.getDate() - 30);
+    return history.filter(v =>
+      v.method !== 'excused' && new Date(v.timestamp) >= cutoff
+    ).length;
+  }, [data?.data?.attendanceHistory]);
+
   if (isLoading) return (
     <div className="min-h-screen bg-surface-50 flex justify-center items-center">
       <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary-600"></div>
@@ -47,15 +57,6 @@ const PatientPortal = () => {
   const sortedSchedule = (profile.weeklySchedule || []).slice().sort(
     (a, b) => SCHEDULE_ORDER.indexOf(a) - SCHEDULE_ORDER.indexOf(b)
   );
-
-  // Compute sessions used in last 30 days for visit delta
-  const sessionsThisMonth = useMemo(() => {
-    const cutoff = new Date();
-    cutoff.setDate(cutoff.getDate() - 30);
-    return (attendanceHistory || []).filter(v =>
-      v.method !== 'excused' && new Date(v.timestamp) >= cutoff
-    ).length;
-  }, [attendanceHistory]);
 
   return (
     <div className="min-h-screen bg-surface-50 pb-24">
