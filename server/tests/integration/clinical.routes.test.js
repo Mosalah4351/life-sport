@@ -46,6 +46,7 @@ describe('Clinical Session Integration Tests', () => {
     patient = await Patient.create({
       name: 'Integration Test Patient',
       phone: '01122334455',
+      userId: new mongoose.Types.ObjectId(),
       clinicalNotes: [
         { body: 'Old Info', severity: 'info', createdBy: adminUser._id, createdAt: new Date(Date.now() - 10000) },
         { body: 'New Info', severity: 'info', createdBy: adminUser._id, createdAt: new Date() },

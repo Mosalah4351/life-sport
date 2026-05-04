@@ -1,4 +1,5 @@
 const twilio = require('twilio');
+const logger = require('../utils/logger');
 
 class SmsService {
   constructor() {
@@ -39,14 +40,14 @@ class SmsService {
           to: formattedPhone
         });
         
-        console.log(`[SMS] Sent absence warning to ${formattedPhone}. SID: ${message.sid}`);
+        logger.info(`[SMS] Sent absence warning. SID: ${message.sid}`);
         return { success: true, sid: message.sid };
       } catch (error) {
-        console.error(`[SMS] Failed to send message to ${formattedPhone}:`, error);
+        logger.error('[SMS] Failed to send message:', error.message);
         return { success: false, error: error.message };
       }
     } else {
-      console.log(`[SMS MOCK] Would send to ${formattedPhone}: "${body}"`);
+      logger.info('[SMS MOCK] Would send absence warning');
       return { success: true, mock: true };
     }
   }

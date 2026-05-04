@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { useForm, Controller } from 'react-hook-form';
 import Input from '../../components/atoms/Input';
 import Button from '../../components/atoms/Button';
+import BackButton from '../../components/atoms/BackButton';
 import { patientService } from '../../services/patientService';
 import { companyService } from '../../services/companyService';
 
@@ -62,9 +63,7 @@ export default function PatientRegistrationPage() {
 
   return (
     <div className="p-6 max-w-2xl mx-auto">
-      <button onClick={() => navigate('/patients')} className="text-primary-600 text-sm mb-4 hover:underline">
-        ← {t('patients.back')}
-      </button>
+      <BackButton to="/patients" className="mb-4" />
       <h1 className="text-xl font-bold text-surface-900 mb-6">{t('patients.register')}</h1>
 
       <form onSubmit={handleSubmit(d => onSubmit(d))} className="bg-white rounded-xl border border-surface-200 p-6 space-y-6">
@@ -116,7 +115,7 @@ export default function PatientRegistrationPage() {
                   render={({ field }) => (
                     <select {...field} id="select-contract" disabled={loadingContracts} className="w-full border border-surface-200 rounded-lg px-3 py-2 text-sm">
                       <option value="">{loadingContracts ? '...' : t('patients.selectContract')}</option>
-                      {contracts.map(c => <option key={c._id} value={c._id}>{c.packageSize} جلسة — {c.pricePerSession} ج.م</option>)}
+                      {contracts.map(c => <option key={c._id} value={c._id}>{c.packageSize} {t('patients.contractSession')} — {c.pricePerSession} {t('patients.currency')}</option>)}
                     </select>
                   )} />
               </div>
@@ -163,8 +162,8 @@ export default function PatientRegistrationPage() {
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-4">
             <p className="text-sm text-amber-800 mb-3">{t('patients.duplicatePhone')}</p>
             <div className="flex gap-3">
-              <Button id="btn-confirm-duplicate" type="button" variant="warning" size="sm" onClick={handleSubmit(d => onSubmit(d, true))}>متابعة</Button>
-              <Button type="button" variant="ghost" size="sm" onClick={() => setDuplicateWarning(false)}>إلغاء</Button>
+        <Button id="btn-confirm-duplicate" type="button" variant="warning" size="sm" onClick={handleSubmit(d => onSubmit(d, true))}>{t('patients.duplicateContinue')}</Button>
+        <Button type="button" variant="ghost" size="sm" onClick={() => setDuplicateWarning(false)}>{t('common.cancel')}</Button>
             </div>
           </div>
         )}

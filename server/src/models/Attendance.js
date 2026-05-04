@@ -14,7 +14,7 @@ const attendanceSchema = new mongoose.Schema({
   },
   method: {
     type: String,
-    enum: ['qr', 'manual'],
+    enum: ['qr', 'manual', 'excused'],
     required: true
   },
   checkedInBy: {
@@ -25,6 +25,11 @@ const attendanceSchema = new mongoose.Schema({
   overrideReason: {
     type: String,
     default: null
+  },
+  priceAtCheckIn: {
+    type: Number,
+    default: 0,
+    min: 0
   },
   excusedAbsence: {
     type: Boolean,
@@ -45,5 +50,9 @@ const attendanceSchema = new mongoose.Schema({
 
 // Compound index for efficient lookup and limit checks (D-06a)
 attendanceSchema.index({ patientId: 1, dayKey: 1 });
+
+// Index for revenue aggregation and date-range queries (NFR-PERF-02)
+attendanceSchema.index({ timestamp: 1 });
+attendanceSchema.index({ dayKey: 1, timestamp: -1 });
 
 module.exports = mongoose.model('Attendance', attendanceSchema);

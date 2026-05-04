@@ -18,7 +18,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 4: Check-in & Attendance** - QR scan, manual check-in, atomic balance decrement, session limits, offline queue (completed 2026-04-28)
 - [x] **Phase 5: Clinical Features** - Clinical notes, doctor visit notes, treatment programs (completed 2026-04-30)
 - [x] **Phase 6: Real-Time Alerts & Absence Detection** - Socket.IO push, EventBus, cron absence checker, SMS via Twilio (completed 2026-04-30)
-- [ ] **Phase 7: Dashboard & Patient Portal** - Admin dashboard, read-only patient self-service portal
+- [x] **Phase 7: Dashboard & Patient Portal** - Admin dashboard, read-only patient self-service portal (completed 2026-05-02)
 - [ ] **Phase 8: NFR Hardening** - Performance targets, reliability, scalability, 70% service test coverage, Postman docs
 
 ## Phase Details
@@ -120,7 +120,10 @@ Decimal phases appear between their surrounding integers in numeric order.
 3. Patient can only view their own data — no cross-patient access and no write operations
 4. Deactivated patient accounts are blocked from login with "contact center" message
 
-**Plans**: TBD
+**Plans**:
+- [x] 07-01-dashboard-api.md
+- [x] 07-02-rtk-query-integration.md
+- [x] 07-03-dashboard-portal-ui.md
 
 **UI hint**: yes
 
@@ -149,5 +152,5 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8
 | 4. Check-in & Attendance | 4/4 | Complete   | 2026-04-28 |
 | 5. Clinical Features | 3/3 | Complete | 2026-04-30 |
 | 6. Real-Time Alerts & Absence Detection | 6/6 | Complete | 2026-04-30 |
-| 7. Dashboard & Patient Portal | 0/? | Not started | - |
+| 7. Dashboard & Patient Portal | 3/3 | Complete | 2026-05-02 |
 | 8. NFR Hardening | 0/? | Not started | - |

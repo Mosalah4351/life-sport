@@ -1,7 +1,7 @@
 import { createSlice } from '@reduxjs/toolkit';
 
 const initialState = {
-  user: null,
+  user: JSON.parse(localStorage.getItem('user')) || null,
   token: localStorage.getItem('accessToken') || null,
   isAuthenticated: !!localStorage.getItem('accessToken'),
   loading: false,
@@ -23,6 +23,7 @@ const authSlice = createSlice({
       state.token = action.payload.accessToken;
       state.error = null;
       localStorage.setItem('accessToken', action.payload.accessToken);
+      localStorage.setItem('user', JSON.stringify(action.payload.user));
     },
     loginFailure(state, action) {
       state.loading = false;
@@ -31,6 +32,7 @@ const authSlice = createSlice({
       state.token = null;
       state.error = action.payload;
       localStorage.removeItem('accessToken');
+      localStorage.removeItem('user');
     },
     logout(state) {
       state.user = null;
@@ -38,6 +40,7 @@ const authSlice = createSlice({
       state.isAuthenticated = false;
       state.error = null;
       localStorage.removeItem('accessToken');
+      localStorage.removeItem('user');
     },
     clearError(state) {
       state.error = null;

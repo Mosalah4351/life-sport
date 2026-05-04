@@ -19,11 +19,15 @@ function normalizePhone(phone) {
     return cleaned;
   }
 
-  // Try parsing with libphonenumber-js
+  // Try parsing with libphonenumber-js, but always store/login using local Egyptian format.
   try {
     const parsed = libphonenumber.parsePhoneNumber(phone, 'EG');
-    if (parsed && parsed.isValid()) {
-      return parsed.number;
+    if (parsed && parsed.isValid() && parsed.country === 'EG') {
+      const nationalNumber = parsed.nationalNumber || '';
+      const local = nationalNumber.startsWith('0') ? nationalNumber : `0${nationalNumber}`;
+      if (egyptianRegex.test(local)) {
+        return local;
+      }
     }
   } catch (error) {
     // Fall through to regex validation

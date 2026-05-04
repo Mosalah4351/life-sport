@@ -11,6 +11,7 @@ const patientClinicalFactory = {
     return {
       name: 'Test Patient',
       phone: '01012345678',
+      userId: new mongoose.Types.ObjectId(),
       clinicalNotes: [
         {
           body: 'Chronic back pain',

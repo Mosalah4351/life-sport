@@ -6,14 +6,18 @@ class AlertService {
       throw new Error('Type, patientId, and message are required for an alert.');
     }
 
-    return Alert.findOneAndUpdate(
-      { type, patientId, status: 'active' },
+    const mongoose = require('mongoose');
+    const pid = typeof patientId === 'string' ? new mongoose.Types.ObjectId(patientId) : patientId;
+
+    const result = await Alert.findOneAndUpdate(
+      { type, patientId: pid, status: 'active' },
       {
         $set: { message, messageAr, severity, metadata },
-        $setOnInsert: { type, patientId, status: 'active' }
+        $setOnInsert: { type, patientId: pid, status: 'active' }
       },
       { upsert: true, new: true, runValidators: true }
-    );
+    ).populate('patientId', 'name phone'); // nameAr doesn't exist yet
+    return result;
   }
 
   async find(filter = {}) {
@@ -21,6 +25,16 @@ class AlertService {
       .sort({ createdAt: -1 })
       .populate('patientId', 'name nameAr phone')
       .populate('resolvedBy', 'name');
+  }
+
+  async findForRole(role, filter = {}) {
+    const roleFilter = { ...filter };
+
+    if (role === 'physio') {
+      roleFilter.type = { $in: ['clinical'] };
+    }
+
+    return this.find(roleFilter);
   }
 
   async acknowledge(alertId, userId) {

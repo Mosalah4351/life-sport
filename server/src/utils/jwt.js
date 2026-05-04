@@ -1,8 +1,19 @@
 const jwt = require('jsonwebtoken');
 
-const JWT_SECRET = process.env.JWT_SECRET || 'your-secret-key-change-in-production';
 const JWT_ACCESS_EXPIRY = '8h'; // AUTH-02: 8-hour expiry (D-04)
 const JWT_REFRESH_EXPIRY = '7d';
+
+function getJwtSecret() {
+  if (process.env.JWT_SECRET) {
+    return process.env.JWT_SECRET;
+  }
+
+  if (process.env.NODE_ENV === 'test') {
+    return 'test-jwt-secret-minimum-32-characters';
+  }
+
+  throw new Error('JWT_SECRET environment variable is required');
+}
 
 /**
  * Generate access token with role claim
@@ -16,7 +27,7 @@ function generateAccessToken(payload) {
       role: payload.role,
       phone: payload.phone
     },
-    JWT_SECRET,
+    getJwtSecret(),
     {
       expiresIn: JWT_ACCESS_EXPIRY,
       algorithm: 'HS256'
@@ -32,7 +43,7 @@ function generateAccessToken(payload) {
 function generateRefreshToken(sessionId) {
   return jwt.sign(
     { sessionId },
-    JWT_SECRET,
+    getJwtSecret(),
     {
       expiresIn: JWT_REFRESH_EXPIRY,
       algorithm: 'HS256'
@@ -47,7 +58,7 @@ function generateRefreshToken(sessionId) {
  * @throws {Error} If token is invalid or expired
  */
 function verifyAccessToken(token) {
-  return jwt.verify(token, JWT_SECRET, {
+  return jwt.verify(token, getJwtSecret(), {
     algorithms: ['HS256'] // Explicit algorithm allowlisting
   });
 }
@@ -59,7 +70,7 @@ function verifyAccessToken(token) {
  * @throws {Error} If token is invalid or expired
  */
 function verifyRefreshToken(token) {
-  return jwt.verify(token, JWT_SECRET, {
+  return jwt.verify(token, getJwtSecret(), {
     algorithms: ['HS256']
   });
 }
@@ -78,6 +89,7 @@ function decodeToken(token) {
 }
 
 module.exports = {
+  getJwtSecret,
   generateAccessToken,
   generateRefreshToken,
   verifyAccessToken,
