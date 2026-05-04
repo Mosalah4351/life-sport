@@ -1,15 +1,10 @@
 const { EventEmitter } = require('events');
+const logger = require('../utils/logger');
 
-/**
- * EventBus singleton for internal service communication.
- * Primarily used to decouple check-in events from real-time pushes (Socket.IO) 
- * and other side effects (notifications, audit logging).
- */
 const eventBus = new EventEmitter();
 
-// Critical error listener to prevent process crashes on unhandled emitted 'error' events
 eventBus.on('error', (err) => {
-  console.error('[EventBus] Unhandled error:', err);
+  logger.error('[EventBus] Unhandled error:', err.message);
 });
 
 module.exports = eventBus;

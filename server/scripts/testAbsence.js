@@ -25,6 +25,7 @@ async function runTest() {
       qrCode: `TEST-QR-${Date.now()}`,
       name: 'Test Patient',
       phone: testPhone,
+      userId: new mongoose.Types.ObjectId(),
       age: 30,
       job: 'Tester',
       weeklySchedule: ['Monday', 'Wednesday', 'Thursday'],

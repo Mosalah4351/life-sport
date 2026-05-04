@@ -1,6 +1,6 @@
 import axios from 'axios';
 import { store } from '../store';
-import { logout } from '../store/slices/authSlice';
+import { loginSuccess, logout } from '../store/slices/authSlice';
 
 const api = axios.create({
   baseURL: import.meta.env.VITE_API_URL || 'http://localhost:3001/api',
@@ -37,10 +37,7 @@ api.interceptors.response.use(
           { withCredentials: true }
         );
         const { accessToken } = refreshRes.data;
-        store.dispatch({
-          type: 'auth/loginSuccess',
-          payload: { accessToken, user: store.getState().auth.user },
-        });
+        store.dispatch(loginSuccess({ accessToken, user: refreshRes.data.user || store.getState().auth.user }));
         originalRequest.headers.Authorization = `Bearer ${accessToken}`;
         return api(originalRequest);
       } catch {

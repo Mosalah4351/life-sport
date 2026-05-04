@@ -10,6 +10,11 @@ const userSchema = new mongoose.Schema({
     // Egyptian phone format: 010x/011x/012x/015x + 8 digits
     match: /^(010|011|012|015)\d{8}$/
   },
+  name: {
+    type: String,
+    trim: true,
+    default: null
+  },
   password: {
     type: String,
     required: true,

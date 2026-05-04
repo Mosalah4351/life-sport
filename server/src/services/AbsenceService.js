@@ -5,11 +5,11 @@ const AlertService = require('./AlertService');
 const SmsService = require('./SmsService');
 const eventBus = require('../events/eventBus');
 
+const logger = require('../utils/logger');
+
 class AbsenceService {
   async detectAbsences() {
-    console.log('[AbsenceService] Starting daily absence detection...');
     try {
-      // 1. Get active patients with schedules
       const patients = await Patient.find({
         status: 'active',
         weeklySchedule: { $exists: true, $not: { $size: 0 } }
@@ -18,9 +18,8 @@ class AbsenceService {
       for (const patient of patients) {
         await this._checkPatientAbsence(patient);
       }
-      console.log('[AbsenceService] Absence detection completed.');
     } catch (err) {
-      console.error('[AbsenceService] Error detecting absences:', err);
+      logger.error('[AbsenceService] Error detecting absences:', err.message);
     }
   }
 
@@ -47,11 +46,10 @@ class AbsenceService {
 
   async _checkPatientAbsence(patient) {
     const today = new Date();
-    // Task requires consecutiveMisses >= 3
-    const targetMisses = 3;
-    const scheduledDays = this._getLastNScheduledDays(patient.weeklySchedule, targetMisses, today);
+    const targetMisses = 2;
+    const scheduledDays = this._getLastNScheduledDays(patient.weeklySchedule, 14, today);
 
-    if (scheduledDays.length < targetMisses) {
+    if (scheduledDays.length === 0) {
       return; // Not enough history
     }
 
@@ -62,25 +60,36 @@ class AbsenceService {
       const dayKey = format(day, 'yyyy-MM-dd');
       const attendance = await Attendance.findOne({
         patientId: patient._id,
-        dayKey,
-        excusedAbsence: { $ne: true }
+        dayKey
       });
+
+      if (attendance?.excusedAbsence) {
+        continue;
+      }
+
+      if (attendance) {
+        break; // Reset on any real attendance
+      }
 
       if (!attendance) {
         consecutiveMisses++;
-      } else {
-        break; // Reset on any attendance
+      }
+
+      if (consecutiveMisses >= targetMisses) {
+        break;
       }
     }
 
     if (consecutiveMisses >= targetMisses) {
       // Create or update alert (AlertService handles deduplication)
       const message = `${patient.name} missed ${consecutiveMisses} consecutive sessions`;
+      const messageAr = `تغيب ${patient.name} عن ${consecutiveMisses} جلسات متتالية`;
       const alert = await AlertService.createOrUpdateAlert({
         type: 'absence',
         patientId: patient._id,
         severity: 'warning',
-        message
+        message,
+        messageAr
       });
 
       // Avoid spamming SMS if alert is already active
@@ -110,14 +119,7 @@ class AbsenceService {
       }
 
       // Emit event
-      eventBus.emit('absence.detected', {
-        alertId: alert._id,
-        patientId: patient._id,
-        patientName: patient.name,
-        phone: patient.phone,
-        consecutiveMisses,
-        message
-      });
+      eventBus.emit('alert.created', alert);
     }
   }
 }

@@ -1,14 +1,25 @@
 import { io } from 'socket.io-client';
 
 let socket = null;
+let socketToken = null;
 
 export const getSocket = (token) => {
-  if (socket) return socket;
-  
   if (!token) return null;
 
+  if (socket && socketToken !== token) {
+    socket.auth = { token };
+    socketToken = token;
+    if (socket.connected) {
+      socket.disconnect().connect();
+    }
+    return socket;
+  }
+
+  if (socket) return socket;
+  
   const apiUrl = import.meta.env.VITE_API_URL || '/';
   const socketUrl = apiUrl.startsWith('http') ? new URL(apiUrl).origin : '/';
+  socketToken = token;
 
   socket = io(socketUrl, {
     auth: { token },
@@ -25,5 +36,6 @@ export const disconnectSocket = () => {
   if (socket) {
     socket.disconnect();
     socket = null;
+    socketToken = null;
   }
 };

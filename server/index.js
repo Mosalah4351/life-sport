@@ -1,18 +1,22 @@
 require('dotenv').config();
 const http = require('http');
 const { Server } = require('socket.io');
-const jwt = require('jsonwebtoken');
+const mongoose = require('mongoose');
 
 const app = require('./src/app');
 const connectDB = require('./src/config/database');
 const initSocketBridge = require('./src/events/socketBridge');
+const initAlertHandler = require('./src/events/alertHandler');
 const initAbsenceDetection = require('./src/jobs/absenceDetection');
+const { getJwtSecret, verifyAccessToken } = require('./src/utils/jwt');
+const logger = require('./src/utils/logger');
 
 const PORT = process.env.PORT || 3001;
 const HOST = process.env.HOST || '0.0.0.0';
 
 async function startServer() {
   try {
+    getJwtSecret();
     await connectDB();
 
     const httpServer = http.createServer(app);
@@ -31,7 +35,7 @@ async function startServer() {
       },
       connectionStateRecovery: {
         maxDisconnectionDuration: 2 * 60 * 1000,
-        skipMiddlewares: true
+        skipMiddlewares: false
       }
     });
 
@@ -42,30 +46,33 @@ async function startServer() {
         return next(new Error('Authentication error'));
       }
       try {
-        const decoded = jwt.verify(token, process.env.JWT_SECRET);
-        socket.user = decoded; // { id, role }
+        const decoded = verifyAccessToken(token);
+        if (!['admin', 'physio', 'patient', 'receptionist'].includes(decoded.role)) {
+          return next(new Error('Authentication error'));
+        }
+        socket.user = decoded;
         next();
-      } catch (err) {
-        console.error('Socket authentication failed:', err.message);
-        next(new Error('Authentication error'));
-      }
+    } catch (err) {
+      logger.error('Socket authentication failed');
+      next(new Error('Authentication error'));
+    }
+  });
+
+  io.on('connection', (socket) => {
+    logger.info(`Socket connected: ${socket.id} (Role: ${socket.user.role})`);
+
+    if (socket.user.role) {
+      socket.join(`room:${socket.user.role}`);
+      logger.info(`Socket ${socket.id} joined room:room:${socket.user.role}`);
+    }
+
+    socket.on('disconnect', () => {
+      logger.info(`Socket disconnected: ${socket.id}`);
     });
+  });
 
-    io.on('connection', (socket) => {
-      console.log(`Socket connected: ${socket.id} (User: ${socket.user.id}, Role: ${socket.user.role})`);
-      
-      // Add socket to role-based room
-      if (socket.user.role) {
-        socket.join(`room:${socket.user.role}`);
-        console.log(`Socket ${socket.id} joined room:room:${socket.user.role}`);
-      }
-
-      socket.on('disconnect', () => {
-        console.log(`Socket disconnected: ${socket.id}`);
-      });
-    });
-
-    // Initialize EventBus -> Socket Bridge
+    // Initialize EventBus -> Alert & Socket Bridges
+    initAlertHandler();
     initSocketBridge(io);
 
     // Initialize cron jobs
@@ -73,25 +80,28 @@ async function startServer() {
       initAbsenceDetection();
     }
 
-    const server = httpServer.listen(PORT, HOST, () => {
-      console.log(`Life Sport API server running on http://${HOST}:${PORT}`);
-      console.log(`Environment: ${process.env.NODE_ENV || 'development'}`);
-      console.log(`Health check: http://${HOST}:${PORT}/health`);
-    });
+  const server = httpServer.listen(PORT, HOST, () => {
+    logger.info(`Life Sport API server running on http://${HOST}:${PORT}`);
+    logger.info(`Environment: ${process.env.NODE_ENV || 'development'}`);
+  });
 
-    process.on('SIGTERM', () => gracefulShutdown(server));
-    process.on('SIGINT', () => gracefulShutdown(server));
+  process.on('SIGTERM', () => gracefulShutdown(server, io));
+  process.on('SIGINT', () => gracefulShutdown(server, io));
 
   } catch (error) {
-    console.error('Failed to start server:', error);
+    logger.error('Failed to start server:', error.message);
     process.exit(1);
   }
 }
 
-function gracefulShutdown(server) {
-  console.log('Received shutdown signal. Closing server...');
-  server.close(() => {
-    console.log('HTTP server closed.');
+function gracefulShutdown(server, io) {
+  logger.info('Received shutdown signal. Closing server...');
+  io.close(() => {
+    logger.info('Socket.IO server closed.');
+  });
+  server.close(async () => {
+    await mongoose.connection.close(false);
+    logger.info('HTTP server and MongoDB connection closed.');
     process.exit(0);
   });
 }

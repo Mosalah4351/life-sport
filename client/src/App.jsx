@@ -1,8 +1,8 @@
-import { BrowserRouter, Routes, Route, Navigate, Outlet, useNavigate } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate, Outlet, useNavigate, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
-import { Bell, LogOut, TrendingUp, WifiOff, KeyRound, Menu, X as XIcon } from 'lucide-react';
+import { Bell, LogOut, TrendingUp, WifiOff, KeyRound, Menu, X as XIcon, ChevronDown } from 'lucide-react';
 import { useAuth } from './hooks/useAuth';
 import LoginPage from './pages/auth/LoginPage';
 import LanguageToggle from './components/atoms/LanguageToggle';
@@ -65,11 +65,78 @@ function SocketManager() {
   return null;
 }
 
+/** User avatar dropdown — replaces standalone Key + Logout + user-info block */
+function UserMenu({ user, onChangePw, onLogout, t }) {
+  const [open, setOpen] = useState(false);
+  const containerRef = useRef(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const handler = (e) => {
+      if (containerRef.current && !containerRef.current.contains(e.target)) {
+        setOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handler);
+    return () => document.removeEventListener('mousedown', handler);
+  }, [open]);
+
+  const initials = user?.name?.charAt(0)?.toUpperCase() || '?';
+  const roleLabel = t(`roles.${user?.role}`, user?.role);
+
+  return (
+    <div ref={containerRef} className="relative">
+      <button
+        type="button"
+        onClick={() => setOpen(o => !o)}
+        className="flex items-center gap-2 px-2 py-1.5 rounded-lg hover:bg-surface-100 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500"
+        aria-label={t('common.user_menu', 'User menu')}
+        aria-expanded={open}
+      >
+        <div className="w-8 h-8 rounded-full bg-primary-100 text-primary-700 font-bold text-sm flex items-center justify-center shrink-0">
+          {initials}
+        </div>
+        <div className="hidden sm:flex flex-col items-start leading-none">
+          <span className="text-xs font-semibold text-surface-900 max-w-[100px] truncate">{user?.name}</span>
+          <span className="text-[10px] text-surface-400 uppercase tracking-wider mt-0.5">{roleLabel}</span>
+        </div>
+        <ChevronDown className={`w-3.5 h-3.5 text-surface-400 transition-transform duration-200 ${open ? 'rotate-180' : ''}`} />
+      </button>
+
+      {open && (
+        <div className="absolute end-0 top-full mt-2 z-50 bg-white rounded-xl border border-surface-200 shadow-lg p-2 min-w-[180px]">
+          <div className="px-3 py-2 border-b border-surface-100 mb-1">
+            <p className="text-xs font-bold text-surface-900 truncate">{user?.name}</p>
+            <p className="text-[10px] text-surface-400 uppercase tracking-wider">{roleLabel}</p>
+          </div>
+          <button
+            type="button"
+            onClick={() => { setOpen(false); onChangePw(); }}
+            className="flex items-center gap-2 w-full px-3 py-2 text-sm text-surface-700 hover:bg-surface-50 rounded-lg transition-colors"
+          >
+            <KeyRound className="w-4 h-4 text-surface-400" />
+            {t('auth.change_pw.title', 'Change Password')}
+          </button>
+          <button
+            type="button"
+            onClick={() => { setOpen(false); onLogout(); }}
+            className="flex items-center gap-2 w-full px-3 py-2 text-sm text-red-600 hover:bg-red-50 rounded-lg transition-colors"
+          >
+            <LogOut className="w-4 h-4" />
+            {t('nav.logout')}
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}
+
 // Layout wrapper for all protected pages
 function DashboardLayout() {
   const { t } = useTranslation();
   const { user, logout } = useAuth();
   const navigate = useNavigate();
+  const location = useLocation();
   const dispatch = useDispatch();
   const unreadCount = useSelector((state) => state.alerts.unreadCount);
   const isOnline = useOnlineStatus();
@@ -80,13 +147,21 @@ function DashboardLayout() {
   const canViewAlerts = user?.role === 'admin' || user?.role === 'physio' || user?.role === 'receptionist';
   const dashboardPath = user?.role === 'physio' ? '/physio' : user?.role === 'receptionist' ? '/receptionist' : '/';
 
-  const mobileNavItems = [
+  const navItems = [
     { label: t('nav.dashboard', 'Dashboard'), path: dashboardPath, show: user?.role !== 'patient' },
     { label: t('nav.patients'), path: '/patients', show: ['admin', 'receptionist', 'physio'].includes(user?.role) },
     { label: t('nav.companies'), path: '/companies', show: ['admin', 'receptionist'].includes(user?.role) },
     { label: t('nav.checkins'), path: '/checkins', show: ['admin', 'receptionist'].includes(user?.role) },
     { label: t('nav.staff', 'Staff'), path: '/admin/staff', show: user?.role === 'admin' },
   ].filter(i => i.show);
+
+  // Determine active nav item by longest matching path prefix
+  const isActive = (path) => {
+    if (path === '/' || path === '/physio' || path === '/receptionist') {
+      return location.pathname === path;
+    }
+    return location.pathname.startsWith(path);
+  };
 
   const handleMobileNav = (path) => {
     navigate(path);
@@ -101,36 +176,43 @@ function DashboardLayout() {
   return (
     <div className="min-h-screen bg-surface-50">
       {/* Top bar */}
-      <header className="bg-white border-b border-surface-200">
-        <div className="flex items-center justify-between px-6 py-3">
-        <span className="text-lg font-bold text-primary-700 cursor-pointer" onClick={() => navigate('/')}>
-          {t('app.name')}
-        </span>
-        <div className="flex items-center gap-6">
-          <nav className="hidden md:flex items-center gap-4 text-sm font-medium text-surface-600">
-            {(user?.role === 'admin' || user?.role === 'receptionist' || user?.role === 'physio') && (
-              <>
-                <button onClick={() => navigate(dashboardPath)} className="hover:text-primary-600 transition-colors">{t('nav.dashboard', 'Dashboard')}</button>
-                <button onClick={() => navigate('/patients')} className="hover:text-primary-600 transition-colors">{t('nav.patients')}</button>
-                {(user?.role === 'admin' || user?.role === 'receptionist') && (
-                  <button onClick={() => navigate('/companies')} className="hover:text-primary-600 transition-colors">{t('nav.companies')}</button>
-                )}
-                {(user?.role === 'admin' || user?.role === 'receptionist') && (
-                  <button onClick={() => navigate('/checkins')} className="hover:text-primary-600 transition-colors">{t('nav.checkins')}</button>
-                )}
-                {user?.role === 'admin' && (
-                  <button onClick={() => navigate('/admin/staff')} className="hover:text-primary-600 transition-colors">{t('nav.staff', 'Staff')}</button>
-                )}
-              </>
-            )}
+      <header className="bg-white border-b border-surface-200 sticky top-0 z-40">
+        <div className="flex items-center justify-between px-4 sm:px-6 py-3">
+          {/* Brand */}
+          <span
+            className="text-lg font-bold text-primary-700 cursor-pointer shrink-0"
+            onClick={() => navigate('/')}
+          >
+            {t('app.name')}
+          </span>
+
+          {/* Desktop nav */}
+          <nav className="hidden md:flex items-center gap-1 text-sm font-medium">
+            {navItems.map(item => (
+              <button
+                key={item.path}
+                onClick={() => navigate(item.path)}
+                className={[
+                  'px-3 py-1.5 rounded-lg transition-colors',
+                  isActive(item.path)
+                    ? 'bg-primary-50 text-primary-700 font-semibold'
+                    : 'text-surface-500 hover:text-primary-600 hover:bg-surface-50',
+                ].join(' ')}
+              >
+                {item.label}
+              </button>
+            ))}
           </nav>
-          <div className="flex items-center gap-3 border-s border-surface-200 ps-4 relative">
+
+          {/* Right side controls */}
+          <div className="flex items-center gap-2 relative">
             {!isOnline && (
-              <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-700 border border-amber-200">
+              <span className="hidden sm:inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-700 border border-amber-200">
                 <WifiOff className="h-3.5 w-3.5" />
                 {t('common.offline', 'Offline')}
               </span>
             )}
+
             {canViewAlerts && (
               <>
                 <button
@@ -142,76 +224,66 @@ function DashboardLayout() {
                   <Bell className="w-5 h-5" />
                   <AlertBadge count={unreadCount} />
                 </button>
-                
-                <AlertPopover 
-                  isOpen={isPopoverOpen} 
-                  onClose={() => setIsPopoverOpen(false)} 
-                />
+                <AlertPopover isOpen={isPopoverOpen} onClose={() => setIsPopoverOpen(false)} />
               </>
             )}
+
             <LanguageToggle />
+
             {user && (
-              <div className="flex flex-col items-end ps-4 border-s border-surface-200">
-                <span className="text-xs font-bold text-surface-900">{t('common.welcome', 'Welcome')}, {user.name}</span>
-                <span className="text-[10px] text-surface-500 uppercase tracking-widest">{t('common.role', 'Role')}: {t(`roles.${user.role}`, user.role)}</span>
-              </div>
+              <UserMenu
+                user={user}
+                onChangePw={() => setIsChangePwOpen(true)}
+                onLogout={logout}
+                t={t}
+              />
             )}
-            <button
-              type="button"
-              onClick={() => setIsChangePwOpen(true)}
-              className="p-2 text-surface-500 hover:text-primary-600 transition-colors"
-              title={t('auth.change_pw.title', 'Change Password')}
-            >
-              <KeyRound className="w-5 h-5" />
-            </button>
-            <button
-              type="button"
-              onClick={logout}
-              className="p-2 text-surface-500 hover:text-red-600 transition-colors"
-              title={t('nav.logout')}
-            >
-              <LogOut className="w-5 h-5" />
-            </button>
+
             {/* Mobile hamburger */}
             <button
               type="button"
               className="md:hidden p-2 text-surface-500 hover:text-surface-700 transition-colors"
               onClick={() => setMobileMenuOpen(o => !o)}
               aria-label={t('nav.menu', 'Menu')}
+              aria-expanded={mobileMenuOpen}
             >
               {mobileMenuOpen ? <XIcon className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
           </div>
         </div>
-        </div>
-        {/* Mobile slide-down menu */}
-        {mobileMenuOpen && (
-          <nav className="md:hidden border-t border-surface-200 bg-white px-6 py-3 space-y-1">
-            {mobileNavItems.map(item => (
+
+        {/* Mobile slide-down menu — CSS height transition */}
+        <div
+          className={[
+            'md:hidden overflow-hidden transition-all duration-300 ease-in-out',
+            mobileMenuOpen ? 'max-h-96 border-t border-surface-200' : 'max-h-0',
+          ].join(' ')}
+        >
+          <nav className="bg-white px-4 py-3 space-y-0.5">
+            {navItems.map(item => (
               <button
                 key={item.path}
                 onClick={() => handleMobileNav(item.path)}
-                className="block w-full text-start py-2.5 text-sm font-medium text-surface-700 hover:text-primary-600 transition-colors"
+                className={[
+                  'flex w-full text-start px-3 py-2.5 text-sm font-medium rounded-lg transition-colors',
+                  isActive(item.path)
+                    ? 'bg-primary-50 text-primary-700 font-semibold'
+                    : 'text-surface-700 hover:text-primary-600 hover:bg-surface-50',
+                ].join(' ')}
               >
                 {item.label}
               </button>
             ))}
-            <hr className="border-surface-100 my-2" />
-            <button
-              onClick={() => { setIsChangePwOpen(true); setMobileMenuOpen(false); }}
-              className="block w-full text-start py-2.5 text-sm font-medium text-surface-700 hover:text-primary-600 transition-colors"
-            >
-              {t('auth.change_pw.title', 'Change Password')}
-            </button>
-            <button
-              onClick={logout}
-              className="block w-full text-start py-2.5 text-sm font-medium text-red-600 hover:text-red-700 transition-colors"
-            >
-              {t('nav.logout')}
-            </button>
+            {!isOnline && (
+              <div className="flex items-center gap-2 px-3 py-2 text-xs font-semibold text-amber-700">
+                <WifiOff className="h-3.5 w-3.5" />
+                {t('common.offline', 'Offline')}
+              </div>
+            )}
           </nav>
-        )}
+        </div>
       </header>
+
       <main>
         <Outlet />
       </main>
@@ -224,23 +296,12 @@ function DashboardLayout() {
 function DashboardSwitcher() {
   const { t } = useTranslation();
   const { user } = useAuth();
-  
-  if (user?.role === 'patient') {
-    return <Navigate to="/portal" replace />;
-  }
-  
-  if (user?.role === 'physio') {
-    return <Navigate to="/physio" replace />;
-  }
-  
-  if (user?.role === 'admin') {
-    return <AdminDashboard />;
-  }
 
-  if (user?.role === 'receptionist') {
-    return <Navigate to="/receptionist" replace />;
-  }
-  
+  if (user?.role === 'patient') return <Navigate to="/portal" replace />;
+  if (user?.role === 'physio') return <Navigate to="/physio" replace />;
+  if (user?.role === 'admin') return <AdminDashboard />;
+  if (user?.role === 'receptionist') return <Navigate to="/receptionist" replace />;
+
   return (
     <div className="p-12 flex flex-col items-center justify-center text-center">
       <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mb-4">

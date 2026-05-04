@@ -21,6 +21,7 @@ async function seedAlerts() {
         qrCode: `MOCK-${Date.now()}`,
         name: 'John Doe',
         phone: '01000000099',
+        userId: new mongoose.Types.ObjectId(),
         status: 'active'
       });
     }

@@ -1,4 +1,5 @@
 const CheckinService = require('../services/CheckinService');
+const logger = require('../utils/logger');
 
 class CheckinController {
   /**
@@ -8,8 +9,6 @@ class CheckinController {
   async checkIn(req, res) {
     try {
       const { patientId, method, override } = req.body;
-      console.log('[CheckinController] Request body:', req.body);
-      console.log('[CheckinController] User:', req.user);
 
       if (!patientId || !method) {
         return res.status(400).json({ error: 'patientId and method are required' });
@@ -24,8 +23,36 @@ class CheckinController {
       // The frontend handles the UI logic based on the status in the response body.
       return res.status(200).json(result);
     } catch (err) {
-      console.error('[CheckinController] Error:', err);
+      logger.error('[CheckinController] Error:', err.message);
       return res.status(400).json({ error: err.message });
+    }
+  }
+  /**
+   * Get check-in history
+   */
+  async getHistory(req, res) {
+    try {
+      const { page, limit, filter } = req.query;
+      const result = await CheckinService.getHistory(page, limit, filter);
+      return res.status(200).json(result);
+    } catch (err) {
+      return res.status(400).json({ error: err.message });
+    }
+  }
+
+  async recordExcusedAbsence(req, res) {
+    try {
+      const { patientId, dayKey, reason } = req.body;
+      const result = await CheckinService.recordExcusedAbsence(
+        patientId,
+        dayKey,
+        req.user._id,
+        reason
+      );
+      return res.status(201).json(result);
+    } catch (err) {
+      const status = err.message === 'Patient not found' ? 404 : 400;
+      return res.status(status).json({ error: err.message });
     }
   }
 }

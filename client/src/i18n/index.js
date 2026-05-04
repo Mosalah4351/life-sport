@@ -13,7 +13,7 @@ i18n
       ar: { translation: ar },
       en: { translation: en },
     },
-    fallbackLng: 'ar',
+    fallbackLng: 'en',
     lng: localStorage.getItem('i18nextLng') || 'ar',
     interpolation: {
       escapeValue: false,

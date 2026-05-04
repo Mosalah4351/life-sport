@@ -1,4 +1,5 @@
 const AlertService = require('../services/AlertService');
+const logger = require('../utils/logger');
 
 class AlertController {
   async getAlerts(req, res) {
@@ -10,16 +11,10 @@ class AlertController {
       if (type) filter.type = type;
       if (since) filter.createdAt = { $gt: new Date(since) };
 
-      // Role-based filtering
-      if (req.user.role === 'physio') {
-        // Physios only see clinical alerts
-        filter.type = { $in: ['clinical'] };
-      }
-
-      const alerts = await AlertService.find(filter);
+      const alerts = await AlertService.findForRole(req.user.role, filter);
       res.json({ success: true, data: alerts });
     } catch (error) {
-      console.error('Error fetching alerts:', error);
+      logger.error('Error fetching alerts:', error.message);
       res.status(500).json({ success: false, error: 'Failed to fetch alerts' });
     }
   }
@@ -29,7 +24,7 @@ class AlertController {
       const alert = await AlertService.acknowledge(req.params.id, req.user.id);
       res.json({ success: true, data: alert });
     } catch (error) {
-      console.error('Error acknowledging alert:', error);
+      logger.error('Error acknowledging alert:', error.message);
       res.status(400).json({ success: false, error: error.message });
     }
   }
@@ -40,7 +35,7 @@ class AlertController {
       const alert = await AlertService.resolve(req.params.id, req.user.id, action);
       res.json({ success: true, data: alert });
     } catch (error) {
-      console.error('Error resolving alert:', error);
+      logger.error('Error resolving alert:', error.message);
       res.status(400).json({ success: false, error: error.message });
     }
   }

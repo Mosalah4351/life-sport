@@ -12,6 +12,8 @@ const mongoSanitize = require('express-mongo-sanitize');
 const cors = require('cors');
 const cookieParser = require('cookie-parser');
 const morgan = require('morgan');
+const logger = require('./utils/logger');
+const { generalLimiter } = require('./middleware/rateLimit');
 
 // Import security middleware
 const securityGate = require('./middleware/security');
@@ -77,7 +79,8 @@ app.use(helmet({
 
 // MongoDB sanitization - prevents NoSQL injection
 app.use(mongoSanitize({
-  replaceWith: '_'
+  replaceWith: '_',
+  allowDots: true
 }));
 
 // Cookie parser for refresh token
@@ -92,6 +95,9 @@ app.use(securityGate);
 
 // Custom headers middleware
 app.use(headersMiddleware);
+
+// General API rate limiter after basic request parsing/security.
+app.use('/api', generalLimiter);
 
 // ============================================
 // Routes
@@ -120,7 +126,7 @@ app.use((req, res) => {
 
 // Error handler
 app.use((err, req, res, next) => {
-  console.error('Error:', err);
+  logger.error('Unhandled error:', err.message);
   
   if (res.headersSent) {
     return next(err);
@@ -143,8 +149,8 @@ module.exports = app;
 // Start server if run directly
 if (require.main === module) {
   const server = app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
-    console.log(`Environment: ${process.env.NODE_ENV || 'development'}`);
+    logger.info(`Server running on port ${PORT}`);
+    logger.info(`Environment: ${process.env.NODE_ENV || 'development'}`);
   });
   
   module.exports.server = server;

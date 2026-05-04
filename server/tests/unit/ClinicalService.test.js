@@ -32,7 +32,8 @@ describe('ClinicalService Unit Tests', () => {
     // Create a base patient for clinical tests
     patient = await Patient.create({
       name: 'John Doe',
-      phone: '01012345678'
+      phone: '01012345678',
+      userId: new mongoose.Types.ObjectId()
     });
   });
 
@@ -85,14 +86,14 @@ describe('ClinicalService Unit Tests', () => {
     it('should replace the treatment program', async () => {
       const program = [
         patientClinicalFactory.createTreatmentRow({ modality: 'TENS', durationMinutes: 15 }),
-        patientClinicalFactory.createTreatmentRow({ modality: 'Laser', durationMinutes: 10 })
+        patientClinicalFactory.createTreatmentRow({ modality: 'LASER', durationMinutes: 10 })
       ];
 
       const result = await ClinicalService.updateTreatmentProgram(patient._id, program);
       
       expect(result.treatmentProgram).toHaveLength(2);
       expect(result.treatmentProgram[0].modality).toBe('TENS');
-      expect(result.treatmentProgram[1].modality).toBe('Laser');
+      expect(result.treatmentProgram[1].modality).toBe('LASER');
     });
 
     it('should reject non-integer duration for active treatment rows', async () => {
@@ -113,13 +114,14 @@ describe('ClinicalService Unit Tests', () => {
         .rejects.toThrow();
     });
 
-    it('should allow custom modalities', async () => {
+    it('should reject modalities outside the allowed treatment card list', async () => {
       const program = [
         patientClinicalFactory.createTreatmentRow({ modality: 'Custom Method X', durationMinutes: 20 })
       ];
 
-      const result = await ClinicalService.updateTreatmentProgram(patient._id, program);
-      expect(result.treatmentProgram[0].modality).toBe('Custom Method X');
+      await expect(ClinicalService.updateTreatmentProgram(patient._id, program))
+        .rejects
+        .toThrow();
     });
   });
 });
