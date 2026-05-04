@@ -308,7 +308,7 @@ function DashboardLayout() {
         </div>
       </div>
 
-      <AlertContainer />
+      {canViewAlerts && <AlertContainer />}
       <ChangePasswordModal isOpen={isChangePwOpen} onClose={() => setIsChangePwOpen(false)} />
     </div>
   );
