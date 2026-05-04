@@ -72,9 +72,9 @@ export default function PatientProfilePage() {
   };
 
   const startEditSchedule = useCallback(() => {
-    setScheduleDraft(patient.weeklySchedule || []);
+    setScheduleDraft(patient?.weeklySchedule || []);
     setEditingSchedule(true);
-  }, [patient.weeklySchedule]);
+  }, [patient?.weeklySchedule]);
 
   const handleSaveSchedule = async () => {
     setSavingSchedule(true);
@@ -89,12 +89,12 @@ export default function PatientProfilePage() {
 
   const startEditLimits = useCallback(() => {
     setLimitsDraft({
-      maxSessionsPerDay: patient.maxSessionsPerDay ?? '',
-      maxSessionsPerWeek: patient.maxSessionsPerWeek ?? '',
-      maxSessionsPerMonth: patient.maxSessionsPerMonth ?? '',
+      maxSessionsPerDay: patient?.maxSessionsPerDay ?? '',
+      maxSessionsPerWeek: patient?.maxSessionsPerWeek ?? '',
+      maxSessionsPerMonth: patient?.maxSessionsPerMonth ?? '',
     });
     setEditingLimits(true);
-  }, [patient.maxSessionsPerDay, patient.maxSessionsPerWeek, patient.maxSessionsPerMonth]);
+  }, [patient?.maxSessionsPerDay, patient?.maxSessionsPerWeek, patient?.maxSessionsPerMonth]);
 
   const handleSaveLimits = async () => {
     setSavingLimits(true);
@@ -112,9 +112,9 @@ export default function PatientProfilePage() {
   };
 
   const startEditSelfPay = useCallback(() => {
-    setSelfPayDraft(patient.selfPayPrice ?? '');
+    setSelfPayDraft(patient?.selfPayPrice ?? '');
     setEditingSelfPay(true);
-  }, [patient.selfPayPrice]);
+  }, [patient?.selfPayPrice]);
 
   const handleSaveSelfPay = async () => {
     setSavingSelfPay(true);
