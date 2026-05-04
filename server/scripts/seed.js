@@ -143,9 +143,10 @@ async function seed() {
   // Admins
   for (let i = 0; i < SEED_CONFIG.users.admins.length; i++) {
     const u = SEED_CONFIG.users.admins[i];
+    const hashedPassword = await bcrypt.hash(u.password, 10);
     const user = await User.findOneAndUpdate(
       { phone: u.phone },
-      { phone: u.phone, password: u.password, role: 'admin', name: u.name, active: u.active, failedAttempts: 0, lockedUntil: null },
+      { phone: u.phone, password: hashedPassword, role: 'admin', name: u.name, active: u.active, failedAttempts: 0, lockedUntil: null },
       { upsert: true, new: true }
     );
     created.users[`admin${i}`] = user;
@@ -155,9 +156,10 @@ async function seed() {
   // Physios
   for (let i = 0; i < SEED_CONFIG.users.physios.length; i++) {
     const u = SEED_CONFIG.users.physios[i];
+    const hashedPassword = await bcrypt.hash(u.password, 10);
     const user = await User.findOneAndUpdate(
       { phone: u.phone },
-      { phone: u.phone, password: u.password, role: 'physio', name: u.name, active: u.active, failedAttempts: 0, lockedUntil: null },
+      { phone: u.phone, password: hashedPassword, role: 'physio', name: u.name, active: u.active, failedAttempts: 0, lockedUntil: null },
       { upsert: true, new: true }
     );
     created.users[`physio${i}`] = user;
@@ -167,9 +169,10 @@ async function seed() {
   // Receptionists
   for (let i = 0; i < SEED_CONFIG.users.receptionists.length; i++) {
     const u = SEED_CONFIG.users.receptionists[i];
+    const hashedPassword = await bcrypt.hash(u.password, 10);
     const user = await User.findOneAndUpdate(
       { phone: u.phone },
-      { phone: u.phone, password: u.password, role: 'receptionist', name: u.name, active: u.active, failedAttempts: 0, lockedUntil: null },
+      { phone: u.phone, password: hashedPassword, role: 'receptionist', name: u.name, active: u.active, failedAttempts: 0, lockedUntil: null },
       { upsert: true, new: true }
     );
     created.users[`recep${i}`] = user;
@@ -179,9 +182,10 @@ async function seed() {
   // Patients
   for (let i = 0; i < SEED_CONFIG.users.patients.length; i++) {
     const u = SEED_CONFIG.users.patients[i];
+    const hashedPassword = await bcrypt.hash(u.password, 10);
     const user = await User.findOneAndUpdate(
       { phone: u.phone },
-      { phone: u.phone, password: u.password, role: 'patient', name: u.name, active: true, failedAttempts: 0, lockedUntil: null },
+      { phone: u.phone, password: hashedPassword, role: 'patient', name: u.name, active: true, failedAttempts: 0, lockedUntil: null },
       { upsert: true, new: true }
     );
     created.users[`patient${i}`] = user;
