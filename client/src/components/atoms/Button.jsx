@@ -6,6 +6,8 @@ const variants = {
   secondary: 'bg-surface-100 text-surface-700 hover:bg-surface-200 focus-visible:ring-surface-500',
   danger: 'bg-red-600 text-white hover:bg-red-700 focus-visible:ring-red-500',
   ghost: 'text-surface-600 hover:bg-surface-100 focus-visible:ring-surface-500',
+  outline: 'border border-surface-300 text-surface-700 hover:bg-surface-50 focus-visible:ring-surface-500',
+  warning: 'bg-amber-500 text-white hover:bg-amber-600 focus-visible:ring-amber-500',
 };
 
 const sizes = {
@@ -15,7 +17,7 @@ const sizes = {
 };
 
 const Button = forwardRef(function Button(
-  { children, variant = 'primary', size = 'md', disabled, loading, className = '', type = 'button', ...props },
+  { children, variant = 'primary', size = 'md', disabled, loading, className = '', type = 'button', fullWidth, ...props },
   ref
 ) {
   return (
@@ -30,8 +32,9 @@ const Button = forwardRef(function Button(
         'disabled:opacity-50 disabled:cursor-not-allowed',
         variants[variant],
         sizes[size],
+        fullWidth && 'w-full',
         className,
-      ].join(' ')}
+      ].filter(Boolean).join(' ')}
       {...props}
     >
       {loading && <Spinner size="sm" />}

@@ -12,7 +12,11 @@ const Scanner = ({ onScan, active = true }) => {
   const [error, setError] = useState(null);
   const [initializing, setInitializing] = useState(true);
   const scannerRef = useRef(null);
+  const onScanRef = useRef(onScan);
   const containerId = 'qr-reader';
+
+  // Keep ref current without re-running the scanner effect
+  useEffect(() => { onScanRef.current = onScan; }, [onScan]);
 
   useEffect(() => {
     let isMounted = true;
@@ -49,7 +53,7 @@ const Scanner = ({ onScan, active = true }) => {
           { facingMode: "environment" },
           config,
           (decodedText) => {
-            if (isMounted) onScan(decodedText);
+            if (isMounted) onScanRef.current(decodedText);
           },
           () => {} // Ignore scan errors
         );
@@ -95,7 +99,7 @@ const Scanner = ({ onScan, active = true }) => {
         scannerRef.current = null;
       }
     };
-  }, [active, onScan, containerId]);
+  }, [active]); // onScan kept current via ref; containerId is a module-level constant
 
   return (
     <div className="flex flex-col items-center justify-center w-full max-w-md mx-auto overflow-hidden rounded-xl border-2 border-slate-200 bg-slate-50 aspect-square relative">
