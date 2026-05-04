@@ -1,4 +1,5 @@
 const User = require('../models/User');
+const Patient = require('../models/Patient');
 const RefreshSession = require('../models/RefreshSession');
 const AuditLog = require('../models/AuditLog');
 const crypto = require('crypto');
@@ -63,6 +64,8 @@ class AuthService {
       throw new Error('Account is inactive. Please contact an administrator.');
     }
 
+    await this._assertRoleAccessIsActive(user);
+
     // Reset failed attempts on successful login (D-05)
     user.resetFailedAttempts();
     await user.save();
@@ -110,6 +113,7 @@ class AuthService {
       refreshToken,
       user: {
         id: user._id.toString(),
+        name: user.name || user.phone,
         phone: user.phone,
         role: user.role,
         active: user.active
@@ -153,6 +157,8 @@ class AuthService {
       throw new Error('User not found or inactive');
     }
 
+    await this._assertRoleAccessIsActive(user);
+
     // Generate new access token
     const newAccessToken = generateAccessToken({
       userId: user._id.toString(),
@@ -164,6 +170,7 @@ class AuthService {
       accessToken: newAccessToken,
       user: {
         id: user._id.toString(),
+        name: user.name || user.phone,
         phone: user.phone,
         role: user.role,
         active: user.active
@@ -220,10 +227,57 @@ class AuthService {
 
     return {
       id: user._id.toString(),
+      name: user.name || user.phone,
       phone: user.phone,
       role: user.role,
       active: user.active
     };
+  }
+
+  /**
+   * Change own password (authenticated user)
+   * @param {string} userId - User ID from JWT
+   * @param {string} currentPassword - Must match stored password
+   * @param {string} newPassword - New password (min 6 chars)
+   */
+  async changePassword(userId, currentPassword, newPassword) {
+    if (!currentPassword || !newPassword) {
+      throw new Error('Current password and new password are required');
+    }
+    if (newPassword.length < 6) {
+      throw new Error('New password must be at least 6 characters');
+    }
+
+    const user = await User.findById(userId);
+    if (!user) throw new Error('User not found');
+
+    const isValid = await user.comparePassword(currentPassword);
+    if (!isValid) throw new Error('Current password is incorrect');
+
+    user.password = newPassword;
+    await user.save();
+
+    // Revoke all existing refresh sessions so old tokens are invalidated
+    await RefreshSession.updateMany(
+      { userId: user._id, revokedAt: null },
+      { $set: { revokedAt: new Date() } }
+    );
+
+    return { success: true };
+  }
+
+  async _assertRoleAccessIsActive(user) {
+    if (user.role !== 'patient') {
+      return;
+    }
+
+    const patientQuery = Patient.findOne({ userId: user._id, status: 'active' });
+    const patient = typeof patientQuery.select === 'function'
+      ? await patientQuery.select('_id')
+      : await patientQuery;
+    if (!patient) {
+      throw new Error('Account is inactive. Please contact an administrator.');
+    }
   }
 }
 

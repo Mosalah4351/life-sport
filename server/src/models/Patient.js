@@ -86,6 +86,13 @@ const patientSchema = new mongoose.Schema({
     trim: true,
     match: /^(010|011|012|015)\d{8}$/
   },
+  userId: {
+    type: mongoose.Schema.Types.ObjectId,
+    ref: 'User',
+    required: true,
+    unique: true,
+    index: true
+  },
   address: {
     type: String,
     default: null
@@ -124,7 +131,8 @@ const patientSchema = new mongoose.Schema({
   },
   sessionBalance: {
     type: Number,
-    default: 0
+    default: 0,
+    min: [0, 'Session balance cannot be negative']
   },
 
   // Session limits (populated in Phase 3)
@@ -169,6 +177,7 @@ const patientSchema = new mongoose.Schema({
   treatmentProgram: [{
     modality: {
       type: String,
+      enum: ['MAGN', 'TENS', 'LASER', 'IR', 'MASSAGE', 'US'],
       required: [true, 'Modality name is required']
     },
     durationMinutes: {
@@ -201,5 +210,8 @@ const patientSchema = new mongoose.Schema({
 }, {
   timestamps: true
 });
+
+// Optimized index for dashboard refill queue (NFR-PERF-02)
+patientSchema.index({ status: 1, sessionBalance: 1 });
 
 module.exports = mongoose.model('Patient', patientSchema);

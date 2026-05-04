@@ -9,27 +9,17 @@ const ClinicalSessionService = require('./ClinicalSessionService');
 // In-memory lock to prevent parallel race conditions on the same patient
 const processingPatients = new Set();
 
+const logger = require('../utils/logger');
+
 class CheckinService {
-  /**
-   * Performs a patient check-in with atomic balance decrement and limit enforcement.
-   * 
-   * @param {string} patientId - The ID of the patient to check in.
-   * @param {string} method - The check-in method ('qr' or 'manual').
-   * @param {string} actorId - The ID of the user (admin/receptionist) performing the check-in.
-   * @param {string|null} override - Optional override reason if limits are breached.
-   * @returns {Object} - Result object containing status (success/warn/blocked) and data.
-   */
   async checkIn(patientId, method, actorId, override = null) {
-    // 0. Memory Guard: Prevent parallel processing for same patient
     if (processingPatients.has(patientId)) {
-      console.log(`[CheckinService] Blocked parallel request for Patient: ${patientId}`);
+      logger.info('[CheckinService] Blocked parallel request for patient');
       return { status: 'loading', message: 'processing_already' };
     }
 
     try {
       processingPatients.add(patientId);
-      console.log(`[CheckinService] Starting check-in for Patient ID: ${patientId}, Method: ${method}, Actor: ${actorId}, Override: ${override}`);
-      
       // 1a. Deduplication Guard: Check for duplicate scan within 5 seconds in DB
       const now = new Date();
       const recentAttendance = await Attendance.findOne({
@@ -37,7 +27,6 @@ class CheckinService {
         timestamp: { $gte: new Date(now.getTime() - 5000) }
       });
       if (recentAttendance) {
-        console.log(`[CheckinService] Deduplicated (DB): Patient ${patientId} checked in ${now.getTime() - recentAttendance.timestamp.getTime()}ms ago.`);
         const patient = await Patient.findById(patientId);
         return { 
           status: 'success', 
@@ -47,13 +36,13 @@ class CheckinService {
         };
       }
       
-      const patient = await Patient.findById(patientId);
+      const patientQuery = Patient.findById(patientId);
+      const patient = typeof patientQuery.populate === 'function'
+        ? await patientQuery.populate('contractId', 'pricePerSession')
+        : await patientQuery;
     if (!patient) {
-      console.warn(`[CheckinService] Patient NOT FOUND: ${patientId}`);
       throw new Error('Patient not found');
     }
-
-    console.log(`[CheckinService] Found Patient: ${patient.name}, Balance: ${patient.sessionBalance}, Status: ${patient.status}`);
 
     const CAIRO_TZ = 'Africa/Cairo';
     const dayKey = formatInTimeZone(now, CAIRO_TZ, 'yyyy-MM-dd');
@@ -77,7 +66,6 @@ class CheckinService {
     // D-12: Blocking gate for unread doctor notes.
     const clinicalGate = await ClinicalSessionService.checkProceedGate(patientId);
     if (!clinicalGate.canProceed) {
-      console.log(`[CheckinService] (X) Blocked by Clinical Gate: ${clinicalGate.reason}`);
       return {
         status: 'blocked',
         reason: clinicalGate.reason,
@@ -157,6 +145,9 @@ class CheckinService {
     }
 
     const updatedPatient = await Patient.findById(patientId);
+    const priceAtCheckIn = patient.companyId 
+      ? (patient.contractId?.pricePerSession || 0) 
+      : (patient.selfPayPrice || 0);
 
     // 5. Create Attendance Record
     const attendance = await Attendance.create({
@@ -165,7 +156,8 @@ class CheckinService {
       checkedInBy: actorId,
       dayKey,
       timestamp: now,
-      overrideReason: override
+      overrideReason: override,
+      priceAtCheckIn
     });
 
     // 6. Audit Logging for Overrides (D-02a)
@@ -184,11 +176,21 @@ class CheckinService {
     }
 
     // 7. Emit Event (D-07)
+    const revenue = priceAtCheckIn;
+
+    const modalities = updatedPatient.treatmentProgram
+      ? updatedPatient.treatmentProgram.filter(m => m.isActive).map(m => m.modality)
+      : [];
+
     eventBus.emit('checkin.completed', {
-      patientId,
+      patientId: updatedPatient._id,
+      patientName: updatedPatient.name,
+      sessionBalance: updatedPatient.sessionBalance,
       attendanceId: attendance._id,
       method,
-      timestamp: now
+      timestamp: now,
+      revenue,
+      modalities
     });
 
     return {
@@ -214,6 +216,102 @@ class CheckinService {
       status: patient.status,
       sessionBalance: patient.sessionBalance,
       balanceAlert: patient.sessionBalance <= 2 // Simplified alert logic
+    };
+  }
+  /**
+   * Retrieves paginated check-in history.
+   */
+  async getHistory(page = 1, limit = 20, filterType = null) {
+    const skip = (page - 1) * limit;
+    const query = {};
+
+    if (filterType === 'today') {
+      const startOfDay = new Date();
+      startOfDay.setHours(0, 0, 0, 0);
+      const endOfDay = new Date();
+      endOfDay.setHours(23, 59, 59, 999);
+      query.timestamp = { $gte: startOfDay, $lte: endOfDay };
+    }
+    
+    const attendances = await Attendance.find(query)
+      .populate({
+        path: 'patientId',
+        select: 'name phone companyId contractId selfPayPrice treatmentProgram',
+        populate: { path: 'contractId', select: 'pricePerSession' }
+      })
+      .sort('-timestamp')
+      .skip(skip)
+      .limit(limit);
+
+    const total = await Attendance.countDocuments(query);
+
+    const history = attendances.map(ci => {
+      const p = ci.patientId;
+      if (!p) return ci.toObject();
+
+      const revenue = p.companyId 
+        ? (p.contractId?.pricePerSession || 0) 
+        : (p.selfPayPrice || 0);
+
+      const modalities = p.treatmentProgram
+        ? p.treatmentProgram.filter(m => m.isActive).map(m => m.modality)
+        : [];
+
+      return {
+        ...ci.toObject(),
+        revenue: ci.priceAtCheckIn ?? revenue,
+        modalities,
+        patientName: p.name,
+        patientPhone: p.phone
+      };
+    });
+
+    return {
+      history,
+      pagination: {
+        total,
+        page: parseInt(page),
+        limit: parseInt(limit),
+        pages: Math.ceil(total / limit)
+      }
+    };
+  }
+
+  async recordExcusedAbsence(patientId, dayKey, actorId, reason = null) {
+    if (!patientId || !dayKey || !actorId) {
+      throw new Error('patientId, dayKey, and actorId are required');
+    }
+
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(dayKey)) {
+      throw new Error('dayKey must use YYYY-MM-DD format');
+    }
+
+    const patient = await Patient.findById(patientId);
+    if (!patient) {
+      throw new Error('Patient not found');
+    }
+
+    const attendance = await Attendance.findOneAndUpdate(
+      { patientId, dayKey, excusedAbsence: true },
+      {
+        $set: {
+          patientId,
+          method: 'excused',
+          checkedInBy: actorId,
+          dayKey,
+          timestamp: new Date(`${dayKey}T12:00:00.000Z`),
+          overrideReason: reason,
+          excusedAbsence: true,
+          priceAtCheckIn: 0
+        }
+      },
+      { upsert: true, new: true, runValidators: true }
+    );
+
+    return {
+      status: 'success',
+      patient: this._formatPatientSummary(patient),
+      attendance
     };
   }
 }

@@ -42,7 +42,7 @@ const login = asyncHandler(async (req, res) => {
   res.cookie('refreshToken', result.refreshToken, {
     httpOnly: true,
     secure: process.env.NODE_ENV === 'production',
-    sameSite: 'lax',
+    sameSite: 'strict',
     path: '/',
     maxAge: 7 * 24 * 60 * 60 * 1000 // 7 days
   });
@@ -92,8 +92,25 @@ const logout = asyncHandler(async (req, res) => {
   res.json({ success: true });
 });
 
+/**
+ * POST /change-password — Change own password (requires JWT)
+ * Body: { currentPassword, newPassword }
+ */
+const changePassword = asyncHandler(async (req, res) => {
+  const { currentPassword, newPassword } = req.body;
+  const userId = req.user?._id || req.user?.id;
+
+  if (!userId) {
+    return res.status(401).json({ error: 'Authentication required' });
+  }
+
+  const result = await authService.changePassword(userId, currentPassword, newPassword);
+  res.json(result);
+});
+
 module.exports = {
   login,
   refresh,
-  logout
+  logout,
+  changePassword
 };

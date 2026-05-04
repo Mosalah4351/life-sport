@@ -19,6 +19,7 @@ import { fetchClinicalSession, openModal, resetClinicalSession } from '../../sto
 import Modal from '../../components/atoms/Modal';
 import Button from '../../components/atoms/Button';
 import Badge from '../../components/atoms/Badge';
+import BackButton from '../../components/atoms/BackButton';
 
 /**
  * Check-in Page.
@@ -42,6 +43,7 @@ const CheckinPage = () => {
   const [activeTab, setActiveTab] = useState('qr'); // 'qr' | 'manual'
   const [targetPatientId, setTargetPatientId] = useState(null);
   const scanInProgress = React.useRef(false);
+  const scanLock = React.useRef(false); // replaces window.__SCAN_LOCK
   const lastScannedId = React.useRef(null);
   const lastScannedAt = React.useRef(0);
   const lastInteractionAt = React.useRef(0);
@@ -70,8 +72,8 @@ const CheckinPage = () => {
 
   // Handle Scan
   const handleScan = React.useCallback((patientId) => {
-    // Global lock check (survives re-mounts)
-    if (window.__SCAN_LOCK || status !== 'idle') return;
+    // Ref-based lock to prevent parallel scan races
+    if (scanLock.current || status !== 'idle') return;
     
     const now = Date.now();
     // Interaction guard: ignore everything for 1 second after a manual reset/close
@@ -90,8 +92,6 @@ const CheckinPage = () => {
       cleanId = filteredParts[filteredParts.length - 1];
     }
 
-    console.log('[CheckinPage] QR Scanned (Processing):', cleanId);
-    
     // Cooldown check: ignore same ID within 3 seconds
     if (cleanId === lastScannedId.current && (now - lastScannedAt.current) < 3000) {
       return;
@@ -100,15 +100,15 @@ const CheckinPage = () => {
     lastScannedId.current = cleanId;
     lastScannedAt.current = now;
     
-    window.__SCAN_LOCK = true; // Set global lock
+    scanLock.current = true;
     setTargetPatientId(cleanId);
     dispatch(performCheckin({ patientId: cleanId, method: 'qr' }));
   }, [status, dispatch]);
 
-  // Reset scan lock only when the user explicitly resets the view
+  // Release scan lock when check-in returns to idle
   useEffect(() => {
     if (status === 'idle') {
-      window.__SCAN_LOCK = false;
+      scanLock.current = false;
     }
   }, [status]);
 
@@ -159,6 +159,7 @@ const CheckinPage = () => {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
           <div>
+            <BackButton to="/" className="mb-4" />
             <h1 className="text-3xl font-bold text-slate-900">{t('checkins.title')}</h1>
             <p className="text-slate-500 mt-1">{t('checkins.subtitle')}</p>
           </div>

@@ -5,6 +5,7 @@ import Button from '../../components/atoms/Button';
 import Input from '../../components/atoms/Input';
 import Modal from '../../components/atoms/Modal';
 import Spinner from '../../components/atoms/Spinner';
+import BackButton from '../../components/atoms/BackButton';
 
 export default function CompaniesPage() {
   const { t } = useTranslation();
@@ -64,6 +65,7 @@ export default function CompaniesPage() {
 
   return (
     <div className="p-6 max-w-5xl mx-auto">
+      <BackButton to="/" className="mb-4" />
       <div className="flex items-center justify-between mb-6">
         <h1 className="text-xl font-bold text-surface-900">{t('companies.title')}</h1>
         <Button id="btn-add-company" onClick={() => setCompanyModal(true)}>
@@ -107,7 +109,7 @@ export default function CompaniesPage() {
                       <tr className="text-surface-500 text-xs">
                         <th className="text-start pb-2">{t('companies.fields.packageSize')}</th>
                         <th className="text-start pb-2">{t('companies.fields.pricePerSession')}</th>
-                        <th className="text-start pb-2">الحالة</th>
+                        <th className="text-start pb-2">{t('companies.status')}</th>
                         <th></th>
                       </tr>
                     </thead>
@@ -115,10 +117,10 @@ export default function CompaniesPage() {
                       {company.contracts.map(c => (
                         <tr key={c._id} className="border-t border-surface-50">
                           <td className="py-2 font-medium">{c.packageSize} {t('companies.sessions')}</td>
-                          <td className="py-2">{c.pricePerSession} ج.م</td>
+                          <td className="py-2">{c.pricePerSession} {t('companies.currency')}</td>
                           <td className="py-2">
                             <span className={`text-xs font-medium ${c.active ? 'text-green-600' : 'text-surface-400'}`}>
-                              {c.active ? 'نشط' : 'ملغى'}
+                              {c.active ? t('companies.active') : t('companies.inactive')}
                             </span>
                           </td>
                           <td className="py-2 text-end">
@@ -126,7 +128,7 @@ export default function CompaniesPage() {
                               <button id={`btn-deactivate-${c._id}`}
                                 onClick={() => handleDeactivate(company._id, c._id)}
                                 className="text-xs text-red-500 hover:text-red-700">
-                                إلغاء تفعيل
+                                {t('companies.deactivate')}
                               </button>
                             )}
                           </td>
@@ -135,7 +137,7 @@ export default function CompaniesPage() {
                     </tbody>
                   </table>
                 ) : (
-                  <p className="text-sm text-surface-400 mb-4">لا توجد عقود</p>
+                  <p className="text-sm text-surface-400 mb-4">{t('companies.noContracts')}</p>
                 )}
                 <Button id={`btn-add-contract-${company._id}`} size="sm" variant="outline"
                   onClick={() => setContractModal({ open: true, companyId: company._id })}>
@@ -161,7 +163,7 @@ export default function CompaniesPage() {
       </Modal>
 
       {/* Add Contract Modal */}
-      <Modal open={contractModal.open} onClose={() => setContractModal({ open: false, companyId: null })} title={t('companies.addContract')}>
+      <Modal isOpen={contractModal.open} onClose={() => setContractModal({ open: false, companyId: null })} title={t('companies.addContract')}>
         <div className="space-y-4">
           <Input id="input-package-size" type="number" label={t('companies.fields.packageSize')}
             value={contractForm.packageSize} onChange={e => setContractForm(f => ({ ...f, packageSize: e.target.value }))} />

@@ -13,6 +13,7 @@ const router = express.Router();
 
 const securityGate = require('../middleware/security');
 const { loginLimiter } = require('../middleware/rateLimit');
+const { authenticate } = require('../middleware/auth');
 const authController = require('../controllers/auth.controller');
 
 /**
@@ -33,5 +34,11 @@ router.post('/refresh', authController.refresh);
  * Cookies: refreshToken
  */
 router.post('/logout', authController.logout);
+
+/**
+ * POST /change-password - Change own password
+ * Requires valid JWT. Body: { currentPassword, newPassword }
+ */
+router.post('/change-password', authenticate, authController.changePassword);
 
 module.exports = router;

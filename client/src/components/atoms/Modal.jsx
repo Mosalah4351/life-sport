@@ -9,13 +9,9 @@ export default function Modal({ isOpen, onClose, title, children }) {
     const dialog = dialogRef.current;
     if (!dialog) return;
     if (isOpen) {
-      console.log('[Modal] Calling showModal() for title:', title);
       if (!dialog.open) dialog.showModal();
     } else {
-      if (dialog.open) {
-        console.log('[Modal] Calling close()');
-        dialog.close();
-      }
+      if (dialog.open) dialog.close();
     }
   }, [isOpen]);
 

@@ -2,6 +2,7 @@ const mongoose = require('mongoose');
 const QRCode = require('qrcode');
 const Patient = require('../models/Patient');
 const User = require('../models/User');
+const Attendance = require('../models/Attendance');
 const { normalizePhone } = require('../utils/phone');
 
 class PatientService {
@@ -52,6 +53,7 @@ class PatientService {
         const [patient] = await Patient.create([{
           name: data.name,
           phone: normalizedPhone,
+          userId: user._id,
           address: data.address || null,
           age: data.age || null,
           job: data.job || null,
@@ -92,7 +94,9 @@ class PatientService {
   async listPatients(query = {}) {
     const filter = {};
     if (query.search) {
-      const regex = new RegExp(query.search, 'i');
+      // SEC-07: Escape special regex characters to prevent ReDoS
+      const escaped = query.search.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const regex = new RegExp(escaped, 'i');
       filter.$or = [{ name: regex }, { phone: regex }];
     }
     if (query.status) filter.status = query.status;
@@ -114,7 +118,31 @@ class PatientService {
     if (!patient) {
       throw new Error('Patient not found');
     }
-    return this._formatPatient(patient);
+
+    // Fetch last 50 attendance records
+    const historyRaw = await Attendance.find({ patientId: id })
+      .sort({ timestamp: -1 })
+      .limit(50);
+
+    const history = historyRaw.map(ci => {
+      const revenue = patient.companyId 
+        ? (patient.contractId?.pricePerSession || 0) 
+        : (patient.selfPayPrice || 0);
+
+      const modalities = patient.treatmentProgram
+        ? patient.treatmentProgram.filter(m => m.isActive).map(m => m.modality)
+        : [];
+
+      return {
+        ...ci.toObject(),
+        revenue: ci.priceAtCheckIn ?? revenue,
+        modalities
+      };
+    });
+
+    const result = this._formatPatient(patient);
+    result.attendanceHistory = history;
+    return result;
   }
 
   /**
@@ -158,6 +186,14 @@ class PatientService {
 
     const patient = await Patient.findByIdAndUpdate(id, update, { new: true });
     if (!patient) throw new Error('Patient not found');
+
+    // Emit event for real-time updates (D-07)
+    const eventBus = require('../events/eventBus');
+    eventBus.emit('balance.updated', {
+      patientId: id,
+      newBalance: patient.sessionBalance,
+      timestamp: new Date()
+    });
 
     // PAT-09, PAT-12: return balance alert status for frontend badge rendering
     return this._formatPatient(patient);

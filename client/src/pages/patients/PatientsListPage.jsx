@@ -1,79 +1,185 @@
-import { useEffect } from 'react';
-import { useDispatch, useSelector } from 'react-redux';
+import { useEffect, useState, useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { fetchPatients } from '../../store/slices/patientSlice';
+import { useSelector } from 'react-redux';
+import { Search, X, ChevronLeft, ChevronRight } from 'lucide-react';
+import { patientService } from '../../services/patientService';
 import Button from '../../components/atoms/Button';
 import Badge from '../../components/atoms/Badge';
 import Spinner from '../../components/atoms/Spinner';
+import BackButton from '../../components/atoms/BackButton';
+
+const PAGE_SIZE = 20;
 
 export default function PatientsListPage() {
   const { t } = useTranslation();
-  const dispatch = useDispatch();
   const navigate = useNavigate();
-  const { list: patients, loading } = useSelector(s => s.patients);
+  const { user } = useSelector(s => s.auth);
+  const canRegister = user?.role === 'admin' || user?.role === 'receptionist';
 
-  useEffect(() => { dispatch(fetchPatients()); }, [dispatch]);
+  const [patients, setPatients] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [search, setSearch] = useState('');
+  const [debouncedSearch, setDebouncedSearch] = useState('');
+  const [page, setPage] = useState(1);
+  const [total, setTotal] = useState(0);
 
   const statusVariant = { active: 'success', on_hold: 'warning', discharged: 'neutral' };
 
+  // Debounce search input
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setDebouncedSearch(search);
+      setPage(1);
+    }, 300);
+    return () => clearTimeout(timer);
+  }, [search]);
+
+  const loadPatients = useCallback(async () => {
+    setLoading(true);
+    try {
+      const params = { page, limit: PAGE_SIZE };
+      if (debouncedSearch) params.search = debouncedSearch;
+      const res = await patientService.list(params);
+      // Backend may return array or { patients, total } — handle both
+      if (Array.isArray(res.data)) {
+        setPatients(res.data);
+        setTotal(res.data.length);
+      } else {
+        setPatients(res.data.patients || res.data);
+        setTotal(res.data.total || (res.data.patients || res.data).length);
+      }
+    } catch {
+      setPatients([]);
+    } finally {
+      setLoading(false);
+    }
+  }, [debouncedSearch, page]);
+
+  useEffect(() => { loadPatients(); }, [loadPatients]);
+
+  const totalPages = Math.ceil(total / PAGE_SIZE);
+
   return (
     <div className="p-6 max-w-7xl mx-auto">
+      <BackButton to="/" className="mb-4" />
       {/* Page header */}
       <div className="flex items-center justify-between mb-6">
         <h1 className="text-xl font-bold text-surface-900">{t('patients.title')}</h1>
-        <Button id="btn-register-patient" onClick={() => navigate('/patients/new')}>
-          {t('patients.register')}
-        </Button>
+        {canRegister && (
+          <Button id="btn-register-patient" onClick={() => navigate('/patients/new')}>
+            {t('patients.register')}
+          </Button>
+        )}
+      </div>
+
+      {/* Search bar */}
+      <div className="relative mb-5">
+        <Search className="absolute start-3 top-1/2 -translate-y-1/2 w-4 h-4 text-surface-400 pointer-events-none" />
+        <input
+          id="input-patient-search"
+          type="text"
+          value={search}
+          onChange={e => setSearch(e.target.value)}
+          placeholder={t('patients.search_placeholder', 'Search by name or phone…')}
+          className="w-full ps-10 pe-10 py-2.5 border border-surface-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-primary-500 bg-white"
+        />
+        {search && (
+          <button
+            onClick={() => { setSearch(''); setPage(1); }}
+            className="absolute end-3 top-1/2 -translate-y-1/2 text-surface-400 hover:text-surface-600"
+          >
+            <X className="w-4 h-4" />
+          </button>
+        )}
       </div>
 
       {loading && <div className="flex justify-center py-12"><Spinner /></div>}
 
       {!loading && patients.length === 0 && (
         <div className="text-center py-16 text-surface-500">
-          <p className="text-lg font-semibold mb-2">{t('patients.noPatients')}</p>
-          <p className="text-sm mb-6">{t('patients.noPatientsSub')}</p>
-          <Button onClick={() => navigate('/patients/new')}>{t('patients.register')}</Button>
+          <p className="text-lg font-semibold mb-2">
+            {debouncedSearch ? t('patients.noResults', 'No patients match your search') : t('patients.noPatients')}
+          </p>
+          {!debouncedSearch && (
+            <>
+              <p className="text-sm mb-6">{t('patients.noPatientsSub')}</p>
+              {canRegister && <Button onClick={() => navigate('/patients/new')}>{t('patients.register')}</Button>}
+            </>
+          )}
         </div>
       )}
 
       {!loading && patients.length > 0 && (
-        <div className="bg-white rounded-xl border border-surface-200 overflow-hidden">
-          <table className="w-full text-sm">
-            <thead className="bg-surface-50 border-b border-surface-200">
-              <tr>
-                {['fields.name','fields.phone','sessionBalance','statusHeader','fields.company',''].map((k, i) => (
-                  <th key={i} className="px-4 py-3 text-start font-semibold text-surface-700">
-                    {k ? t(`patients.${k}`) : ''}
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {patients.map(p => (
-                <tr key={p._id} className="border-b border-surface-100 hover:bg-surface-50 transition-colors">
-                  <td className="px-4 py-3 font-medium text-surface-900">{p.name}</td>
-                  <td className="px-4 py-3 text-surface-600"><span dir="ltr">{p.phone}</span></td>
-                  <td className="px-4 py-3">
-                    {p.balanceAlert
-                      ? <Badge variant={p.balanceAlert}>{p.balanceAlert === 'critical' ? t('patients.balanceCritical') : t('patients.balanceWarning')}</Badge>
-                      : <span className="font-semibold text-surface-900">{p.sessionBalance}</span>
-                    }
-                  </td>
-                  <td className="px-4 py-3">
-                    <Badge variant={statusVariant[p.status]}>{t(`patients.status.${p.status}`)}</Badge>
-                  </td>
-                  <td className="px-4 py-3 text-surface-600">{p.companyId?.name || '—'}</td>
-                  <td className="px-4 py-3">
-                    <Button id={`btn-view-${p._id}`} variant="ghost" size="sm" onClick={() => navigate(`/patients/${p._id}`)}>
-                      {t('common.view')}
-                    </Button>
-                  </td>
+        <>
+          <div className="bg-white rounded-xl border border-surface-200 overflow-hidden">
+            <table className="w-full text-sm">
+              <thead className="bg-surface-50 border-b border-surface-200">
+                <tr>
+                  {['fields.name','fields.phone','sessionBalance','statusHeader','fields.company',''].map((k, i) => (
+                    <th key={i} className="px-4 py-3 text-start font-semibold text-surface-700">
+                      {k ? t(`patients.${k}`) : ''}
+                    </th>
+                  ))}
                 </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+              </thead>
+              <tbody>
+                {patients.map(p => (
+                  <tr key={p._id} className="border-b border-surface-100 hover:bg-surface-50 transition-colors">
+                    <td className="px-4 py-3 font-medium text-surface-900">{p.name}</td>
+                    <td className="px-4 py-3 text-surface-600"><span dir="ltr">{p.phone}</span></td>
+                    <td className="px-4 py-3">
+                      {p.balanceAlert ? (
+                        <div className="flex items-center gap-2">
+                          <Badge variant={p.balanceAlert}>
+                            {p.balanceAlert === 'critical' ? t('patients.balanceCritical') : t('patients.balanceWarning')}
+                          </Badge>
+                          <span className="text-xs font-bold text-surface-500">({p.sessionBalance})</span>
+                        </div>
+                      ) : (
+                        <span className="font-semibold text-surface-900">{p.sessionBalance}</span>
+                      )}
+                    </td>
+                    <td className="px-4 py-3">
+                      <Badge variant={statusVariant[p.status]}>{t(`patients.status.${p.status}`)}</Badge>
+                    </td>
+                    <td className="px-4 py-3 text-surface-600">{p.companyId?.name || '—'}</td>
+                    <td className="px-4 py-3">
+                      <Button id={`btn-view-${p._id}`} variant="ghost" size="sm" onClick={() => navigate(`/patients/${p._id}`)}>
+                        {t('common.view')}
+                      </Button>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          {/* Pagination */}
+          {totalPages > 1 && (
+            <div className="flex items-center justify-between mt-4">
+              <p className="text-sm text-surface-500">
+                {t('common.page_info', 'Page {{page}} of {{total}}', { page, total: totalPages })}
+              </p>
+              <div className="flex gap-2">
+                <button
+                  onClick={() => setPage(p => Math.max(1, p - 1))}
+                  disabled={page === 1}
+                  className="p-2 rounded-lg border border-surface-200 hover:bg-surface-50 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+                >
+                  <ChevronLeft className="w-4 h-4" />
+                </button>
+                <button
+                  onClick={() => setPage(p => Math.min(totalPages, p + 1))}
+                  disabled={page === totalPages}
+                  className="p-2 rounded-lg border border-surface-200 hover:bg-surface-50 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+                >
+                  <ChevronRight className="w-4 h-4" />
+                </button>
+              </div>
+            </div>
+          )}
+        </>
       )}
     </div>
   );

@@ -69,8 +69,34 @@ async function getAuditLogs(req, res) {
   }
 }
 
+async function listStaff(req, res) {
+  try {
+    if (!requireAuth(req, res)) return;
+    const staff = await AdminService.listStaff();
+    res.json(staff);
+  } catch (error) {
+    res.status(500).json({ error: error.message });
+  }
+}
+
+async function updateStaff(req, res) {
+  try {
+    if (!requireAuth(req, res)) return;
+    const { id } = req.params;
+    const actorUserId = req.user._id;
+    const result = await AdminService.updateStaff(id, req.body, actorUserId);
+    res.json(result);
+  } catch (error) {
+    const status = error.message.includes('not found') ? 404
+      : error.message.includes('Invalid') || error.message.includes('Cannot') ? 400 : 500;
+    res.status(status).json({ error: error.message });
+  }
+}
+
 module.exports = {
   createStaff,
+  listStaff,
+  updateStaff,
   resetPassword,
   getAuditLogs
 };

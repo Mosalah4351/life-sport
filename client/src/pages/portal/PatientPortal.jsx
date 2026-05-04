@@ -1,21 +1,26 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useGetPortalDataQuery } from '../../store/api/dashboardApi';
-import { 
-  Calendar, 
-  FileText, 
-  CreditCard, 
-  ChevronRight,
-  Activity,
+import {
+  Calendar,
+  FileText,
+  CreditCard,
   History,
   AlertTriangle,
-  Stethoscope
+  Stethoscope,
+  Activity,
+  QrCode,
+  KeyRound
 } from 'lucide-react';
+import ChangePasswordModal from '../../components/atoms/ChangePasswordModal';
+
+const SCHEDULE_ORDER = ['Saturday', 'Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];
 
 const PatientPortal = () => {
   const { t, i18n } = useTranslation();
-  const isRTL = i18n.language === 'ar';
-  
+  const [activeTab, setActiveTab] = useState('history'); // 'history' | 'schedule' | 'qr' | 'notes'
+  const [showChangePw, setShowChangePw] = useState(false);
+
   const { data, isLoading, error } = useGetPortalDataQuery();
 
   if (isLoading) return (
@@ -30,10 +35,20 @@ const PatientPortal = () => {
     </div>
   );
 
-  const { profile, activeClinicalNotes, unreadDoctorVisits, attendanceHistory } = data.data;
+  const {
+    profile,
+    unreadDoctorVisits,
+    doctorVisitNotes = [],
+    attendanceHistory,
+    treatmentProgram = []
+  } = data.data;
+
+  const sortedSchedule = (profile.weeklySchedule || []).slice().sort(
+    (a, b) => SCHEDULE_ORDER.indexOf(a) - SCHEDULE_ORDER.indexOf(b)
+  );
 
   return (
-    <div className="min-h-screen bg-surface-50 pb-12">
+    <div className="min-h-screen bg-surface-50 pb-24">
       {/* Profile Header */}
       <div className="bg-primary-700 text-white px-6 pt-10 pb-16 rounded-b-[2.5rem] shadow-lg">
         <div className="flex items-center gap-4">
@@ -44,6 +59,13 @@ const PatientPortal = () => {
             <h1 className="text-xl font-bold">{profile.name}</h1>
             <p className="text-primary-200 text-sm">{profile.phone}</p>
           </div>
+          <button
+            onClick={() => setShowChangePw(true)}
+            className="ms-auto p-2 rounded-xl bg-white/10 hover:bg-white/20 transition-colors"
+            title={t('auth.change_pw.title', 'Change Password')}
+          >
+            <KeyRound className="w-5 h-5" />
+          </button>
         </div>
         
         {/* Quick Balance Card */}
@@ -52,7 +74,7 @@ const PatientPortal = () => {
             <p className="text-xs uppercase font-bold text-primary-200 tracking-wider mb-1">{t('portal.remaining_sessions', 'Remaining Sessions')}</p>
             <p className="text-3xl font-black">{profile.sessionBalance}</p>
           </div>
-          <div className={`p-3 rounded-xl bg-white/20`}>
+          <div className="p-3 rounded-xl bg-white/20">
             <CreditCard className="w-6 h-6" />
           </div>
         </div>
@@ -74,101 +96,213 @@ const PatientPortal = () => {
           </div>
         )}
 
-        {/* Clinical Alerts / Precautions */}
-        {activeClinicalNotes.length > 0 && (
+        {/* Tab content based on active tab */}
+        {activeTab === 'history' && (
           <section className="space-y-3">
-            <h2 className="text-sm font-bold text-surface-400 uppercase tracking-widest px-1">{t('portal.clinical_notes', 'Health Reminders')}</h2>
-            {activeClinicalNotes.map((note, idx) => (
-              <div key={idx} className="bg-white rounded-2xl p-4 shadow-sm border border-surface-100 flex gap-4">
-                <div className="p-3 bg-red-50 rounded-xl text-red-500 h-fit">
-                  <Activity className="w-5 h-5" />
+            <h2 className="text-sm font-bold text-surface-400 uppercase tracking-widest px-1">{t('portal.recent_visits', 'Visit History')}</h2>
+            <div className="bg-white rounded-2xl shadow-sm border border-surface-100 overflow-hidden">
+              {attendanceHistory.length > 0 ? (
+                <div className="divide-y divide-surface-50">
+                  {attendanceHistory.map((visit, idx) => (
+                    <div key={idx} className="p-4 flex items-center justify-between hover:bg-surface-50 transition-colors">
+                      <div className="flex items-center gap-4">
+                        <div className="w-12 h-12 rounded-xl bg-surface-100 flex flex-col items-center justify-center text-surface-500">
+                          <span className="text-[10px] font-black uppercase">{new Date(visit.timestamp).toLocaleString(i18n.language, { month: 'short' })}</span>
+                          <span className="text-lg font-black -mt-1">{new Date(visit.timestamp).getDate()}</span>
+                        </div>
+                        <div>
+                          <p className="font-bold text-surface-900 text-sm">
+                            {new Date(visit.timestamp).toLocaleDateString(i18n.language, { weekday: 'short' })} · {new Date(visit.timestamp).toLocaleTimeString(i18n.language, { hour: '2-digit', minute: '2-digit' })}
+                          </p>
+                          <p className="text-xs text-surface-400 font-medium">
+                            {visit.method === 'qr'
+                              ? t('checkins.method_qr')
+                              : visit.method === 'excused'
+                                ? t('checkins.method_excused', 'Excused absence')
+                                : t('checkins.method_manual')}
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  ))}
                 </div>
-                <div>
-                  <p className="font-bold text-surface-900 text-sm uppercase tracking-tight">{t(`clinical.type.${note.type}`)}</p>
-                  <p className="text-surface-600 text-sm mt-1 leading-relaxed">{note.note}</p>
+              ) : (
+                <div className="p-12 text-center text-surface-400 italic text-sm">
+                  {t('portal.no_visits', 'No visits recorded yet')}
                 </div>
-              </div>
-            ))}
+              )}
+            </div>
           </section>
         )}
 
-        {/* Treatment Program Summary */}
-        <section className="space-y-3">
-          <h2 className="text-sm font-bold text-surface-400 uppercase tracking-widest px-1">{t('portal.treatment_program', 'Treatment Program')}</h2>
-          <div className="bg-white rounded-2xl p-5 shadow-sm border border-surface-100 space-y-4">
-            <div className="flex justify-between items-center">
+        {activeTab === 'schedule' && (
+          <section className="space-y-3">
+            <h2 className="text-sm font-bold text-surface-400 uppercase tracking-widest px-1">{t('portal.schedule', 'My Schedule')}</h2>
+
+            {/* Weekly Schedule */}
+            <div className="bg-white rounded-2xl shadow-sm border border-surface-100 p-5">
+              <h3 className="text-sm font-bold text-surface-700 mb-3">{t('patients.fields.weeklySchedule', 'Weekly Schedule')}</h3>
+              {sortedSchedule.length > 0 ? (
+                <div className="flex flex-wrap gap-2">
+                  {sortedSchedule.map(day => (
+                    <span key={day} className="px-3 py-1.5 bg-primary-50 text-primary-700 border border-primary-100 rounded-full text-sm font-medium">
+                      {t(`patients.days.${day}`, day)}
+                    </span>
+                  ))}
+                </div>
+              ) : (
+                <p className="text-surface-400 italic text-sm">{t('portal.no_schedule', 'No schedule set yet')}</p>
+              )}
+            </div>
+
+            {/* Treatment Program */}
+            <div className="bg-white rounded-2xl p-5 shadow-sm border border-surface-100 space-y-4">
               <div className="flex items-center gap-3">
                 <div className="p-2 bg-blue-50 rounded-lg text-blue-600">
                   <FileText className="w-4 h-4" />
                 </div>
-                <span className="font-bold text-surface-800 text-sm">{t('portal.current_plan', 'Active Program')}</span>
+                <span className="font-bold text-surface-800 text-sm">{t('portal.treatment_program', 'Treatment Program')}</span>
               </div>
-              <span className="text-xs font-bold bg-blue-50 text-blue-700 px-2.5 py-1 rounded-full uppercase">
-                {profile.companyId?.name || 'Private'}
-              </span>
+              <p className="text-surface-600 text-sm leading-relaxed bg-surface-50 p-3 rounded-xl border border-surface-100 italic">
+                {treatmentProgram.length > 0 
+                  ? treatmentProgram.map(m => `${m.modality} ${m.durationMinutes}m`).join(' • ')
+                  : t('portal.no_program_desc', 'Your personalized program is being updated by your physiotherapist.')}
+              </p>
             </div>
-            <p className="text-surface-600 text-sm leading-relaxed bg-surface-50 p-3 rounded-xl border border-surface-100 italic">
-              {profile.treatmentProgram || t('portal.no_program_desc', 'Your personalized program is being updated by your physiotherapist.')}
-            </p>
-          </div>
-        </section>
+          </section>
+        )}
 
-        {/* Attendance History (Mobile Feed) */}
-        <section className="space-y-3">
-          <h2 className="text-sm font-bold text-surface-400 uppercase tracking-widest px-1">{t('portal.recent_visits', 'Visit History')}</h2>
-          <div className="bg-white rounded-2xl shadow-sm border border-surface-100 overflow-hidden">
-            {attendanceHistory.length > 0 ? (
-              <div className="divide-y divide-surface-50">
-                {attendanceHistory.map((visit, idx) => (
-                  <div key={idx} className="p-4 flex items-center justify-between hover:bg-surface-50 transition-colors">
-                    <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 rounded-xl bg-surface-100 flex flex-col items-center justify-center text-surface-500">
-                        <span className="text-[10px] font-black uppercase">{new Date(visit.timestamp).toLocaleString(i18n.language, { month: 'short' })}</span>
-                        <span className="text-lg font-black -mt-1">{new Date(visit.timestamp).getDate()}</span>
-                      </div>
-                      <div>
-                        <p className="font-bold text-surface-900 text-sm">
-                          {new Date(visit.timestamp).toLocaleDateString(i18n.language, { weekday: 'short' })} • {new Date(visit.timestamp).toLocaleTimeString(i18n.language, { hour: '2-digit', minute: '2-digit' })}
-                        </p>
-                        <p className="text-xs text-surface-400 font-medium">{visit.type === 'qr' ? t('checkins.qr') : t('checkins.manual')}</p>
-                      </div>
-                    </div>
-                    {visit.doctorNotes && (
-                      <div className="p-2 bg-emerald-50 text-emerald-600 rounded-full">
+        {activeTab === 'qr' && (
+          <section className="space-y-3">
+            <h2 className="text-sm font-bold text-surface-400 uppercase tracking-widest px-1">{t('portal.my_qr', 'My QR Code')}</h2>
+            <div className="bg-white rounded-2xl shadow-sm border border-surface-100 p-6 flex flex-col items-center gap-4">
+              {profile.qrCode ? (
+                <>
+                  <img src={profile.qrCode} alt={t('portal.qr_alt', 'Your QR Code')} className="w-56 h-56 rounded-xl border border-surface-100 shadow-sm" />
+                  <p className="text-xs text-surface-400 text-center">{t('portal.qr_hint', 'Show this QR code at the reception to check in')}</p>
+                  <a
+                    href={profile.qrCode}
+                    download={`qr-${profile.phone}.png`}
+                    className="text-sm font-semibold text-primary-600 hover:underline"
+                  >
+                    {t('portal.qr_download', 'Download QR Code')}
+                  </a>
+                </>
+              ) : (
+                <div className="py-12 text-center text-surface-400">
+                  <QrCode className="w-12 h-12 mx-auto mb-3 opacity-30" />
+                  <p className="italic text-sm">{t('portal.qr_not_available', 'QR code not available yet')}</p>
+                </div>
+              )}
+            </div>
+          </section>
+        )}
+
+        {activeTab === 'notes' && (
+          <section className="space-y-3">
+            <h2 className="text-sm font-bold text-surface-400 uppercase tracking-widest px-1">{t('portal.doctor_notes', 'Doctor Visit Notes')}</h2>
+            <div className="bg-white rounded-2xl shadow-sm border border-surface-100 overflow-hidden">
+              {doctorVisitNotes.length > 0 ? (
+                <div className="divide-y divide-surface-50">
+                  {doctorVisitNotes.map((note, idx) => (
+                    <div key={idx} className="p-4 flex gap-3">
+                      <div className="p-2 bg-emerald-50 text-emerald-600 rounded-xl h-fit">
                         <Stethoscope className="w-4 h-4" />
                       </div>
-                    )}
-                  </div>
-                ))}
-              </div>
-            ) : (
-              <div className="p-12 text-center text-surface-400 italic text-sm">
-                {t('portal.no_visits', 'No visits recorded yet')}
-              </div>
-            )}
-            <button className="w-full py-4 text-xs font-bold text-surface-400 hover:text-primary-600 border-t border-surface-50 transition-colors uppercase tracking-widest">
-              {t('common.view_full_history', 'View Full History')}
-            </button>
-          </div>
-        </section>
+                      <div className="min-w-0">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <p className="font-bold text-surface-900 text-sm">{note.doctorType}</p>
+                          {!note.acknowledged && (
+                            <span className="text-[10px] font-bold bg-amber-50 text-amber-700 border border-amber-200 px-2 py-0.5 rounded-full">
+                              {t('portal.unread', 'Unread')}
+                            </span>
+                          )}
+                        </div>
+                        <p className="text-xs text-surface-400 mt-0.5">
+                          {new Date(note.visitDate || note.createdAt).toLocaleDateString(i18n.language)}
+                        </p>
+                        <p className="text-sm text-surface-600 mt-2 leading-relaxed">{note.instructions || note.body}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <div className="p-8 text-center text-surface-400 italic text-sm">
+                  {t('portal.no_doctor_notes', 'No doctor visit notes recorded yet')}
+                </div>
+              )}
+            </div>
+          </section>
+        )}
       </div>
 
-      {/* Quick Navigation / Footer Placeholder for Mobile */}
-      <div className="fixed bottom-0 left-0 right-0 p-4 bg-white/80 backdrop-blur-lg border-t border-surface-200 md:hidden">
-        <div className="flex justify-around items-center">
-          <NavIcon icon={<History />} active />
-          <NavIcon icon={<Calendar />} />
-          <NavIcon icon={<Activity />} />
-          <NavIcon icon={<FileText />} />
+      {/* Bottom Navigation (functional) */}
+      <div className="fixed bottom-0 left-0 right-0 p-4 bg-white/90 backdrop-blur-lg border-t border-surface-200 md:hidden">
+        <div className="flex justify-around items-center max-w-sm mx-auto">
+          <NavIcon
+            icon={<History />}
+            label={t('portal.nav.history', 'History')}
+            active={activeTab === 'history'}
+            onClick={() => setActiveTab('history')}
+          />
+          <NavIcon
+            icon={<Calendar />}
+            label={t('portal.nav.schedule', 'Schedule')}
+            active={activeTab === 'schedule'}
+            onClick={() => setActiveTab('schedule')}
+          />
+          <NavIcon
+            icon={<QrCode />}
+            label={t('portal.nav.qr', 'QR Code')}
+            active={activeTab === 'qr'}
+            onClick={() => setActiveTab('qr')}
+          />
+          <NavIcon
+            icon={<Activity />}
+            label={t('portal.nav.notes', 'Notes')}
+            active={activeTab === 'notes'}
+            onClick={() => setActiveTab('notes')}
+          />
         </div>
       </div>
+
+      {/* Desktop tab switcher (hidden on mobile) */}
+      <div className="hidden md:flex gap-4 px-6 mt-4">
+        {[
+          { id: 'history', icon: <History className="w-4 h-4" />, label: t('portal.nav.history', 'Visit History') },
+          { id: 'schedule', icon: <Calendar className="w-4 h-4" />, label: t('portal.nav.schedule', 'Schedule') },
+          { id: 'qr', icon: <QrCode className="w-4 h-4" />, label: t('portal.nav.qr', 'QR Code') },
+          { id: 'notes', icon: <FileText className="w-4 h-4" />, label: t('portal.nav.notes', 'Doctor Notes') },
+        ].map(tab => (
+          <button
+            key={tab.id}
+            onClick={() => setActiveTab(tab.id)}
+            className={`flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold transition-colors ${
+              activeTab === tab.id
+                ? 'bg-primary-600 text-white shadow-md'
+                : 'bg-white text-surface-600 border border-surface-200 hover:bg-surface-50'
+            }`}
+          >
+            {tab.icon}
+            {tab.label}
+          </button>
+        ))}
+      </div>
+
+      <ChangePasswordModal isOpen={showChangePw} onClose={() => setShowChangePw(false)} />
     </div>
   );
 };
 
-const NavIcon = ({ icon, active }) => (
-  <button className={`p-3 rounded-2xl transition-all ${active ? 'bg-primary-600 text-white shadow-lg shadow-primary-200' : 'text-surface-400 hover:bg-surface-100'}`}>
+const NavIcon = ({ icon, label, active, onClick }) => (
+  <button
+    onClick={onClick}
+    className={`flex flex-col items-center gap-1 p-2 rounded-2xl transition-all ${
+      active ? 'bg-primary-600 text-white shadow-lg shadow-primary-200' : 'text-surface-400 hover:bg-surface-100'
+    }`}
+  >
     {React.cloneElement(icon, { size: 20 })}
+    <span className="text-[9px] font-bold uppercase tracking-wide">{label}</span>
   </button>
 );
 
