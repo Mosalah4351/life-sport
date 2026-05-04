@@ -165,10 +165,11 @@ const AdminDashboard = () => {
               {billingSummary.length > 0 ? (
                 billingSummary.map((item, idx) => {
                   const percentage = revenue.monthly > 0 ? (item.totalRevenue / revenue.monthly) * 100 : 0;
+                  const companyName = item.companyName === 'Self-Pay' ? t('patients.noBilling') : item.companyName;
                   return (
                     <div key={idx} className="space-y-1.5">
                       <div className="flex justify-between text-sm">
-                        <span className="font-medium text-surface-700">{item.companyName}</span>
+                        <span className="font-medium text-surface-700">{companyName}</span>
                         <span className="text-surface-500">{item.totalSessions} {t('common.sessions')} • {item.totalRevenue.toLocaleString()} EGP</span>
                       </div>
                       <div className="h-2 w-full bg-surface-100 rounded-full overflow-hidden">
