@@ -12,6 +12,8 @@
     "checkins": "Check-in",
     "companies": "Companies",
     "settings": "Settings",
+    "staff": "Staff",
+    "menu": "Menu",
     "logout": "Logout"
   },
   "alerts": {
@@ -37,7 +39,10 @@
     "loginError": "Invalid phone number or password",
     "accountLocked": "Account locked. Try again in 15 minutes.",
     "accountInactive": "This account is inactive. Please contact the clinic administrator.",
-    "welcome": "Welcome to Life Sport"
+    "welcome": "Welcome to Life Sport",
+    "change_pw": {
+      "title": "Change Password"
+    }
   },
   "common": {
     "save": "Save",
@@ -66,7 +71,19 @@
     "balance": "Balance",
     "view_full_history": "View Full Visit History",
     "select_action": "Please use the navigation bar above to get started.",
-    "none": "None"
+    "none": "None",
+    "user_menu": "User menu",
+    "offline": "Offline",
+    "welcome": "Welcome",
+    "not_found": "Page not found",
+    "not_found_hint": "The page you requested is not available for your role or does not exist.",
+    "back_to_dashboard": "Back to Dashboard",
+    "page": "Page",
+    "of": "of",
+    "unknown_error": "Unknown error",
+    "retry": "Retry",
+    "discard": "Discard",
+    "actions": "Actions"
   },
   "patients": {
     "title": "Patients",
@@ -126,7 +143,9 @@
     "viewProfile": "View Profile",
     "duplicateContinue": "Continue",
     "contractSession": "session",
-    "currency": "EGP"
+    "currency": "EGP",
+    "search_placeholder": "Search by name or phone…",
+    "noResults": "No patients match your search"
   },
   "companies": {
     "title": "Companies",
@@ -192,6 +211,7 @@
     "scanned_at": "Scanned At",
     "failure_reason": "Failure Reason",
     "retry_with_override": "Retry with Override",
+    "history": "History",
     "method_qr": "QR Code",
     "method_manual": "Manual",
     "method_excused": "Excused absence",
@@ -273,7 +293,11 @@
     "checkin_history": "Check-in History",
     "history_subtitle": "Comprehensive log of all patient attendances",
     "revenue": "Revenue",
-    "visit_date": "Visit Date"
+    "visit_date": "Visit Date",
+    "loadError": "Failed to load dashboard data. Please refresh.",
+    "no_queue": "No patients checked in yet today",
+    "receptionist_title": "Reception Desk",
+    "receptionist_subtitle": "Today's activity and quick actions"
   },
   "portal": {
     "unread": "Unread",
@@ -289,12 +313,55 @@
     "no_program_desc": "Your personalized program is being updated by your physiotherapist.",
     "recent_visits": "Visit History",
     "no_visits": "No visits recorded yet",
-    "error": "Error loading portal data"
+    "error": "Error loading portal data",
+    "used_this_month": "used (30d)",
+    "qr_hint": "Show this QR code at the reception to check in",
+    "qr_alt": "Your QR Code",
+    "qr_download": "Download QR Code",
+    "qr_not_available": "QR code not available yet",
+    "schedule": "My Schedule",
+    "no_schedule": "No schedule set yet",
+    "my_qr": "My QR Code",
+    "nav": {
+      "history": "Visit History",
+      "schedule": "Schedule",
+      "qr": "QR Code",
+      "notes": "Doctor Notes"
+    }
   },
   "roles": {
     "admin": "Admin",
     "receptionist": "Receptionist",
     "physio": "Physiotherapist",
     "patient": "Patient"
+  },
+  "staff": {
+    "title": "Staff Management",
+    "subtitle": "Manage clinic staff accounts",
+    "add": "Add Staff",
+    "edit": "Edit Staff Member",
+    "none": "No staff accounts found",
+    "none_sub": "Add your first staff member to get started",
+    "active": "Active",
+    "inactive": "Inactive",
+    "reset_pw": "Reset Password",
+    "reset_pw_desc": "Set a new password for",
+    "reset_confirm": "Reset Password",
+    "created": "Staff member added successfully",
+    "updated": "Staff member updated",
+    "pw_reset_ok": "Password reset successfully",
+    "fields": {
+      "name": "Name",
+      "role": "Role",
+      "status": "Status",
+      "joined": "Joined",
+      "phone": "Phone",
+      "password": "Password",
+      "new_password": "New Password"
+    },
+    "errors": {
+      "required": "Phone, password and role are required",
+      "password_min": "Password must be at least 6 characters"
+    }
   }
 }

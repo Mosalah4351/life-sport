@@ -10,6 +10,8 @@
     "checkins": "تسجيل الحضور",
     "companies": "الشركات",
     "settings": "الإعدادات",
+    "staff": "الموظفون",
+    "menu": "القائمة",
     "logout": "تسجيل الخروج"
   },
   "alerts": {
@@ -35,7 +37,10 @@
     "loginError": "رقم الهاتف أو كلمة المرور غير صحيحة",
     "accountLocked": "تم قفل الحساب. حاول مرة أخرى بعد 15 دقيقة.",
     "accountInactive": "هذا الحساب غير نشط. يرجى التواصل مع مسؤول العيادة.",
-    "welcome": "مرحباً بك في لايف سبورت"
+    "welcome": "مرحباً بك في لايف سبورت",
+    "change_pw": {
+      "title": "تغيير كلمة المرور"
+    }
   },
   "common": {
     "save": "حفظ",
@@ -71,7 +76,19 @@
       "absence": "غياب متكرر",
       "low_balance": "رصيد منخفض",
       "zero_balance": "نفد الرصيد"
-    }
+    },
+    "user_menu": "قائمة المستخدم",
+    "offline": "غير متصل",
+    "welcome": "مرحباً",
+    "not_found": "الصفحة غير موجودة",
+    "not_found_hint": "الصفحة التي طلبتها غير متاحة لدورك أو غير موجودة.",
+    "back_to_dashboard": "العودة للوحة التحكم",
+    "page": "الصفحة",
+    "of": "من",
+    "unknown_error": "خطأ غير معروف",
+    "retry": "إعادة المحاولة",
+    "discard": "تجاهل",
+    "actions": "إجراءات"
   },
   "patients": {
     "title": "المرضى",
@@ -131,7 +148,9 @@
     "viewProfile": "عرض الملف الشخصي",
     "duplicateContinue": "متابعة",
     "contractSession": "جلسة",
-    "currency": "ج.م"
+    "currency": "ج.م",
+    "search_placeholder": "ابحث بالاسم أو رقم الهاتف...",
+    "noResults": "لا توجد نتائج تطابق البحث"
   },
   "companies": {
     "title": "الشركات",
@@ -197,6 +216,7 @@
     "scanned_at": "وقت المسح",
     "failure_reason": "سبب الفشل",
     "retry_with_override": "إعادة مع تجاوز",
+    "history": "السجل",
     "method_qr": "رمز QR",
     "method_manual": "يدوي",
     "errors": {
@@ -275,7 +295,14 @@
     "no_refills_needed": "جميع المرضى النشطين لديهم جلسات",
     "checkin_history": "سجل الحضور",
     "history_subtitle": "سجل شامل لجميع زيارات المرضى",
-    "revenue": "الإيرادات"
+    "revenue": "الإيرادات",
+    "visit_date": "تاريخ الزيارة",
+    "refill_required": "تجديد مطلوب",
+    "est_revenue": "الإيرادات الشهرية",
+    "loadError": "فشل تحميل البيانات. يرجى تحديث الصفحة.",
+    "no_queue": "لم يتم تسجيل مرضى اليوم بعد",
+    "receptionist_title": "مكتب الاستقبال",
+    "receptionist_subtitle": "نشاط اليوم والإجراءات السريعة"
   },
   "portal": {
     "remaining_sessions": "الجلسات المتبقية",
@@ -291,12 +318,55 @@
     "unread": "غير مقروء",
     "doctor_notes": "ملاحظات زيارة الطبيب",
     "no_doctor_notes": "لا توجد ملاحظات زيارة طبيب بعد",
-    "private": "خاص"
+    "private": "خاص",
+    "used_this_month": "مستخدم (٣٠ يوم)",
+    "qr_hint": "أرِ هذا الرمز في الاستقبال لتسجيل حضورك",
+    "qr_alt": "رمز QR الخاص بك",
+    "qr_download": "تحميل رمز QR",
+    "qr_not_available": "رمز QR غير متاح بعد",
+    "schedule": "جدولي",
+    "no_schedule": "لا يوجد جدول محدد بعد",
+    "my_qr": "رمز QR الخاص بي",
+    "nav": {
+      "history": "السجل",
+      "schedule": "الجدول",
+      "qr": "رمز QR",
+      "notes": "الملاحظات"
+    }
   },
   "roles": {
     "admin": "مسؤول",
     "receptionist": "موظف استقبال",
     "physio": "أخصائي علاج طبيعي",
     "patient": "مريض"
+  },
+  "staff": {
+    "title": "إدارة الموظفين",
+    "subtitle": "إدارة حسابات موظفي المركز",
+    "add": "إضافة موظف",
+    "edit": "تعديل بيانات الموظف",
+    "none": "لا توجد حسابات موظفين",
+    "none_sub": "ابدأ بإضافة أول موظف",
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "reset_pw": "إعادة تعيين كلمة المرور",
+    "reset_pw_desc": "تعيين كلمة مرور جديدة لـ",
+    "reset_confirm": "إعادة تعيين",
+    "created": "تمت إضافة الموظف بنجاح",
+    "updated": "تم تحديث بيانات الموظف",
+    "pw_reset_ok": "تم إعادة تعيين كلمة المرور بنجاح",
+    "fields": {
+      "name": "الاسم",
+      "role": "الدور",
+      "status": "الحالة",
+      "joined": "تاريخ الانضمام",
+      "phone": "رقم الهاتف",
+      "password": "كلمة المرور",
+      "new_password": "كلمة المرور الجديدة"
+    },
+    "errors": {
+      "required": "رقم الهاتف وكلمة المرور والدور مطلوبون",
+      "password_min": "يجب أن تكون كلمة المرور ٦ أحرف على الأقل"
+    }
   }
 }
