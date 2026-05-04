@@ -6,7 +6,7 @@ import { useTranslation } from 'react-i18next';
 import { acknowledgeAlert } from '../../store/slices/alertSlice';
 
 const AlertToast = ({ alert }) => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const dispatch = useDispatch();
 
   const handleAcknowledge = () => {
@@ -50,7 +50,7 @@ const AlertToast = ({ alert }) => {
         <div className="flex-1 min-w-0">
           <p className="text-sm font-medium">
             {alert.patientName && <span className="font-bold">{alert.patientName}: </span>}
-            {alert.message || t(`alerts.${alert.type}`, alert.type)}
+            {i18n.language === 'ar' ? (alert.messageAr || alert.message) : (alert.message || t(`alerts.${alert.type}`, alert.type))}
           </p>
         </div>
         <div className="flex flex-shrink-0 gap-2">
