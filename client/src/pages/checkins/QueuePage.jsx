@@ -8,6 +8,7 @@ import { fetchPendingCount } from '../../store/slices/checkinSlice';
 import Button from '../../components/atoms/Button';
 import Badge from '../../components/atoms/Badge';
 import OverrideModal from '../../components/checkins/OverrideModal';
+import BackButton from '../../components/atoms/BackButton';
 
 /**
  * Queue Resolution Page.
@@ -70,61 +71,54 @@ const QueuePage = () => {
     <div className="container mx-auto px-4 py-8">
       <div className="max-w-4xl mx-auto">
         <div className="flex items-center gap-4 mb-8">
-          <button 
-            onClick={() => navigate('/checkins')}
-            className="p-2 hover:bg-slate-100 rounded-full text-slate-600 transition-colors"
-          >
-            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-            </svg>
-          </button>
+          <BackButton to="/checkins" />
           <div>
-            <h1 className="text-3xl font-bold text-slate-900">{t('checkins.sync_queue_title')}</h1>
-            <p className="text-slate-500 mt-1">{t('checkins.sync_queue_subtitle')}</p>
+            <h1 className="text-3xl font-bold text-surface-900">{t('checkins.sync_queue_title')}</h1>
+            <p className="text-surface-500 mt-1">{t('checkins.sync_queue_subtitle')}</p>
           </div>
         </div>
 
         {items.length === 0 ? (
-          <div className="bg-white rounded-2xl border border-slate-200 p-12 text-center">
-            <div className="w-16 h-16 bg-slate-50 rounded-full flex items-center justify-center mx-auto mb-4">
-              <svg className="w-8 h-8 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <div className="bg-white rounded-2xl border border-surface-200 p-12 text-center">
+            <div className="w-16 h-16 bg-surface-50 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg className="w-8 h-8 text-surface-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
             </div>
-            <p className="text-slate-600 font-medium">{t('checkins.no_failed_syncs')}</p>
+            <p className="text-surface-600 font-medium">{t('checkins.no_failed_syncs')}</p>
             <Button onClick={() => navigate('/checkins')} variant="secondary" className="mt-4">
               {t('checkins.back_to_scanning')}
             </Button>
           </div>
         ) : (
-          <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+          <div className="bg-white rounded-2xl border border-surface-200 overflow-hidden shadow-sm">
             <table className="w-full text-start border-collapse">
               <thead>
-                <tr className="bg-slate-50 border-b border-slate-200">
-                  <th className="px-6 py-4 text-start text-xs font-bold text-slate-500 uppercase tracking-wider">
+                <tr className="bg-surface-50 border-b border-surface-200">
+                  <th className="px-6 py-4 text-start text-xs font-bold text-surface-500 uppercase tracking-wider">
                     {t('patients.name')}
                   </th>
-                  <th className="px-6 py-4 text-start text-xs font-bold text-slate-500 uppercase tracking-wider">
+                  <th className="px-6 py-4 text-start text-xs font-bold text-surface-500 uppercase tracking-wider">
                     {t('checkins.scanned_at')}
                   </th>
-                  <th className="px-6 py-4 text-start text-xs font-bold text-slate-500 uppercase tracking-wider">
+                  <th className="px-6 py-4 text-start text-xs font-bold text-surface-500 uppercase tracking-wider">
                     {t('checkins.failure_reason')}
                   </th>
-                  <th className="px-6 py-4 text-end text-xs font-bold text-slate-500 uppercase tracking-wider">
+                  <th className="px-6 py-4 text-end text-xs font-bold text-surface-500 uppercase tracking-wider">
                     {t('common.actions')}
                   </th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-slate-100">
+              <tbody className="divide-y divide-surface-100">
                 {items.map((item) => (
-                  <tr key={item.id} className="hover:bg-slate-50/50 transition-colors">
+                  <tr key={item.id} className="hover:bg-surface-50/50 transition-colors">
                     <td className="px-6 py-4">
-                      <p className="font-bold text-slate-900">{item.patientName || item.patientId}</p>
+                      <p className="font-bold text-surface-900">{item.patientName || item.patientId}</p>
                       <Badge variant="secondary" size="sm" className="mt-1">
                         {t(`checkins.method_${item.method}`)}
                       </Badge>
                     </td>
-                    <td className="px-6 py-4 text-sm text-slate-500">
+                    <td className="px-6 py-4 text-sm text-surface-500">
                       {new Date(item.scannedAt).toLocaleString()}
                     </td>
                     <td className="px-6 py-4">

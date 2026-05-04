@@ -104,7 +104,8 @@ export default function CompaniesPage() {
             {expanded === company._id && (
               <div className="border-t border-surface-100 px-5 py-4">
                 {company.contracts?.length > 0 ? (
-                  <table className="w-full text-sm mb-4">
+                  <div className="overflow-x-auto -mx-5 px-5">
+                  <table className="w-full text-sm mb-4 min-w-[400px]">
                     <thead>
                       <tr className="text-surface-500 text-xs">
                         <th className="text-start pb-2">{t('companies.fields.packageSize')}</th>
@@ -136,6 +137,7 @@ export default function CompaniesPage() {
                       ))}
                     </tbody>
                   </table>
+                  </div>
                 ) : (
                   <p className="text-sm text-surface-400 mb-4">{t('companies.noContracts')}</p>
                 )}

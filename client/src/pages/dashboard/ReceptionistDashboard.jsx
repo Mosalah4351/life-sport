@@ -1,8 +1,9 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { useGetAdminDashboardQuery } from '../../store/api/dashboardApi';
-import { Users, AlertCircle, Clock, ArrowRight, UserPlus, QrCode, UserX } from 'lucide-react';
+import { Users, AlertCircle, Clock, ArrowRight, UserPlus, QrCode, UserX, CheckCircle2 } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
+import { SkeletonCard, SkeletonListItem } from '../../components/atoms/Skeleton';
 
 const ReceptionistDashboard = () => {
   const { t, i18n } = useTranslation();
@@ -14,14 +15,30 @@ const ReceptionistDashboard = () => {
   });
 
   if (isLoading) return (
-    <div className="p-6 flex justify-center items-center h-64">
-      <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary-600"></div>
+    <div className="p-6 max-w-5xl mx-auto space-y-6">
+      <div className="h-8 w-48 animate-pulse bg-surface-200 rounded-lg" />
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        {[1,2,3,4].map(i => <div key={i} className="h-20 animate-pulse bg-surface-200 rounded-xl" />)}
+      </div>
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        {[1,2,3].map(i => <SkeletonCard key={i} />)}
+      </div>
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div className="bg-white rounded-xl border border-surface-200 overflow-hidden">
+          {[1,2,3,4].map(i => <SkeletonListItem key={i} />)}
+        </div>
+        <div className="bg-white rounded-xl border border-surface-200 overflow-hidden">
+          {[1,2,3,4].map(i => <SkeletonListItem key={i} />)}
+        </div>
+      </div>
     </div>
   );
 
   if (error) return (
-    <div className="p-6 text-red-500 bg-red-50 rounded-lg">
-      {t('dashboard.error', 'Error loading dashboard')}
+    <div className="p-6 max-w-5xl mx-auto">
+      <div className="bg-red-50 border border-red-200 rounded-xl p-6 text-center">
+        <p className="font-semibold text-red-800">{t('dashboard.loadError', 'Failed to load dashboard data. Please refresh.')}</p>
+      </div>
     </div>
   );
 

@@ -112,7 +112,41 @@ export default function PatientsListPage() {
 
       {!loading && patients.length > 0 && (
         <>
-          <div className="bg-white rounded-xl border border-surface-200 overflow-hidden">
+          {/* Mobile card layout (< md) */}
+          <div className="md:hidden space-y-3">
+            {patients.map(p => (
+              <div
+                key={p._id}
+                onClick={() => navigate(`/patients/${p._id}`)}
+                className="bg-white rounded-xl border border-surface-200 p-4 flex items-center gap-3 cursor-pointer hover:border-primary-200 hover:shadow-sm transition-all"
+              >
+                <div className="w-10 h-10 rounded-full bg-primary-100 text-primary-700 flex items-center justify-center font-bold shrink-0 text-sm">
+                  {p.name?.charAt(0)}
+                </div>
+                <div className="flex-1 min-w-0">
+                  <div className="flex items-center gap-2">
+                    <p className="font-bold text-surface-900 truncate">{p.name}</p>
+                    <Badge variant={statusVariant[p.status]} size="sm">{t(`patients.status.${p.status}`)}</Badge>
+                  </div>
+                  <p className="text-xs text-surface-500 mt-0.5" dir="ltr">{p.phone}</p>
+                  <div className="flex items-center gap-2 mt-1">
+                    {p.balanceAlert ? (
+                      <Badge variant={p.balanceAlert} size="sm">
+                        {p.sessionBalance} {p.balanceAlert === 'critical' ? t('patients.balanceCritical') : t('patients.balanceWarning')}
+                      </Badge>
+                    ) : (
+                      <span className="text-xs font-semibold text-surface-600">{p.sessionBalance} {t('patients.sessionBalance')}</span>
+                    )}
+                    {p.companyId?.name && <span className="text-xs text-surface-400">· {p.companyId.name}</span>}
+                  </div>
+                </div>
+                <ChevronRight className="w-4 h-4 text-surface-300 shrink-0" />
+              </div>
+            ))}
+          </div>
+
+          {/* Desktop table (>= md) */}
+          <div className="hidden md:block bg-white rounded-xl border border-surface-200 overflow-hidden">
             <table className="w-full text-sm">
               <thead className="bg-surface-50 border-b border-surface-200">
                 <tr>
@@ -125,7 +159,11 @@ export default function PatientsListPage() {
               </thead>
               <tbody>
                 {patients.map(p => (
-                  <tr key={p._id} className="border-b border-surface-100 hover:bg-surface-50 transition-colors">
+                  <tr
+                    key={p._id}
+                    onClick={() => navigate(`/patients/${p._id}`)}
+                    className="border-b border-surface-100 hover:bg-surface-50 transition-colors cursor-pointer"
+                  >
                     <td className="px-4 py-3 font-medium text-surface-900">{p.name}</td>
                     <td className="px-4 py-3 text-surface-600"><span dir="ltr">{p.phone}</span></td>
                     <td className="px-4 py-3">
@@ -145,9 +183,7 @@ export default function PatientsListPage() {
                     </td>
                     <td className="px-4 py-3 text-surface-600">{p.companyId?.name || '—'}</td>
                     <td className="px-4 py-3">
-                      <Button id={`btn-view-${p._id}`} variant="ghost" size="sm" onClick={() => navigate(`/patients/${p._id}`)}>
-                        {t('common.view')}
-                      </Button>
+                      <span className="text-xs font-bold text-primary-600 uppercase">{t('common.view')}</span>
                     </td>
                   </tr>
                 ))}

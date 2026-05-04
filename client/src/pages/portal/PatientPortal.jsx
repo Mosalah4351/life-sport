@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useGetPortalDataQuery } from '../../store/api/dashboardApi';
 import {
@@ -10,7 +10,8 @@ import {
   Stethoscope,
   Activity,
   QrCode,
-  KeyRound
+  KeyRound,
+  TrendingDown
 } from 'lucide-react';
 import ChangePasswordModal from '../../components/atoms/ChangePasswordModal';
 
@@ -47,52 +48,128 @@ const PatientPortal = () => {
     (a, b) => SCHEDULE_ORDER.indexOf(a) - SCHEDULE_ORDER.indexOf(b)
   );
 
+  // Compute sessions used in last 30 days for visit delta
+  const sessionsThisMonth = useMemo(() => {
+    const cutoff = new Date();
+    cutoff.setDate(cutoff.getDate() - 30);
+    return (attendanceHistory || []).filter(v =>
+      v.method !== 'excused' && new Date(v.timestamp) >= cutoff
+    ).length;
+  }, [attendanceHistory]);
+
   return (
     <div className="min-h-screen bg-surface-50 pb-24">
       {/* Profile Header */}
       <div className="bg-primary-700 text-white px-6 pt-10 pb-16 rounded-b-[2.5rem] shadow-lg">
-        <div className="flex items-center gap-4">
-          <div className="w-16 h-16 rounded-2xl bg-white/20 backdrop-blur-md flex items-center justify-center text-2xl font-bold border border-white/30">
-            {profile.name.charAt(0)}
+        <div className="max-w-5xl mx-auto">
+          <div className="flex items-center gap-4">
+            <div className="w-16 h-16 rounded-2xl bg-white/20 backdrop-blur-md flex items-center justify-center text-2xl font-bold border border-white/30">
+              {profile.name.charAt(0)}
+            </div>
+            <div>
+              <h1 className="text-xl font-bold">{profile.name}</h1>
+              <p className="text-primary-200 text-sm">{profile.phone}</p>
+            </div>
+            <button
+              onClick={() => setShowChangePw(true)}
+              className="ms-auto p-2 rounded-xl bg-white/10 hover:bg-white/20 transition-colors"
+              title={t('auth.change_pw.title', 'Change Password')}
+            >
+              <KeyRound className="w-5 h-5" />
+            </button>
           </div>
-          <div>
-            <h1 className="text-xl font-bold">{profile.name}</h1>
-            <p className="text-primary-200 text-sm">{profile.phone}</p>
-          </div>
-          <button
-            onClick={() => setShowChangePw(true)}
-            className="ms-auto p-2 rounded-xl bg-white/10 hover:bg-white/20 transition-colors"
-            title={t('auth.change_pw.title', 'Change Password')}
-          >
-            <KeyRound className="w-5 h-5" />
-          </button>
-        </div>
-        
-        {/* Quick Balance Card */}
-        <div className="mt-8 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl p-4 flex justify-between items-center">
-          <div>
-            <p className="text-xs uppercase font-bold text-primary-200 tracking-wider mb-1">{t('portal.remaining_sessions', 'Remaining Sessions')}</p>
-            <p className="text-3xl font-black">{profile.sessionBalance}</p>
-          </div>
-          <div className="p-3 rounded-xl bg-white/20">
-            <CreditCard className="w-6 h-6" />
+
+          {/* Quick Balance Card */}
+          <div className="mt-8 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl p-4 flex justify-between items-center">
+            <div>
+              <p className="text-xs uppercase font-bold text-primary-200 tracking-wider mb-1">{t('portal.remaining_sessions', 'Remaining Sessions')}</p>
+              <p className="text-3xl font-black">{profile.sessionBalance}</p>
+            </div>
+            <div className="text-end">
+              {sessionsThisMonth > 0 && (
+                <div className="flex items-center gap-1 text-primary-200 text-xs mb-2">
+                  <TrendingDown className="w-3 h-3" />
+                  <span>{sessionsThisMonth} {t('portal.used_this_month', 'used (30d)')}</span>
+                </div>
+              )}
+              <div className="p-3 rounded-xl bg-white/20 inline-flex">
+                <CreditCard className="w-6 h-6" />
+              </div>
+            </div>
           </div>
         </div>
       </div>
 
-      {/* Main Content Area */}
-      <div className="px-6 -mt-8 space-y-6">
-        
+      {/* Main Content Area — 2-col on desktop */}
+      <div className="max-w-5xl mx-auto px-6 -mt-8">
+      <div className="md:grid md:grid-cols-[260px_1fr] md:gap-6 md:items-start">
+
+      {/* Sidebar — visible on desktop only */}
+      <div className="hidden md:flex flex-col gap-4 mt-0">
+        {/* Mini QR card */}
+        {profile.qrCode && (
+          <div className="bg-white rounded-2xl shadow-sm border border-surface-100 p-4 flex flex-col items-center gap-3">
+            <img src={profile.qrCode} alt="QR" className="w-32 h-32 rounded-xl border border-surface-100" />
+            <p className="text-xs text-surface-400 text-center">{t('portal.qr_hint', 'Show at reception to check in')}</p>
+          </div>
+        )}
+        {/* Schedule card */}
+        {sortedSchedule.length > 0 && (
+          <div className="bg-white rounded-2xl shadow-sm border border-surface-100 p-4">
+            <p className="text-xs font-bold text-surface-500 uppercase tracking-wider mb-3">{t('portal.nav.schedule', 'Schedule')}</p>
+            <div className="flex flex-wrap gap-1.5">
+              {sortedSchedule.map(day => (
+                <span key={day} className="px-2.5 py-1 bg-primary-50 text-primary-700 border border-primary-100 rounded-full text-xs font-medium">
+                  {t(`patients.days.${day}`, day)}
+                </span>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+
+      {/* Main content column */}
+      <div className="space-y-6">
+
+        {/* Desktop tab switcher (above content) */}
+        <div className="hidden md:flex gap-2 flex-wrap">
+          {[
+            { id: 'history', icon: <History className="w-4 h-4" />, label: t('portal.nav.history', 'Visit History') },
+            { id: 'schedule', icon: <Calendar className="w-4 h-4" />, label: t('portal.nav.schedule', 'Schedule') },
+            { id: 'qr', icon: <QrCode className="w-4 h-4" />, label: t('portal.nav.qr', 'QR Code') },
+            { id: 'notes', icon: <FileText className="w-4 h-4" />, label: t('portal.nav.notes', 'Doctor Notes') },
+          ].map(tab => (
+            <button
+              key={tab.id}
+              onClick={() => setActiveTab(tab.id)}
+              className={`flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold transition-colors ${
+                activeTab === tab.id
+                  ? 'bg-primary-600 text-white shadow-md'
+                  : 'bg-white text-surface-600 border border-surface-200 hover:bg-surface-50'
+              }`}
+            >
+              {tab.icon}
+              {tab.label}
+            </button>
+          ))}
+        </div>
+
         {/* Unread Doctor Visit Alerts */}
         {unreadDoctorVisits.length > 0 && (
-          <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 shadow-sm flex gap-3 items-start animate-pulse">
-            <div className="p-2 bg-amber-100 rounded-xl text-amber-600">
+          <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 shadow-sm flex gap-3 items-start">
+            <div className="p-2 bg-amber-100 rounded-xl text-amber-600 shrink-0">
               <AlertTriangle className="w-5 h-5" />
             </div>
             <div>
               <p className="font-bold text-amber-900 text-sm">{t('portal.new_doctor_note', 'New Message from Doctor')}</p>
-              <p className="text-amber-700 text-xs mt-0.5">{t('portal.check_history_below', 'Please check your visit history below')}</p>
+              <p className="text-amber-700 text-xs mt-0.5">{t('portal.check_history_below', 'View in Doctor Notes tab')}</p>
             </div>
+            <button
+              onClick={() => setActiveTab('notes')}
+              className="ms-auto shrink-0 text-xs font-bold text-amber-700 bg-amber-100 hover:bg-amber-200 px-3 py-1.5 rounded-lg transition-colors"
+            >
+              {t('common.view', 'View')}
+            </button>
           </div>
         )}
 
@@ -234,9 +311,11 @@ const PatientPortal = () => {
             </div>
           </section>
         )}
-      </div>
+      </div>{/* end main content column */}
+      </div>{/* end md:grid container */}
+      </div>{/* end max-w-5xl outer container */}
 
-      {/* Bottom Navigation (functional) */}
+      {/* Bottom Navigation — mobile only */}
       <div className="fixed bottom-0 left-0 right-0 p-4 bg-white/90 backdrop-blur-lg border-t border-surface-200 md:hidden">
         <div className="flex justify-around items-center max-w-sm mx-auto">
           <NavIcon
@@ -264,29 +343,6 @@ const PatientPortal = () => {
             onClick={() => setActiveTab('notes')}
           />
         </div>
-      </div>
-
-      {/* Desktop tab switcher (hidden on mobile) */}
-      <div className="hidden md:flex gap-4 px-6 mt-4">
-        {[
-          { id: 'history', icon: <History className="w-4 h-4" />, label: t('portal.nav.history', 'Visit History') },
-          { id: 'schedule', icon: <Calendar className="w-4 h-4" />, label: t('portal.nav.schedule', 'Schedule') },
-          { id: 'qr', icon: <QrCode className="w-4 h-4" />, label: t('portal.nav.qr', 'QR Code') },
-          { id: 'notes', icon: <FileText className="w-4 h-4" />, label: t('portal.nav.notes', 'Doctor Notes') },
-        ].map(tab => (
-          <button
-            key={tab.id}
-            onClick={() => setActiveTab(tab.id)}
-            className={`flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold transition-colors ${
-              activeTab === tab.id
-                ? 'bg-primary-600 text-white shadow-md'
-                : 'bg-white text-surface-600 border border-surface-200 hover:bg-surface-50'
-            }`}
-          >
-            {tab.icon}
-            {tab.label}
-          </button>
-        ))}
       </div>
 
       <ChangePasswordModal isOpen={showChangePw} onClose={() => setShowChangePw(false)} />

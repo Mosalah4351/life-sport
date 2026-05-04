@@ -8,9 +8,12 @@ import {
   Clock, 
   ArrowRight,
   TrendingUp,
-  UserX
+  UserX,
+  CheckCircle2,
+  PackageCheck
 } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
+import { SkeletonCard, SkeletonListItem } from '../../components/atoms/Skeleton';
 
 const AdminDashboard = () => {
   const { t, i18n } = useTranslation();
@@ -22,21 +25,43 @@ const AdminDashboard = () => {
   });
 
   if (isLoading) return (
-    <div className="p-6 flex justify-center items-center h-64">
-      <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary-600"></div>
+    <div className="p-6 max-w-7xl mx-auto space-y-6">
+      <div className="h-8 w-56 animate-pulse bg-surface-200 rounded-lg" />
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        {[1,2,3,4].map(i => <SkeletonCard key={i} />)}
+      </div>
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        {[1,2,3].map(i => <div key={i} className="h-16 animate-pulse bg-surface-200 rounded-xl" />)}
+      </div>
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div className="lg:col-span-2 space-y-6">
+          <div className="h-40 animate-pulse bg-surface-200 rounded-xl" />
+          <div className="bg-white rounded-xl border border-surface-200 overflow-hidden">
+            {[1,2,3,4,5].map(i => <SkeletonListItem key={i} />)}
+          </div>
+        </div>
+        <div className="space-y-6">
+          <div className="bg-white rounded-xl border border-surface-200 overflow-hidden">
+            {[1,2,3].map(i => <SkeletonListItem key={i} />)}
+          </div>
+          <div className="bg-white rounded-xl border border-surface-200 overflow-hidden">
+            {[1,2,3].map(i => <SkeletonListItem key={i} />)}
+          </div>
+        </div>
+      </div>
     </div>
   );
 
   if (error) return (
-    <div className="p-6 text-red-500 bg-red-50 rounded-lg">
-      Error loading dashboard: {error.message || 'Unknown error'}
+    <div className="p-6 max-w-7xl mx-auto">
+      <div className="bg-red-50 border border-red-200 rounded-xl p-6 text-center">
+        <p className="font-semibold text-red-800">{t('dashboard.loadError', 'Failed to load dashboard data. Please refresh.')}</p>
+      </div>
     </div>
   );
 
-  const { checkIns, alerts, zeroBalance, billingSummary } = data.data;
-
-  // Calculate total estimated monthly revenue
-  const totalRevenue = billingSummary.reduce((acc, curr) => acc + curr.totalRevenue, 0);
+  const { checkIns, alerts, refillQueue, billingSummary, stats } = data.data;
+  const { revenue, activePatients, todayCheckins } = stats;
 
   return (
     <div className="p-6 space-y-6 max-w-7xl mx-auto">
@@ -52,33 +77,77 @@ const AdminDashboard = () => {
         </div>
       </div>
 
-      {/* KPI Stats */}
+      {/* Primary KPIs: Revenue & Activity */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <StatCard 
-          icon={<Users className="text-primary-600" />} 
-          title={t('dashboard.today_checkins', "Today's Check-ins")} 
-          value={checkIns.length} 
-          trend="+5%"
+          icon={<DollarSign className="text-emerald-600" />} 
+          title={t('dashboard.daily_revenue', "Today's Revenue")} 
+          value={`${revenue.daily.toLocaleString()} EGP`} 
+          color="emerald"
+        />
+        <StatCard 
+          icon={<TrendingUp className="text-primary-600" />} 
+          title={t('dashboard.weekly_revenue', 'Weekly Revenue')} 
+          value={`${revenue.weekly.toLocaleString()} EGP`} 
           color="primary"
         />
         <StatCard 
-          icon={<AlertCircle className="text-amber-600" />} 
-          title={t('dashboard.active_alerts', 'Active Alerts')} 
-          value={alerts.length} 
+          icon={<DollarSign className="text-primary-600" />} 
+          title={t('dashboard.monthly_revenue', 'Monthly Revenue')} 
+          value={`${revenue.monthly.toLocaleString()} EGP`} 
+          color="primary"
+        />
+        <StatCard 
+          icon={<Users className="text-amber-600" />} 
+          title={t('dashboard.active_patients', 'Active Patients')} 
+          value={activePatients} 
           color="amber"
         />
-        <StatCard 
-          icon={<UserX className="text-red-600" />} 
-          title={t('dashboard.zero_balance', 'Refill Required')} 
-          value={zeroBalance.length} 
-          color="red"
-        />
-        <StatCard 
-          icon={<TrendingUp className="text-emerald-600" />} 
-          title={t('dashboard.est_revenue', 'Monthly Revenue')} 
-          value={`${totalRevenue.toLocaleString()} EGP`} 
-          color="emerald"
-        />
+      </div>
+
+      {/* Operational Alerts Row */}
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <button
+          onClick={() => navigate('/checkins/queue')}
+          className="bg-amber-50 border border-amber-100 p-4 rounded-xl flex items-center justify-between cursor-pointer hover:border-amber-300 hover:shadow-sm transition-all text-start w-full"
+        >
+          <div className="flex items-center gap-3">
+            <div className="p-2 bg-amber-100 rounded-lg"><AlertCircle className="w-5 h-5 text-amber-600" /></div>
+            <div>
+              <p className="text-xs font-bold text-amber-800 uppercase tracking-tight">{t('dashboard.active_alerts', 'Active Alerts')}</p>
+              <p className="text-xl font-black text-amber-900">{alerts.length}</p>
+            </div>
+          </div>
+          <ArrowRight size={20} className="text-amber-400 shrink-0" />
+        </button>
+
+        <button
+          onClick={() => navigate('/patients')}
+          className="bg-red-50 border border-red-100 p-4 rounded-xl flex items-center justify-between cursor-pointer hover:border-red-300 hover:shadow-sm transition-all text-start w-full"
+        >
+          <div className="flex items-center gap-3">
+            <div className="p-2 bg-red-100 rounded-lg"><UserX className="w-5 h-5 text-red-600" /></div>
+            <div>
+              <p className="text-xs font-bold text-red-800 uppercase tracking-tight">{t('dashboard.refill_required', 'Refill Required')}</p>
+              <p className="text-xl font-black text-red-900">{refillQueue.length}</p>
+            </div>
+          </div>
+          <ArrowRight size={20} className="text-red-400 shrink-0" />
+        </button>
+
+        <button
+          onClick={() => navigate('/checkins/history?filter=today')}
+          className="bg-blue-50 border border-blue-100 p-4 rounded-xl flex items-center justify-between cursor-pointer hover:border-blue-300 hover:shadow-sm transition-all text-start w-full"
+        >
+          <div className="flex items-center gap-3">
+            <div className="p-2 bg-blue-100 rounded-lg"><Clock className="w-5 h-5 text-blue-600" /></div>
+            <div>
+              <p className="text-xs font-bold text-blue-800 uppercase tracking-tight">{t('dashboard.today_checkins', "Today's Check-ins")}</p>
+              <p className="text-xl font-black text-blue-900">{todayCheckins}</p>
+            </div>
+          </div>
+          <ArrowRight size={20} className="text-blue-400 shrink-0" />
+        </button>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
@@ -95,7 +164,7 @@ const AdminDashboard = () => {
             <div className="space-y-4">
               {billingSummary.length > 0 ? (
                 billingSummary.map((item, idx) => {
-                  const percentage = totalRevenue > 0 ? (item.totalRevenue / totalRevenue) * 100 : 0;
+                  const percentage = revenue.monthly > 0 ? (item.totalRevenue / revenue.monthly) * 100 : 0;
                   return (
                     <div key={idx} className="space-y-1.5">
                       <div className="flex justify-between text-sm">
@@ -124,7 +193,7 @@ const AdminDashboard = () => {
                 <Clock className="w-5 h-5 text-primary-500" />
                 {t('dashboard.recent_activity', 'Recent Activity')}
               </h3>
-              <button onClick={() => navigate('/checkins')} className="text-xs font-medium text-primary-600 hover:text-primary-700 flex items-center gap-1">
+              <button onClick={() => navigate('/checkins/history')} className="text-xs font-medium text-primary-600 hover:text-primary-700 flex items-center gap-1">
                 {t('common.view_all', 'View All')}
                 <ArrowRight className={`w-3 h-3 ${isRTL ? 'rotate-180' : ''}`} />
               </button>
@@ -132,28 +201,14 @@ const AdminDashboard = () => {
             <div className="divide-y divide-surface-100">
               {checkIns.length > 0 ? (
                 checkIns.map((checkin) => (
-                  <div key={checkin._id} className="p-4 flex items-center justify-between hover:bg-surface-50 transition-colors">
-                    <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-full bg-primary-100 text-primary-700 flex items-center justify-center font-bold">
-                        {checkin.patientId.name.charAt(0)}
-                      </div>
-                      <div>
-                        <p className="font-semibold text-surface-900">{checkin.patientId.name}</p>
-                        <p className="text-xs text-surface-500">
-                          {new Date(checkin.timestamp).toLocaleTimeString(i18n.language, { hour: '2-digit', minute: '2-digit' })}
-                        </p>
-                      </div>
-                    </div>
-                    <div className="text-right">
-                      <p className="text-sm font-medium text-surface-700">{checkin.type === 'manual' ? t('checkins.manual') : t('checkins.qr')}</p>
-                      <button 
-                        onClick={() => navigate(`/patients/${checkin.patientId._id}`)}
-                        className="text-xs text-primary-600 hover:underline"
-                      >
-                        {t('common.profile')}
-                      </button>
-                    </div>
-                  </div>
+                  <ActivityItem 
+                    key={checkin._id} 
+                    checkin={checkin} 
+                    isRTL={isRTL} 
+                    i18n={i18n} 
+                    t={t} 
+                    navigate={navigate} 
+                  />
                 ))
               ) : (
                 <div className="p-10 text-center text-surface-400 italic">
@@ -177,23 +232,18 @@ const AdminDashboard = () => {
             <div className="divide-y divide-surface-100 max-h-[400px] overflow-y-auto">
               {alerts.length > 0 ? (
                 alerts.map((alert) => (
-                  <div key={alert._id} className="p-4 hover:bg-amber-50/30 transition-colors border-l-4 border-amber-400">
-                    <p className="font-bold text-sm text-surface-900">{alert.patientId.name}</p>
-                    <p className="text-xs text-amber-700 font-medium mt-1 uppercase tracking-tight">{t(`alerts.type.${alert.type}`)}</p>
-                    <p className="text-sm text-surface-600 mt-1 line-clamp-2">{alert.message}</p>
-                    <div className="mt-2 flex justify-between items-center">
-                      <span className="text-[10px] text-surface-400 uppercase font-bold">
-                        {new Date(alert.createdAt).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
-                      </span>
-                      <button onClick={() => navigate(`/patients/${alert.patientId._id}`)} className="text-xs text-primary-600 font-bold hover:underline uppercase">
-                        {t('common.action', 'Fix Now')}
-                      </button>
-                    </div>
-                  </div>
+                  <AlertItem 
+                    key={alert._id} 
+                    alert={alert} 
+                    t={t} 
+                    navigate={navigate}
+                    i18n={i18n}
+                  />
                 ))
               ) : (
-                <div className="p-10 text-center text-surface-400 italic text-sm">
-                  {t('dashboard.no_alerts', 'No active alerts')}
+                <div className="p-10 text-center text-surface-400">
+                  <CheckCircle2 className="w-10 h-10 mx-auto mb-3 text-green-400 opacity-70" />
+                  <p className="italic text-sm">{t('dashboard.no_alerts', 'No active alerts')}</p>
                 </div>
               )}
             </div>
@@ -208,24 +258,31 @@ const AdminDashboard = () => {
               </h3>
             </div>
             <div className="divide-y divide-surface-100">
-              {zeroBalance.length > 0 ? (
-                zeroBalance.map((patient) => (
-                  <div key={patient._id} className="p-4 flex items-center justify-between">
+              {refillQueue.length > 0 ? (
+                refillQueue.map((p) => (
+                  <div key={p._id} className="p-4 hover:bg-surface-50 transition-colors flex items-center justify-between">
                     <div>
-                      <p className="font-bold text-sm text-surface-900">{patient.name}</p>
-                      <p className="text-xs text-red-600 font-bold uppercase">{t('dashboard.zero_sessions', '0 Sessions Left')}</p>
+                      <div className="font-semibold text-surface-900">{p.name}</div>
+                      <div className="text-xs text-surface-500">{p.phone}</div>
                     </div>
-                    <button 
-                      onClick={() => navigate(`/patients/${patient._id}`)}
-                      className="p-2 bg-primary-50 text-primary-600 rounded-lg hover:bg-primary-100 transition-colors"
-                    >
-                      <ArrowRight className={`w-4 h-4 ${isRTL ? 'rotate-180' : ''}`} />
-                    </button>
+                    <div className="flex items-center gap-2">
+                      <span className={`text-xs font-bold px-2 py-0.5 rounded-full ${p.sessionBalance <= 0 ? 'bg-red-100 text-red-700' : 'bg-amber-100 text-amber-700'}`}>
+                        {p.sessionBalance} {t('dashboard.sessions_left', 'sessions')}
+                      </span>
+                      <button 
+                        onClick={() => navigate(`/patients/${p._id}`)}
+                        className="p-1.5 hover:bg-surface-100 rounded-md text-surface-400 hover:text-primary-600 transition-colors"
+                        title={t('common.profile')}
+                      >
+                        <ArrowRight className={`w-4 h-4 ${isRTL ? 'rotate-180' : ''}`} />
+                      </button>
+                    </div>
                   </div>
                 ))
               ) : (
-                <div className="p-8 text-center text-surface-400 italic text-sm">
-                  {t('dashboard.all_good', 'All active patients have sessions')}
+                <div className="p-10 text-center text-surface-400">
+                  <PackageCheck className="w-10 h-10 mx-auto mb-3 text-emerald-400 opacity-70" />
+                  <p className="italic text-sm">{t('dashboard.no_refills_needed', 'All active patients have sessions')}</p>
                 </div>
               )}
             </div>
@@ -236,7 +293,7 @@ const AdminDashboard = () => {
   );
 };
 
-const StatCard = ({ icon, title, value, trend, color }) => {
+const StatCard = React.memo(({ icon, title, value, trend, color }) => {
   const colorMap = {
     primary: 'bg-primary-50',
     amber: 'bg-amber-50',
@@ -262,6 +319,63 @@ const StatCard = ({ icon, title, value, trend, color }) => {
       </div>
     </div>
   );
-};
+});
+
+const ActivityItem = React.memo(({ checkin, isRTL, i18n, t, navigate }) => (
+  <div className="p-4 flex items-center justify-between hover:bg-surface-50 transition-colors">
+    <div className="flex items-center gap-3 min-w-0">
+      <div className="w-10 h-10 rounded-full bg-primary-100 text-primary-700 flex items-center justify-center font-bold shrink-0">
+        {checkin.patientId?.name?.charAt(0) || '?'}
+      </div>
+      <div className="min-w-0">
+        <p className="font-semibold text-surface-900 truncate flex items-center gap-2">
+          {checkin.patientId?.name}
+          <span className="text-xs font-bold text-emerald-600">+{checkin.revenue?.toLocaleString()} EGP</span>
+        </p>
+        <div className="flex flex-wrap items-center gap-2 mt-0.5">
+          <p className="text-xs text-surface-500">
+            {new Date(checkin.timestamp).toLocaleTimeString(i18n.language, { hour: '2-digit', minute: '2-digit' })}
+          </p>
+          {checkin.modalities?.length > 0 && (
+            <div className="flex gap-1">
+              {checkin.modalities.map((m, idx) => (
+                <span key={idx} className="text-[10px] bg-primary-50 text-primary-700 px-1.5 py-0.5 rounded border border-primary-100">
+                  {m}
+                </span>
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+    <div className="text-right shrink-0">
+      <p className="text-xs font-medium text-surface-500">{checkin.method === 'manual' ? t('checkins.method_manual') : t('checkins.method_qr')}</p>
+      <button 
+        onClick={() => navigate(`/patients/${checkin.patientId?._id}`)}
+        className="text-xs text-primary-600 hover:underline font-bold uppercase tracking-tight"
+      >
+        {t('common.profile')}
+      </button>
+    </div>
+  </div>
+));
+
+const AlertItem = React.memo(({ alert, t, navigate, i18n }) => (
+  <div className="p-4 hover:bg-amber-50/30 transition-colors border-l-4 border-amber-400">
+    <p className="font-bold text-sm text-surface-900">{alert.patientId.name}</p>
+    <p className="text-xs text-amber-700 font-medium mt-1 uppercase tracking-tight">{t(`alerts.type.${alert.type}`)}</p>
+    <p className="text-sm text-surface-600 mt-1 line-clamp-2">
+      {i18n.language === 'ar' && alert.messageAr ? alert.messageAr : alert.message}
+    </p>
+    <div className="mt-2 flex justify-between items-center">
+      <span className="text-[10px] text-surface-400 uppercase font-bold">
+        {new Date(alert.createdAt).toLocaleTimeString(i18n.language, { hour: '2-digit', minute: '2-digit' })}
+      </span>
+      <button onClick={() => navigate(`/patients/${alert.patientId._id}`)} className="text-xs text-primary-600 font-bold hover:underline uppercase">
+        {t('common.action', 'Fix Now')}
+      </button>
+    </div>
+  </div>
+));
 
 export default AdminDashboard;

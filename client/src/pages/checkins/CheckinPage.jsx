@@ -160,8 +160,8 @@ const CheckinPage = () => {
         <div className="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
           <div>
             <BackButton to="/" className="mb-4" />
-            <h1 className="text-3xl font-bold text-slate-900">{t('checkins.title')}</h1>
-            <p className="text-slate-500 mt-1">{t('checkins.subtitle')}</p>
+            <h1 className="text-3xl font-bold text-surface-900">{t('checkins.title')}</h1>
+            <p className="text-surface-500 mt-1">{t('checkins.subtitle')}</p>
           </div>
           
           {pendingSyncCount > 0 && (
@@ -177,11 +177,11 @@ const CheckinPage = () => {
         </div>
 
         {/* Tabs */}
-        <div className="flex p-1 bg-slate-100 rounded-xl mb-8">
+        <div className="flex p-1 bg-surface-100 rounded-xl mb-8">
           <button
             onClick={() => setActiveTab('qr')}
             className={`flex-1 py-3 px-4 rounded-lg font-medium transition-all ${
-              activeTab === 'qr' ? 'bg-white shadow-sm text-primary-600' : 'text-slate-500 hover:text-slate-700'
+              activeTab === 'qr' ? 'bg-white shadow-sm text-primary-600' : 'text-surface-500 hover:text-surface-700'
             }`}
           >
             {t('checkins.tab_qr')}
@@ -189,7 +189,7 @@ const CheckinPage = () => {
           <button
             onClick={() => setActiveTab('manual')}
             className={`flex-1 py-3 px-4 rounded-lg font-medium transition-all ${
-              activeTab === 'manual' ? 'bg-white shadow-sm text-primary-600' : 'text-slate-500 hover:text-slate-700'
+              activeTab === 'manual' ? 'bg-white shadow-sm text-primary-600' : 'text-surface-500 hover:text-surface-700'
             }`}
           >
             {t('checkins.tab_manual')}
@@ -260,7 +260,7 @@ const CheckinPage = () => {
           onClose={() => dispatch(resetCheckin())}
           title={t('common.error')}
         >
-          <p className="text-slate-600 mb-6">{error?.message || error?.error || t('common.unknown_error')}</p>
+          <p className="text-surface-600 mb-6">{error?.message || error?.error || t('common.unknown_error')}</p>
           <Button onClick={() => dispatch(resetCheckin())} variant="primary" className="w-full">
             {t('common.retry')}
           </Button>

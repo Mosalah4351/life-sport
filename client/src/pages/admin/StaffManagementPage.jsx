@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
-import { UserPlus, Shield, UserCheck, UserX } from 'lucide-react';
+import { UserPlus, Shield, UserCheck, UserX, Users } from 'lucide-react';
 import api from '../../services/api';
 import Button from '../../components/atoms/Button';
 import Input from '../../components/atoms/Input';
@@ -8,6 +8,7 @@ import Modal from '../../components/atoms/Modal';
 import Spinner from '../../components/atoms/Spinner';
 import Badge from '../../components/atoms/Badge';
 import BackButton from '../../components/atoms/BackButton';
+import Toast from '../../components/atoms/Toast';
 
 const ROLE_VARIANT = { admin: 'warning', physio: 'success', receptionist: 'neutral' };
 
@@ -34,6 +35,10 @@ export default function StaffManagementPage() {
   const [newPassword, setNewPassword] = useState('');
   const [resetLoading, setResetLoading] = useState(false);
   const [resetError, setResetError] = useState(null);
+
+  // Toast notifications
+  const [toast, setToast] = useState(null);
+  const showToast = useCallback((type, message) => setToast({ type, message }), []);
 
   const loadStaff = async () => {
     setLoading(true);
@@ -62,6 +67,7 @@ export default function StaffManagementPage() {
       setCreateModal(false);
       setCreateForm({ phone: '', password: '', role: 'receptionist', name: '' });
       loadStaff();
+      showToast('success', t('staff.created', 'Staff member added successfully'));
     } catch (e) {
       setCreateError(e.response?.data?.error || e.message);
     } finally {
@@ -82,6 +88,7 @@ export default function StaffManagementPage() {
       await api.patch(`/admin/staff/${editModal.id}`, editForm);
       setEditModal(null);
       loadStaff();
+      showToast('success', t('staff.updated', 'Staff member updated'));
     } catch (e) {
       setEditError(e.response?.data?.error || e.message);
     } finally {
@@ -100,6 +107,7 @@ export default function StaffManagementPage() {
       await api.post('/admin/staff/reset-password', { userId: resetModal.id, newPassword });
       setResetModal(null);
       setNewPassword('');
+      showToast('success', t('staff.pw_reset_ok', 'Password reset successfully'));
     } catch (e) {
       setResetError(e.response?.data?.error || e.message);
     } finally {
@@ -112,6 +120,11 @@ export default function StaffManagementPage() {
 
   return (
     <div className="p-6 max-w-5xl mx-auto">
+      {toast && (
+        <div className="fixed top-20 left-1/2 -translate-x-1/2 z-50 w-full max-w-sm px-4">
+          <Toast toast={toast} onClose={() => setToast(null)} />
+        </div>
+      )}
       <BackButton to="/" className="mb-4" />
       <div className="flex items-center justify-between mb-6">
         <div>
@@ -125,7 +138,11 @@ export default function StaffManagementPage() {
       </div>
 
       {staff.length === 0 ? (
-        <div className="text-center py-16 text-surface-400 italic">{t('staff.none', 'No staff accounts found')}</div>
+        <div className="text-center py-16 text-surface-400">
+          <Users className="w-12 h-12 mx-auto mb-4 opacity-30" />
+          <p className="font-semibold text-surface-500 mb-1">{t('staff.none', 'No staff accounts found')}</p>
+          <p className="text-sm italic">{t('staff.none_sub', 'Add your first staff member to get started')}</p>
+        </div>
       ) : (
         <div className="bg-white rounded-xl border border-surface-200 overflow-hidden">
           <table className="w-full text-sm">
