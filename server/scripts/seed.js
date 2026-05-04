@@ -610,26 +610,26 @@ async function seed() {
 
   console.log('  ┌─ ADMINS ─────────────────────────────────────┐');
   SEED_CONFIG.users.admins.forEach((u, i) => {
-    console.log(`  │ ${u.padEnd(20)} ${u.phone}  ${u.password.padEnd(20)} ${u.active ? '✓' : '✗'}`);
+    console.log(`  │ ${u.name.padEnd(20)} ${u.phone}  ${u.password.padEnd(20)} ${u.active ? '✓' : '✗'}`);
   });
   console.log('  └───────────────────────────────────────────────┘');
 
   console.log('\n  ┌─ PHYSIOTHERAPISTS ────────────────────────────┐');
   SEED_CONFIG.users.physios.forEach((u, i) => {
-    console.log(`  │ ${u.padEnd(20)} ${u.phone}  ${u.password}`);
+    console.log(`  │ ${u.name.padEnd(20)} ${u.phone}  ${u.password}`);
   });
   console.log('  └───────────────────────────────────────────────┘');
 
   console.log('\n  ┌─ RECEPTIONISTS ──────────────────────────────┐');
   SEED_CONFIG.users.receptionists.forEach((u, i) => {
-    console.log(`  │ ${u.padEnd(20)} ${u.phone}  ${u.password}`);
+    console.log(`  │ ${u.name.padEnd(20)} ${u.phone}  ${u.password}`);
   });
   console.log('  └───────────────────────────────────────────────┘');
 
   console.log('\n  ┌─ PATIENTS ───────────────────────────────────┐');
   SEED_CONFIG.users.patients.forEach((u, i) => {
     const status = u.status || 'active';
-    console.log(`  │ ${u.padEnd(20)} ${u.phone}  ${u.password.padEnd(20)} ${status}`);
+    console.log(`  │ ${u.name.padEnd(20)} ${u.phone}  ${u.password.padEnd(20)} ${status}`);
   });
   console.log('  └───────────────────────────────────────────────┘');
 
