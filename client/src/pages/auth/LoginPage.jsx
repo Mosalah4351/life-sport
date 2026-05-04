@@ -80,11 +80,6 @@ export default function LoginPage() {
               {t('landing.hero_subtitle', 'Modern physical therapy management system for clinics in Egypt. Streamline patient care, track sessions, and manage your practice efficiently.')}
             </p>
           </div>
-
-          {/* Bottom section - simple branding only */}
-          <div className="text-white/60 text-sm">
-            {t('landing.footer', '© 2024 Life Sport. All rights reserved.')}
-          </div>
         </div>
       </div>
 
