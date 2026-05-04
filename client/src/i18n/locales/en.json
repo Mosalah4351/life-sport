@@ -40,9 +40,19 @@
     "accountLocked": "Account locked. Try again in 15 minutes.",
     "accountInactive": "This account is inactive. Please contact the clinic administrator.",
     "welcome": "Welcome to Life Sport",
+    "login_subtitle": "Sign in to access your dashboard",
+    "select_role": "Quick Access",
+    "error_title": "Login Failed",
+    "forgot_password": "Forgot password?",
+    "contact_admin": "Contact clinic administrator for assistance",
     "change_pw": {
       "title": "Change Password"
     }
+  },
+  "landing": {
+    "hero_subtitle": "Modern physical therapy management system for clinics in Egypt. Streamline patient care, track sessions, and manage your practice efficiently.",
+    "trust_1": "Trusted by 500+ patients",
+    "trust_2": "Operating since 2015"
   },
   "common": {
     "save": "Save",
@@ -152,6 +162,7 @@
     "addCompany": "Add Company",
     "addContract": "Add Contract",
     "noCompanies": "No companies registered",
+    "none_sub": "Add your first company to get started",
     "fields": {
       "name": "Company Name",
       "contactPerson": "Contact Person",

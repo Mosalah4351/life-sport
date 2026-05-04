@@ -1,10 +1,11 @@
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { Building2 } from 'lucide-react';
 import { companyService } from '../../services/companyService';
 import Button from '../../components/atoms/Button';
 import Input from '../../components/atoms/Input';
 import Modal from '../../components/atoms/Modal';
-import Spinner from '../../components/atoms/Spinner';
+import { SkeletonListItem } from '../../components/atoms/Skeleton';
 import BackButton from '../../components/atoms/BackButton';
 
 export default function CompaniesPage() {
@@ -61,7 +62,15 @@ export default function CompaniesPage() {
     loadCompanies();
   };
 
-  if (loading) return <div className="flex justify-center py-20"><Spinner /></div>;
+  if (loading) return (
+    <div className="p-6 max-w-5xl mx-auto">
+      <BackButton to="/" className="mb-4" />
+      <div className="h-8 w-40 animate-pulse bg-surface-200 rounded-lg mb-6" />
+      <div className="bg-white rounded-xl border border-surface-200 overflow-hidden">
+        {Array.from({ length: 5 }).map((_, i) => <SkeletonListItem key={i} />)}
+      </div>
+    </div>
+  );
 
   return (
     <div className="p-6 max-w-5xl mx-auto">
@@ -74,8 +83,13 @@ export default function CompaniesPage() {
       </div>
 
       {companies.length === 0 && (
-        <div className="text-center py-16 text-surface-500">
-          <p className="text-lg font-semibold">{t('companies.noCompanies')}</p>
+        <div className="text-center py-16">
+          <div className="w-20 h-20 mx-auto mb-6 bg-surface-100 rounded-full flex items-center justify-center">
+            <Building2 className="w-10 h-10 text-surface-400" />
+          </div>
+          <h3 className="text-lg font-semibold text-surface-900 mb-2">{t('companies.noCompanies')}</h3>
+          <p className="text-surface-500 mb-6">{t('companies.none_sub', 'Add your first company to get started')}</p>
+          <Button onClick={() => setCompanyModal(true)}>{t('companies.addCompany')}</Button>
         </div>
       )}
 

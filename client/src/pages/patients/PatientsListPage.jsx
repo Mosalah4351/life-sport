@@ -2,11 +2,11 @@ import { useEffect, useState, useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useSelector } from 'react-redux';
-import { Search, X, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Search, X, ChevronLeft, ChevronRight, Users } from 'lucide-react';
 import { patientService } from '../../services/patientService';
 import Button from '../../components/atoms/Button';
 import Badge from '../../components/atoms/Badge';
-import Spinner from '../../components/atoms/Spinner';
+import { SkeletonListItem } from '../../components/atoms/Skeleton';
 import BackButton from '../../components/atoms/BackButton';
 
 const PAGE_SIZE = 20;
@@ -94,16 +94,23 @@ export default function PatientsListPage() {
         )}
       </div>
 
-      {loading && <div className="flex justify-center py-12"><Spinner /></div>}
+      {loading && (
+        <div className="bg-white rounded-xl border border-surface-200 overflow-hidden">
+          {Array.from({ length: 8 }).map((_, i) => <SkeletonListItem key={i} />)}
+        </div>
+      )}
 
       {!loading && patients.length === 0 && (
-        <div className="text-center py-16 text-surface-500">
-          <p className="text-lg font-semibold mb-2">
+        <div className="text-center py-16">
+          <div className="w-20 h-20 mx-auto mb-6 bg-surface-100 rounded-full flex items-center justify-center">
+            <Users className="w-10 h-10 text-surface-400" />
+          </div>
+          <h3 className="text-lg font-semibold text-surface-900 mb-2">
             {debouncedSearch ? t('patients.noResults', 'No patients match your search') : t('patients.noPatients')}
-          </p>
+          </h3>
           {!debouncedSearch && (
             <>
-              <p className="text-sm mb-6">{t('patients.noPatientsSub')}</p>
+              <p className="text-surface-500 mb-6">{t('patients.noPatientsSub')}</p>
               {canRegister && <Button onClick={() => navigate('/patients/new')}>{t('patients.register')}</Button>}
             </>
           )}

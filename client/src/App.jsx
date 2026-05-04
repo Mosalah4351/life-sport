@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route, Navigate, Outlet, useNavigate, useLocatio
 import { useTranslation } from 'react-i18next';
 import { useEffect, useRef, useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
-import { Bell, LogOut, TrendingUp, WifiOff, KeyRound, Menu, X as XIcon, ChevronDown } from 'lucide-react';
+import { Bell, LogOut, TrendingUp, WifiOff, KeyRound, Menu, X as XIcon, ChevronDown, LayoutDashboard, Users, ScanLine, Building2, User } from 'lucide-react';
 import { useAuth } from './hooks/useAuth';
 import LoginPage from './pages/auth/LoginPage';
 import LanguageToggle from './components/atoms/LanguageToggle';
@@ -148,11 +148,11 @@ function DashboardLayout() {
   const dashboardPath = user?.role === 'physio' ? '/physio' : user?.role === 'receptionist' ? '/receptionist' : '/';
 
   const navItems = [
-    { label: t('nav.dashboard', 'Dashboard'), path: dashboardPath, show: user?.role !== 'patient' },
-    { label: t('nav.patients'), path: '/patients', show: ['admin', 'receptionist', 'physio'].includes(user?.role) },
-    { label: t('nav.companies'), path: '/companies', show: ['admin', 'receptionist'].includes(user?.role) },
-    { label: t('nav.checkins'), path: '/checkins', show: ['admin', 'receptionist'].includes(user?.role) },
-    { label: t('nav.staff', 'Staff'), path: '/admin/staff', show: user?.role === 'admin' },
+    { label: t('nav.dashboard', 'Dashboard'), path: dashboardPath, show: user?.role !== 'patient', icon: LayoutDashboard },
+    { label: t('nav.patients'), path: '/patients', show: ['admin', 'receptionist', 'physio'].includes(user?.role), icon: Users },
+    { label: t('nav.checkins'), path: '/checkins', show: ['admin', 'receptionist'].includes(user?.role), icon: ScanLine },
+    { label: t('nav.companies'), path: '/companies', show: ['admin', 'receptionist'].includes(user?.role), icon: Building2 },
+    { label: t('nav.staff', 'Staff'), path: '/admin/staff', show: user?.role === 'admin', icon: User },
   ].filter(i => i.show);
 
   // Determine active nav item by longest matching path prefix
@@ -193,12 +193,13 @@ function DashboardLayout() {
                 key={item.path}
                 onClick={() => navigate(item.path)}
                 className={[
-                  'px-3 py-1.5 rounded-lg transition-colors',
+                  'px-3 py-1.5 rounded-lg transition-colors flex items-center gap-2',
                   isActive(item.path)
                     ? 'bg-primary-50 text-primary-700 font-semibold'
                     : 'text-surface-500 hover:text-primary-600 hover:bg-surface-50',
                 ].join(' ')}
               >
+                <item.icon className="w-4 h-4" />
                 {item.label}
               </button>
             ))}
@@ -265,12 +266,13 @@ function DashboardLayout() {
                 key={item.path}
                 onClick={() => handleMobileNav(item.path)}
                 className={[
-                  'flex w-full text-start px-3 py-2.5 text-sm font-medium rounded-lg transition-colors',
+                  'flex w-full text-start px-3 py-2.5 text-sm font-medium rounded-lg transition-colors items-center gap-3',
                   isActive(item.path)
                     ? 'bg-primary-50 text-primary-700 font-semibold'
                     : 'text-surface-700 hover:text-primary-600 hover:bg-surface-50',
                 ].join(' ')}
               >
+                <item.icon className="w-5 h-5" />
                 {item.label}
               </button>
             ))}
@@ -284,9 +286,28 @@ function DashboardLayout() {
         </div>
       </header>
 
-      <main>
+      <main className="pb-20 md:pb-0">
         <Outlet />
       </main>
+
+      {/* Mobile bottom navigation */}
+      <div className="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-surface-200 z-40">
+        <div className="flex justify-around py-2">
+          {navItems.slice(0, 4).map(item => (
+            <button
+              key={item.path}
+              onClick={() => navigate(item.path)}
+              className="flex flex-col items-center px-3 py-2 transition-colors"
+            >
+              <item.icon className={`w-6 h-6 ${isActive(item.path) ? 'text-primary-600' : 'text-surface-400'}`} />
+              <span className={`text-[10px] mt-0.5 font-medium ${isActive(item.path) ? 'text-primary-600' : 'text-surface-500'}`}>
+                {item.label}
+              </span>
+            </button>
+          ))}
+        </div>
+      </div>
+
       <AlertContainer />
       <ChangePasswordModal isOpen={isChangePwOpen} onClose={() => setIsChangePwOpen(false)} />
     </div>
