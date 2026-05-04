@@ -5,7 +5,7 @@ import { useAuth } from '../../hooks/useAuth';
 import Button from '../../components/atoms/Button';
 import Input from '../../components/atoms/Input';
 import LanguageToggle from '../../components/atoms/LanguageToggle';
-import { Shield, Users, Stethoscope, User, CheckCircle, Clock, Loader2, AlertCircle } from 'lucide-react';
+import { Loader2, AlertCircle } from 'lucide-react';
 
 // Role → route mapping
 const ROLE_ROUTES = {
@@ -39,26 +39,6 @@ export default function LoginPage() {
     if (msg.toLowerCase().includes('lock')) return 'auth.accountLocked';
     if (msg.toLowerCase().includes('inactive')) return 'auth.accountInactive';
     return 'auth.loginError';
-  };
-
-  // Demo phone numbers for role hints (optional - can be removed in production)
-  const getDemoPhone = (role) => {
-    // In production, this would be removed or disabled
-    const demoPhones = {
-      admin: '01000000001',
-      receptionist: '01000000002',
-      physio: '01000000003',
-      patient: '01000000004',
-    };
-    return demoPhones[role] || '';
-  };
-
-  const handleRoleClick = (role) => {
-    const demoPhone = getDemoPhone(role);
-    if (demoPhone) {
-      setPhone(demoPhone);
-      setPassword('password123'); // Demo password
-    }
   };
 
   return (
@@ -101,16 +81,9 @@ export default function LoginPage() {
             </p>
           </div>
 
-          {/* Trust signals */}
-          <div className="space-y-4">
-            <div className="flex items-center gap-3 bg-white/10 backdrop-blur px-4 py-3 rounded-xl">
-              <CheckCircle className="w-6 h-6 text-emerald-300" />
-              <span className="font-medium">{t('landing.trust_1', 'Trusted by 500+ patients')}</span>
-            </div>
-            <div className="flex items-center gap-3 bg-white/10 backdrop-blur px-4 py-3 rounded-xl">
-              <Clock className="w-6 h-6 text-emerald-300" />
-              <span className="font-medium">{t('landing.trust_2', 'Operating since 2015')}</span>
-            </div>
+          {/* Bottom section - simple branding only */}
+          <div className="text-white/60 text-sm">
+            {t('landing.footer', '© 2024 Life Sport. All rights reserved.')}
           </div>
         </div>
       </div>
@@ -176,31 +149,6 @@ export default function LoginPage() {
                 </div>
               </div>
             )}
-
-            {/* Role-based quick login hints */}
-            <div className="mb-6">
-              <p className="text-xs font-semibold text-surface-400 uppercase tracking-wider mb-3">
-                {t('auth.select_role', 'Quick Access')}
-              </p>
-              <div className="grid grid-cols-2 gap-3">
-                {[
-                  { role: 'admin', label: 'Admin', icon: Shield },
-                  { role: 'receptionist', label: 'Reception', icon: Users },
-                  { role: 'physio', label: 'Physiotherapist', icon: Stethoscope },
-                  { role: 'patient', label: 'Patient', icon: User },
-                ].map((r) => (
-                  <button
-                    key={r.role}
-                    type="button"
-                    onClick={() => handleRoleClick(r.role)}
-                    className="p-3 rounded-xl border border-surface-200 hover:border-primary-300 hover:bg-primary-50 transition-all duration-200 text-sm flex items-center gap-2 group"
-                  >
-                    <r.icon className="w-5 h-5 text-surface-400 group-hover:text-primary-600 transition-colors" />
-                    <span className="font-medium text-surface-600 group-hover:text-primary-700">{t(`roles.${r.role}`)}</span>
-                  </button>
-                ))}
-              </div>
-            </div>
 
             <form onSubmit={handleSubmit} className="space-y-4" noValidate>
               <Input
