@@ -102,7 +102,7 @@ const PatientPortal = () => {
       </div>
 
       {/* Main Content Area — 2-col on desktop */}
-      <div className="max-w-5xl mx-auto px-6 -mt-8">
+      <div className="max-w-5xl mx-auto px-6 md:-mt-8">
       <div className="md:grid md:grid-cols-[260px_1fr] md:gap-6 md:items-start">
 
       {/* Sidebar — visible on desktop only */}
