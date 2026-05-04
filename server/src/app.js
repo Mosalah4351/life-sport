@@ -51,7 +51,8 @@ const ALLOWED_ORIGINS = [
   'http://localhost:5175',
   'http://localhost:5176',
   'https://life-sport-k09j9ty8t-mosalah4351s-projects.vercel.app',
-  // Add any additional Vercel URLs here as needed
+  'https://life-sport-production.up.railway.app',
+  // Add any additional URLs here as needed
 ].filter(Boolean);
 
 app.use(cors({
