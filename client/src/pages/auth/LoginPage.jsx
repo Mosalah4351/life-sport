@@ -5,6 +5,7 @@ import { useAuth } from '../../hooks/useAuth';
 import Button from '../../components/atoms/Button';
 import Input from '../../components/atoms/Input';
 import LanguageToggle from '../../components/atoms/LanguageToggle';
+import logo from '../../assets/logo.jpeg';
 import { Loader2, AlertCircle } from 'lucide-react';
 
 // Role → route mapping
@@ -54,27 +55,11 @@ export default function LoginPage() {
         <div className="relative z-10 p-12 flex flex-col justify-between text-white h-full">
           {/* Top section */}
           <div>
-            <div className="flex items-center gap-3 mb-6">
-              <div className="w-12 h-12 bg-white/20 backdrop-blur rounded-xl flex items-center justify-center">
-                <svg
-                  className="w-7 h-7 text-white"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                  strokeWidth={2}
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
-                  />
-                </svg>
-              </div>
-              <div>
-                <h1 className="text-3xl font-bold">{t('app.name')}</h1>
-                <p className="text-white/80">{t('app.tagline')}</p>
-              </div>
-            </div>
+            <img
+              src={logo}
+              alt={t('app.name')}
+              className="mb-6 w-48 rounded-2xl bg-white p-2 shadow-lg"
+            />
 
             <p className="text-xl text-white/90 mt-8 leading-relaxed">
               {t('landing.hero_subtitle', 'Modern physical therapy management system for clinics in Egypt. Streamline patient care, track sessions, and manage your practice efficiently.')}
@@ -93,23 +78,11 @@ export default function LoginPage() {
         <div className="w-full max-w-md">
           {/* Mobile brand - visible only on small screens */}
           <div className="lg:hidden text-center mb-8">
-            <div className="w-16 h-16 mx-auto mb-4 bg-primary-600 rounded-2xl flex items-center justify-center">
-              <svg
-                className="w-8 h-8 text-white"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                strokeWidth={2}
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
-                />
-              </svg>
-            </div>
-            <h1 className="text-2xl font-bold text-surface-900">{t('app.name')}</h1>
-            <p className="text-surface-500 mt-1 text-sm">{t('app.tagline')}</p>
+            <img
+              src={logo}
+              alt={t('app.name')}
+              className="mx-auto w-40 rounded-2xl bg-white p-2 shadow-sm"
+            />
           </div>
 
           {/* Login card */}
