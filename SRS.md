@@ -87,13 +87,13 @@ graph TB
         BE <-->|"Mongoose ODM\n(TLS)"| DB
     end
 
-    Admin["👤 Admin"]
-    Receptionist["👤 Receptionist"]
-    Physiotherapist["👤 Physiotherapist"]
-    Patient["👤 Patient"]
+    Admin[" Admin"]
+    Receptionist[" Receptionist"]
+    Physiotherapist[" Physiotherapist"]
+    Patient[" Patient"]
 
-    Twilio["📱 Twilio\nSMS Gateway\n(External)"]
-    QRDevice["📷 QR Scanner\nDevice (Camera)"]
+    Twilio[" Twilio\nSMS Gateway\n(External)"]
+    QRDevice[" QR Scanner\nDevice (Camera)"]
 
     Admin -->|"HTTPS"| FE
     Receptionist -->|"HTTPS"| FE
