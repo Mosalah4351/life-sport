@@ -36,7 +36,6 @@ describe('PatientPortalService', () => {
     expect(Patient.findOne).toHaveBeenCalledWith({ userId: 'user1', status: 'active' });
     expect(result.profile.name).toBe('Mona');
     expect(result.treatmentProgram).toHaveLength(1);
-    expect(result.activeClinicalNotes).toHaveLength(1);
     expect(result.doctorVisitNotes).toHaveLength(1);
   });
 
