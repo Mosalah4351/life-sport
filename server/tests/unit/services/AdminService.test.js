@@ -21,7 +21,7 @@ describe('AdminService', () => {
       }));
       AuditLog.create.mockResolvedValue({});
 
-      const result = await AdminService.createStaff({ phone: '010', password: '123' }, 'admin1');
+      const result = await AdminService.createStaff({ phone: '010', password: '12345678', role: 'admin' }, 'admin1');
 
       expect(mockSave).toHaveBeenCalled();
       expect(AuditLog.create).toHaveBeenCalled();
