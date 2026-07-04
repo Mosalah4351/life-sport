@@ -178,7 +178,7 @@ const CheckinPage = () => {
   const statCards = [
     {
       key: 'total',
-      label: 'Total Today',
+      label: t('checkins.total_today'),
       value: stats.total,
       icon: Users,
       bg: 'bg-teal-50',
@@ -187,7 +187,7 @@ const CheckinPage = () => {
     },
     {
       key: 'checkedIn',
-      label: 'Checked In',
+      label: t('checkins.checked_in'),
       value: stats.checkedIn,
       icon: CheckCircle2,
       bg: 'bg-green-50',
@@ -196,7 +196,7 @@ const CheckinPage = () => {
     },
     {
       key: 'scheduled',
-      label: 'Scheduled',
+      label: t('checkins.scheduled'),
       value: stats.scheduled,
       icon: Clock,
       bg: 'bg-blue-50',
@@ -205,7 +205,7 @@ const CheckinPage = () => {
     },
     {
       key: 'noShows',
-      label: 'No Shows',
+      label: t('checkins.no_shows'),
       value: stats.noShows,
       icon: UserX,
       bg: 'bg-red-50',
@@ -222,9 +222,9 @@ const CheckinPage = () => {
           <BackButton to="/" className="mb-4" />
           <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
             <div>
-              <h1 className="text-2xl sm:text-3xl font-bold text-surface-900">Check In</h1>
+              <h1 className="text-2xl sm:text-3xl font-bold text-surface-900">{t('checkins.title')}</h1>
               <p className="text-surface-500 mt-1">
-                Today — {today.full}
+                {t('checkins.today_schedule')} — {today.full}
               </p>
             </div>
             {pendingSyncCount > 0 && (
@@ -266,23 +266,23 @@ const CheckinPage = () => {
             <div className="px-5 py-4 border-b border-surface-200 flex items-center justify-between">
               <h2 className="text-lg font-semibold text-surface-900 flex items-center gap-2">
                 <Calendar className="w-5 h-5 text-primary-500" />
-                Today&apos;s Schedule
+                {t('checkins.today_schedule')}
               </h2>
               {recentCheckins.length > 0 && (
-                <Badge variant="info" size="sm">{recentCheckins.length} check-ins</Badge>
+                <Badge variant="info" size="sm">{recentCheckins.length} {t('checkins.checked_in')}</Badge>
               )}
             </div>
 
             <div className="overflow-x-auto">
               <table className="w-full text-sm">
                 <thead>
-                  <tr className="bg-surface-50 text-left">
-                    <th className="px-5 py-3 font-medium text-surface-500">Time</th>
-                    <th className="px-5 py-3 font-medium text-surface-500">Patient</th>
-                    <th className="px-5 py-3 font-medium text-surface-500 hidden sm:table-cell">Treatment</th>
-                    <th className="px-5 py-3 font-medium text-surface-500 hidden md:table-cell">Therapist</th>
-                    <th className="px-5 py-3 font-medium text-surface-500">Status</th>
-                    <th className="px-5 py-3 font-medium text-surface-500 text-right">Action</th>
+                  <tr className="border-b border-surface-200 text-left">
+                    <th className="px-5 py-3 font-medium text-surface-500">{t('checkins.time', 'Time')}</th>
+                    <th className="px-5 py-3 font-medium text-surface-500">{t('checkins.patient', 'Patient')}</th>
+                    <th className="px-5 py-3 font-medium text-surface-500 hidden sm:table-cell">{t('checkins.treatment', 'Treatment')}</th>
+                    <th className="px-5 py-3 font-medium text-surface-500 hidden md:table-cell">{t('checkins.therapist', 'Therapist')}</th>
+                    <th className="px-5 py-3 font-medium text-surface-500">{t('checkins.status', 'Status')}</th>
+                    <th className="px-5 py-3 font-medium text-surface-500 text-right">{t('checkins.action', 'Action')}</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-surface-100">
@@ -302,13 +302,13 @@ const CheckinPage = () => {
                       <td className="px-5 py-3 text-surface-600 hidden md:table-cell">—</td>
                       <td className="px-5 py-3">
                         <Badge variant={status === 'queued' ? 'warning' : 'success'} size="sm">
-                          {status === 'queued' ? 'Queued' : 'Checked In'}
+                          {status === 'queued' ? t('checkins.queued', 'Queued') : t('checkins.checked_in')}
                         </Badge>
                       </td>
                       <td className="px-5 py-3 text-right">
                         <span className="inline-flex items-center gap-1 text-green-600 font-medium text-sm">
                           <CheckCircle2 className="w-4 h-4" />
-                          Done
+                          {t('checkins.done', 'Done')}
                         </span>
                       </td>
                     </tr>
@@ -328,13 +328,13 @@ const CheckinPage = () => {
                       <td className="px-5 py-3 text-surface-600 hidden md:table-cell">—</td>
                       <td className="px-5 py-3">
                         <Badge variant={entry.status === 'checked_in' ? 'success' : 'warning'} size="sm">
-                          {entry.status === 'checked_in' ? 'Checked In' : 'Queued'}
+                          {entry.status === 'checked_in' ? t('checkins.checked_in') : t('checkins.queued', 'Queued')}
                         </Badge>
                       </td>
                       <td className="px-5 py-3 text-right">
                         <span className="inline-flex items-center gap-1 text-green-600 font-medium text-sm">
                           <CheckCircle2 className="w-4 h-4" />
-                          Done
+                          {t('checkins.done', 'Done')}
                         </span>
                       </td>
                     </tr>
@@ -349,8 +349,8 @@ const CheckinPage = () => {
                             <Calendar className="w-6 h-6 text-surface-400" />
                           </div>
                           <div>
-                            <p className="text-surface-600 font-medium">No check-ins yet today</p>
-                            <p className="text-sm text-surface-500 mt-1">Scan a QR code or search manually to get started</p>
+                            <p className="text-surface-600 font-medium">{t('checkins.no_checkins_today', 'No check-ins yet today')}</p>
+                            <p className="text-sm text-surface-500 mt-1">{t('checkins.scan_qr_hint')}</p>
                           </div>
                         </div>
                       </td>
@@ -368,7 +368,7 @@ const CheckinPage = () => {
               <div className="px-5 py-4 border-b border-surface-200">
                 <h2 className="text-lg font-semibold text-surface-900 flex items-center gap-2">
                   <QrCode className="w-5 h-5 text-primary-500" />
-                  QR Check-In
+                  {t('checkins.qr_checkin')}
                 </h2>
               </div>
 
@@ -402,9 +402,7 @@ const CheckinPage = () => {
                 {/* Scanner Area */}
                 <div className={`min-h-[200px] ${status === 'success' || status === 'queued' ? 'hidden' : 'block'}`}>
                   {activeTab === 'qr' ? (
-                    <div className="rounded-xl bg-surface-50 overflow-hidden">
-                      <Scanner onScan={handleScan} active={status === 'idle' || status === 'loading'} />
-                    </div>
+                    <Scanner onScan={handleScan} active={status === 'idle' || status === 'loading'} />
                   ) : (
                     <div className="space-y-3">
                       <ManualSearch onSelect={handleManualSelect} />
@@ -419,7 +417,7 @@ const CheckinPage = () => {
                       type="text"
                       value={manualInputId}
                       onChange={(e) => setManualInputId(e.target.value)}
-                      placeholder="Enter Patient ID..."
+                      placeholder={t('checkins.enter_patient_id')}
                       className="flex-1 px-3 py-2 text-sm rounded-lg border border-surface-200 bg-white text-surface-900 placeholder:text-surface-400 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-colors"
                     />
                     <Button
@@ -430,7 +428,7 @@ const CheckinPage = () => {
                       loading={status === 'loading'}
                     >
                       <Activity className="w-4 h-4" />
-                      Check In
+                      {t('checkins.check_in_patient')}
                     </Button>
                   </form>
                 )}
@@ -439,7 +437,7 @@ const CheckinPage = () => {
                 {status === 'loading' && (
                   <div className="flex items-center justify-center gap-3 py-6 text-primary-600">
                     <Loader2 className="w-5 h-5 animate-spin" />
-                    <span className="text-sm font-medium">Processing check-in...</span>
+                    <span className="text-sm font-medium">{t('checkins.processing', 'Processing...')}</span>
                   </div>
                 )}
               </div>
@@ -450,14 +448,14 @@ const CheckinPage = () => {
               <div className="px-5 py-4 border-b border-surface-200">
                 <h3 className="text-sm font-semibold text-surface-900 flex items-center gap-2">
                   <Activity className="w-4 h-4 text-primary-500" />
-                  Recently Checked In
+                  {t('checkins.recently_checked_in')}
                 </h3>
               </div>
 
               <div className="divide-y divide-surface-100 max-h-64 overflow-y-auto">
                 {recentCheckins.length === 0 ? (
                   <div className="px-5 py-6 text-center">
-                    <p className="text-sm text-surface-500">No recent check-ins</p>
+                    <p className="text-sm text-surface-500">{t('checkins.no_checkins_today')}</p>
                   </div>
                 ) : (
                   recentCheckins.map((entry) => (
@@ -467,7 +465,7 @@ const CheckinPage = () => {
                         <p className="text-xs text-surface-500" dir="ltr">{entry.time}</p>
                       </div>
                       <Badge variant={entry.status === 'checked_in' ? 'success' : 'warning'} size="sm">
-                        {entry.status === 'checked_in' ? 'Done' : 'Queued'}
+                        {entry.status === 'checked_in' ? t('checkins.done', 'Done') : t('checkins.queued', 'Queued')}
                       </Badge>
                     </div>
                   ))
