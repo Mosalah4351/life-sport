@@ -205,7 +205,7 @@ const QueueItem = React.memo(({ checkin, isRTL, i18n, t, navigate }) => (
         </p>
       </div>
       <button 
-        onClick={() => navigate(`/patients/${checkin.patientId?._id}`)}
+        onClick={() => navigate(`/dashboard/patients/${checkin.patientId?._id}`)}
         className="p-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg shadow-sm transition-all hover:scale-105 active:scale-95"
         title={t('common.view_profile', 'View Profile')}
       >
@@ -228,7 +228,7 @@ const AlertItem = React.memo(({ alert, t, navigate, i18n }) => (
       {i18n.language === 'ar' && alert.messageAr ? alert.messageAr : alert.message}
     </p>
     <button 
-      onClick={() => navigate(`/patients/${alert.patientId._id}`)} 
+      onClick={() => navigate(`/dashboard/patients/${alert.patientId._id}`)} 
       className="mt-3 text-xs text-primary-600 font-black hover:text-primary-800 uppercase tracking-wider flex items-center gap-1 group"
     >
       {t('common.view_details', 'View Details')}

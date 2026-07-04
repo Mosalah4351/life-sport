@@ -47,7 +47,7 @@ export default function PatientRegistrationPage() {
       const res = force
         ? await patientService.createForce(payload)
         : await patientService.create(payload);
-      navigate(`/patients/${res.data._id}`);
+      navigate(`/dashboard/patients/${res.data._id}`);
     } catch (err) {
       if (err.response?.data?.error === 'duplicate_phone' && !force) {
         setDuplicateWarning(true);

@@ -8,6 +8,7 @@ const variants = {
   ghost: 'text-surface-600 hover:bg-surface-100 focus-visible:ring-surface-500',
   outline: 'border border-surface-300 text-surface-700 hover:bg-surface-50 focus-visible:ring-surface-500',
   warning: 'bg-amber-500 text-white hover:bg-amber-600 focus-visible:ring-amber-500',
+  dark: 'bg-surface-900 text-white hover:bg-surface-800 focus-visible:ring-surface-500',
 };
 
 const sizes = {

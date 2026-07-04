@@ -6,6 +6,166 @@
     "view_all": "View all activity",
     "print_brand": "Life Sport"
   },
+  "landing": {
+    "trusted_by": "Trusted by leading rehabilitation centers",
+    "nav": {
+      "features": "Features",
+      "solutions": "Solutions",
+      "pricing": "Pricing",
+      "about": "About",
+      "signin": "Sign in",
+      "get_started": "Get started"
+    },
+    "hero": {
+      "title": "The smarter way to run your rehab center",
+      "subtitle": "LifeSport unifies patient records, scheduling, clinical documentation, and revenue tracking in one fast interface.",
+      "cta_primary": "Start free trial",
+      "cta_secondary": "Watch demo",
+      "stat_patients": "Active patients",
+      "stat_satisfaction": "Satisfaction",
+      "stat_centers": "Medical centers"
+    },
+    "features": {
+      "title": "Everything your clinic needs",
+      "subtitle": "From patient intake to discharge, LifeSport handles the operational complexity.",
+      "items": {
+        "patient_management": {
+          "title": "Patient Management",
+          "desc": "Digital records with QR check-in, session tracking, and complete medical history."
+        },
+        "clinical_notes": {
+          "title": "Clinical Notes",
+          "desc": "Real-time clinical documentation, doctor visit records, and treatment programs."
+        },
+        "smart_scheduling": {
+          "title": "Smart Scheduling",
+          "desc": "Visual daily schedule with waiting queue and automated session limits."
+        },
+        "revenue_tracking": {
+          "title": "Revenue Tracking",
+          "desc": "Real-time revenue by session, company, and therapist with exportable reports."
+        },
+        "corporate_billing": {
+          "title": "Corporate Billing",
+          "desc": "Multi-company contracts, patient quotas per employer, and invoice generation."
+        },
+        "access_control": {
+          "title": "Access Control",
+          "desc": "Role-based permissions for doctors, therapists, receptionists, and admins."
+        }
+      }
+    },
+    "steps": {
+      "title": "Up and running in minutes",
+      "subtitle": "No complex setup.",
+      "items": {
+        "create": {
+          "title": "Create your clinic",
+          "desc": "Add center details and initial configuration in under 5 minutes."
+        },
+        "invite": {
+          "title": "Invite your team",
+          "desc": "Onboard therapists with role-based permissions."
+        },
+        "import": {
+          "title": "Import patients",
+          "desc": "Bulk upload existing data or start fresh with digital intake."
+        },
+        "manage": {
+          "title": "Start managing",
+          "desc": "Schedule sessions, check in patients, and track revenue from day one."
+        }
+      }
+    },
+    "stats": {
+      "patients": "Patients",
+      "satisfaction": "Satisfaction",
+      "centers": "Centers",
+      "checkin": "Check-in"
+    },
+    "testimonials": {
+      "title": "Trusted by clinicians",
+      "items": {
+        "sara": {
+          "text": "Patient check-in went from 8 minutes to under 90 seconds with QR codes.",
+          "name": "Dr. Sara Khalil",
+          "role": "Senior Physiotherapist"
+        },
+        "ahmed": {
+          "text": "The corporate billing module alone saved our team 15 hours per week.",
+          "name": "Ahmed Al-Mansouri",
+          "role": "Operations Director"
+        },
+        "hani": {
+          "text": "LifeSport was the only platform designed specifically for rehabilitation.",
+          "name": "Dr. Hani Al-Rashid",
+          "role": "Orthopedic Consultant"
+        }
+      }
+    },
+    "pricing": {
+      "title": "Simple, transparent pricing",
+      "subtitle": "No hidden fees.",
+      "currency": "EGP",
+      "period": "/mo",
+      "popular": "Most popular",
+      "plans": {
+        "starter": {
+          "name": "Starter",
+          "desc": "For small clinics getting started",
+          "features": ["Up to 100 patients", "2 therapists", "Basic analytics", "QR check-in", "Email support"],
+          "cta": "Get started"
+        },
+        "professional": {
+          "name": "Professional",
+          "desc": "For growing centers with multiple therapists",
+          "features": ["Unlimited patients", "10 therapists", "Advanced analytics", "Corporate billing", "Priority support", "Custom branding"],
+          "cta": "Start free trial"
+        },
+        "enterprise": {
+          "name": "Enterprise",
+          "desc": "For large healthcare groups and multi-branch centers",
+          "features": ["Multi-branch support", "Unlimited staff", "Dedicated account manager", "Custom integrations", "SLA guarantee", "On-site training"],
+          "cta": "Contact sales"
+        }
+      }
+    },
+    "cta": {
+      "title": "Ready to modernize your clinic?",
+      "subtitle": "Join 40+ rehabilitation centers already using LifeSport.",
+      "primary": "Start free trial",
+      "secondary": "Request a demo",
+      "disclaimer": "No credit card required. Free 14-day trial."
+    },
+    "footer": {
+      "tagline": "The rehabilitation management platform for clinical excellence.",
+      "product": "Product",
+      "company": "Company",
+      "support": "Support",
+      "product_links": ["Features", "Pricing", "Changelog", "Roadmap", "Status"],
+      "company_links": ["About", "Blog", "Careers", "Press", "Contact"],
+      "support_links": ["Documentation", "Help center", "API reference", "Privacy", "Terms"],
+      "copyright": "© 2025 LifeSport Medical Systems. All rights reserved.",
+      "built_for": "Built for rehabilitation professionals in Egypt."
+    }
+  },
+  "login": {
+    "badge": "Medical Rehabilitation System",
+    "hero_title_1": "Precision care,",
+    "hero_title_2": "intelligently managed.",
+    "hero_subtitle": "A unified platform for patient management, session tracking, and clinical documentation.",
+    "feature_tags": ["Patient Records", "Session Tracking", "Clinical Notes", "Revenue Reports", "QR Check-In"],
+    "stat_patients": "Active Patients",
+    "stat_satisfaction": "Satisfaction Rate",
+    "stat_setup": "Avg. Setup Time",
+    "welcome": "Welcome back",
+    "welcome_sub": "Sign in to your LifeSport account",
+    "forgot_password": "Forgot password?",
+    "keep_signed_in": "Keep me signed in",
+    "submit": "Sign in to Dashboard",
+    "footer_security": "Protected by enterprise-grade security.",
+    "footer_privacy": "Privacy Policy"
+  },
   "nav": {
     "dashboard": "Dashboard",
     "patients": "Patients",
@@ -95,6 +255,17 @@
     "balanceWarning": "Low Balance",
     "sessionBalance": "Balance",
     "statusHeader": "Status",
+    "total_patients": "Total Patients",
+    "active_count": "Active",
+    "suspended": "Suspended",
+    "avg_sessions": "Avg Sessions",
+    "all": "All",
+    "inactive": "Inactive",
+    "export": "Export",
+    "patient_id": "ID",
+    "diagnosis": "Diagnosis",
+    "therapist": "Therapist",
+    "plan": "Plan",
     "sections": {
       "profile": "Patient Profile",
       "billing": "Billing",
@@ -149,9 +320,22 @@
   },
   "companies": {
     "title": "Companies",
+    "subtitle": "Corporate client accounts and contracts",
     "addCompany": "Add Company",
     "addContract": "Add Contract",
     "noCompanies": "No companies registered",
+    "total_companies": "Total Companies",
+    "active_contracts": "Active Contracts",
+    "total_patients": "Total Patients",
+    "total_revenue": "Total Revenue",
+    "filter": "Filter",
+    "search_placeholder": "Search companies or sectors...",
+    "patients_count": "Patients",
+    "total_spent": "Total Spent",
+    "renewal": "Renewal",
+    "enterprise": "Enterprise",
+    "premium": "Premium",
+    "standard": "Standard",
     "fields": {
       "name": "Company Name",
       "contactPerson": "Contact Person",
@@ -184,8 +368,18 @@
     "current": "English"
   },
   "checkins": {
-    "title": "Patient Check-in",
+    "title": "Check In",
     "subtitle": "Scan QR code or search manually",
+    "total_today": "Total Today",
+    "checked_in": "Checked In",
+    "scheduled": "Scheduled",
+    "no_shows": "No Shows",
+    "today_schedule": "Today's Schedule",
+    "qr_checkin": "QR Check-In",
+    "recently_checked_in": "Recently Checked In",
+    "check_in_patient": "Check In Patient",
+    "enter_patient_id": "Patient ID (e.g. PT-2024-0841)",
+    "scan_qr_hint": "Scan patient QR code or enter ID manually",
     "tab_qr": "QR Scanner",
     "tab_manual": "Manual Search",
     "initializing_camera": "Initializing camera...",
@@ -266,20 +460,20 @@
     "save_success": "Saved successfully"
   },
   "dashboard": {
-    "admin_title": "Operational Command Center",
+    "admin_title": "Operations Center",
     "admin_subtitle": "Live overview of clinic performance and patient status",
     "physio_title": "Clinical Management",
     "physio_subtitle": "Patient queue and clinical monitoring",
-    "daily_revenue": "Today's Revenue",
-    "weekly_revenue": "Last 7 Days",
-    "monthly_revenue": "Last 30 Days",
+    "daily_revenue": "Revenue Today",
+    "weekly_revenue": "Revenue Last 7 Days",
+    "monthly_revenue": "Revenue Last 30 Days",
     "active_patients": "Active Patients",
     "today_checkins": "Today's Check-ins",
     "today_patients": "Patients Today",
     "patient_queue": "Patient Queue",
     "active_alerts": "Active Alerts",
     "clinical_alerts": "Clinical Alerts",
-    "refill_required": "Refill Required",
+    "refill_required": "Cancellations",
     "est_revenue": "Monthly Revenue",
     "revenue_by_company": "Revenue by Company",
     "recent_activity": "Recent Activity",
@@ -287,8 +481,12 @@
     "no_billing_data": "No billing data for current month",
     "critical_alerts": "Critical Alerts",
     "no_alerts": "No active alerts",
-    "refill_queue": "Refill Queue",
+    "refill_queue": "Waiting Queue",
     "sessions_left": "sessions",
+    "sessions_today": "Sessions Today",
+    "pending_invoices": "Pending Invoices",
+    "new_patients": "New Patients",
+    "staff_on_duty": "Staff On Duty",
     "no_refills_needed": "All active patients have sessions",
     "checkin_history": "Check-in History",
     "history_subtitle": "Comprehensive log of all patient attendances",
@@ -297,7 +495,12 @@
     "loadError": "Failed to load dashboard data. Please refresh.",
     "no_queue": "No patients checked in yet today",
     "receptionist_title": "Reception Desk",
-    "receptionist_subtitle": "Today's activity and quick actions"
+    "receptionist_subtitle": "Today's activity and quick actions",
+    "export_report": "Export Report",
+    "refresh": "Refresh",
+    "weekly_revenue_sessions": "Weekly Revenue & Sessions",
+    "in_progress": "in progress",
+    "waiting": "waiting"
   },
   "portal": {
     "unread": "Unread",
@@ -336,14 +539,24 @@
     "patient": "Patient"
   },
   "staff": {
-    "title": "Staff Management",
-    "subtitle": "Manage clinic staff accounts",
+    "title": "Staff",
+    "subtitle": "Clinical and administrative team management",
     "add": "Add Staff",
     "edit": "Edit Staff Member",
     "none": "No staff accounts found",
     "none_sub": "Add your first staff member to get started",
     "active": "Active",
     "inactive": "Inactive",
+    "total_staff": "Total Staff",
+    "full_time": "Full Time",
+    "part_time": "Part Time",
+    "avg_rating": "Avg Rating",
+    "specialty": "Specialty",
+    "search_placeholder": "Search staff by name or role...",
+    "patients_count": "Patients",
+    "sessions_count": "Sessions",
+    "rating": "Rating",
+    "since": "Since",
     "reset_pw": "Reset Password",
     "reset_pw_desc": "Set a new password for",
     "reset_confirm": "Reset Password",

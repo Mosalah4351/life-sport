@@ -1,12 +1,12 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
-import { 
-  performCheckin, 
-  resetCheckin, 
+import {
+  performCheckin,
+  resetCheckin,
   fetchPendingCount,
-  syncOfflineQueue 
+  syncOfflineQueue
 } from '../../store/slices/checkinSlice';
 
 import Scanner from '../../components/checkins/Scanner';
@@ -20,47 +20,65 @@ import Modal from '../../components/atoms/Modal';
 import Button from '../../components/atoms/Button';
 import Badge from '../../components/atoms/Badge';
 import BackButton from '../../components/atoms/BackButton';
+import {
+  Calendar,
+  CheckCircle2,
+  Clock,
+  UserX,
+  QrCode,
+  Search,
+  Users,
+  Activity,
+  Loader2
+} from 'lucide-react';
+import { format } from 'date-fns';
 
-/**
- * Check-in Page.
- * CHK-01, CHK-03: Primary entry point for receptionist to perform check-ins.
- */
 const CheckinPage = () => {
   const { t } = useTranslation();
   const dispatch = useDispatch();
-  
-  const { 
-    status, 
-    currentPatient, 
-    warnings, 
+
+  const {
+    status,
+    currentPatient,
+    warnings,
     pendingSyncCount,
     error,
-    attendance,
     isSyncing
   } = useSelector((state) => state.checkin);
   const { user } = useSelector((state) => state.auth);
 
-  const [activeTab, setActiveTab] = useState('qr'); // 'qr' | 'manual'
+  const [activeTab, setActiveTab] = useState('qr');
   const [targetPatientId, setTargetPatientId] = useState(null);
+  const [manualInputId, setManualInputId] = useState('');
+  const [recentCheckins, setRecentCheckins] = useState([]);
   const scanInProgress = React.useRef(false);
-  const scanLock = React.useRef(false); // replaces window.__SCAN_LOCK
+  const scanLock = React.useRef(false);
   const lastScannedId = React.useRef(null);
   const lastScannedAt = React.useRef(0);
   const lastInteractionAt = React.useRef(0);
 
-  // Mount/Unmount tracking for debugging
+  const today = useMemo(() => {
+    const d = new Date();
+    const dayName = format(d, 'EEEE');
+    const dateStr = format(d, 'MMMM d, yyyy');
+    return { dayName, dateStr, full: `${dayName}, ${dateStr}` };
+  }, []);
 
+  const stats = useMemo(() => {
+    const checkedIn = recentCheckins.length;
+    return {
+      total: checkedIn,
+      checkedIn,
+      scheduled: 0,
+      noShows: 0
+    };
+  }, [recentCheckins]);
 
-  // Load initial pending count
   useEffect(() => {
     dispatch(fetchPendingCount());
-    
-    // Auto-sync attempt on mount
     if (navigator.onLine && !isSyncing) {
       dispatch(syncOfflineQueue());
     }
-
-    // Window online listener for auto-sync
     const handleOnline = () => {
       if (!isSyncing) dispatch(syncOfflineQueue());
     };
@@ -70,74 +88,67 @@ const CheckinPage = () => {
     };
   }, [dispatch, isSyncing]);
 
-  // Handle Scan
   const handleScan = React.useCallback((patientId) => {
-    // Ref-based lock to prevent parallel scan races
     if (scanLock.current || status !== 'idle') return;
-    
+
     const now = Date.now();
-    // Interaction guard: ignore everything for 1 second after a manual reset/close
-    if (now - lastInteractionAt.current < 1000) {
-      return;
-    }
-    
-    // Trim whitespace/newlines
+    if (now - lastInteractionAt.current < 1000) return;
+
     let cleanId = patientId?.trim();
     if (!cleanId) return;
 
-    // Smart Extraction
     if (cleanId.includes('/')) {
       const parts = cleanId.split('/');
       const filteredParts = parts.filter(p => p.length > 0);
       cleanId = filteredParts[filteredParts.length - 1];
     }
 
-    // Cooldown check: ignore same ID within 3 seconds
-    if (cleanId === lastScannedId.current && (now - lastScannedAt.current) < 3000) {
-      return;
-    }
+    if (cleanId === lastScannedId.current && (now - lastScannedAt.current) < 3000) return;
 
     lastScannedId.current = cleanId;
     lastScannedAt.current = now;
-    
+
     scanLock.current = true;
     setTargetPatientId(cleanId);
     dispatch(performCheckin({ patientId: cleanId, method: 'qr' }));
   }, [status, dispatch]);
 
-  // Release scan lock when check-in returns to idle
   useEffect(() => {
     if (status === 'idle') {
       scanLock.current = false;
     }
   }, [status]);
 
-  // Handle Manual Selection
   const handleManualSelect = (patient) => {
     if (scanInProgress.current) return;
     setTargetPatientId(patient.id);
     dispatch(performCheckin({ patientId: patient.id, method: 'manual' }));
   };
 
-  // Handle Override
+  const handleManualIdSubmit = (e) => {
+    e.preventDefault();
+    if (!manualInputId.trim()) return;
+    handleScan(manualInputId.trim());
+    setManualInputId('');
+  };
+
   const handleOverride = (reason) => {
-    dispatch(performCheckin({ 
-      patientId: targetPatientId, 
-      method: activeTab, 
-      override: reason 
+    dispatch(performCheckin({
+      patientId: targetPatientId,
+      method: activeTab,
+      override: reason
     }));
   };
 
-  // Effect to handle clinical modal trigger (D-02, D-04)
   useEffect(() => {
     const isClinicalUser = user?.role === 'admin' || user?.role === 'physio';
     const isBlockedByDoc = status === 'blocked' && error?.reason === 'unread_doctor_notes';
     const activePatientId = targetPatientId || currentPatient?.id;
-    
+
     if (isClinicalUser && (status === 'success' || isBlockedByDoc) && activePatientId) {
       dispatch(fetchClinicalSession(activePatientId)).unwrap().then((payload) => {
-        const hasData = payload.clinicalNotes?.length > 0 || 
-                        payload.doctorVisitNotes?.length > 0 || 
+        const hasData = payload.clinicalNotes?.length > 0 ||
+                        payload.doctorVisitNotes?.length > 0 ||
                         payload.treatmentProgram?.length > 0;
         if (hasData) {
           dispatch(openModal());
@@ -147,72 +158,330 @@ const CheckinPage = () => {
   }, [status, user, error, targetPatientId, currentPatient, dispatch]);
 
   const handleClose = () => {
-    // Standard "Next" button resets everything
     lastInteractionAt.current = Date.now();
+    if (currentPatient) {
+      setRecentCheckins(prev => {
+        const entry = {
+          id: currentPatient.id,
+          name: currentPatient.name,
+          phone: currentPatient.phone,
+          time: format(new Date(), 'HH:mm'),
+          status: status === 'queued' ? 'queued' : 'checked_in'
+        };
+        return [entry, ...prev].slice(0, 10);
+      });
+    }
     dispatch(resetCheckin());
     dispatch(resetClinicalSession());
   };
 
+  const statCards = [
+    {
+      key: 'total',
+      label: 'Total Today',
+      value: stats.total,
+      icon: Users,
+      bg: 'bg-teal-50',
+      iconBg: 'bg-teal-100',
+      iconColor: 'text-teal-600'
+    },
+    {
+      key: 'checkedIn',
+      label: 'Checked In',
+      value: stats.checkedIn,
+      icon: CheckCircle2,
+      bg: 'bg-green-50',
+      iconBg: 'bg-green-100',
+      iconColor: 'text-green-600'
+    },
+    {
+      key: 'scheduled',
+      label: 'Scheduled',
+      value: stats.scheduled,
+      icon: Clock,
+      bg: 'bg-blue-50',
+      iconBg: 'bg-blue-100',
+      iconColor: 'text-blue-600'
+    },
+    {
+      key: 'noShows',
+      label: 'No Shows',
+      value: stats.noShows,
+      icon: UserX,
+      bg: 'bg-red-50',
+      iconBg: 'bg-red-100',
+      iconColor: 'text-red-600'
+    }
+  ];
+
   return (
-    <div className="container mx-auto px-4 py-8">
-      <div className="max-w-2xl mx-auto">
+    <div className="min-h-screen bg-surface-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
         {/* Header */}
-        <div className="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
-          <div>
-            <BackButton to="/" className="mb-4" />
-            <h1 className="text-3xl font-bold text-surface-900">{t('checkins.title')}</h1>
-            <p className="text-surface-500 mt-1">{t('checkins.subtitle')}</p>
-          </div>
-          
-          {pendingSyncCount > 0 && (
-            <Link to="/checkins/queue">
-              <Badge variant="warning" className="cursor-pointer hover:bg-amber-100 p-2 text-sm flex items-center gap-2">
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-                {pendingSyncCount} {t('checkins.pending_sync')}
-              </Badge>
-            </Link>
-          )}
-        </div>
-
-        {/* Tabs */}
-        <div className="flex p-1 bg-surface-100 rounded-xl mb-8">
-          <button
-            onClick={() => setActiveTab('qr')}
-            className={`flex-1 py-3 px-4 rounded-lg font-medium transition-all ${
-              activeTab === 'qr' ? 'bg-white shadow-sm text-primary-600' : 'text-surface-500 hover:text-surface-700'
-            }`}
-          >
-            {t('checkins.tab_qr')}
-          </button>
-          <button
-            onClick={() => setActiveTab('manual')}
-            className={`flex-1 py-3 px-4 rounded-lg font-medium transition-all ${
-              activeTab === 'manual' ? 'bg-white shadow-sm text-primary-600' : 'text-surface-500 hover:text-surface-700'
-            }`}
-          >
-            {t('checkins.tab_manual')}
-          </button>
-        </div>
-
-        {/* Content */}
-        <div className="min-h-[400px]">
-          {activeTab === 'qr' ? (
-            <div className={status === 'success' || status === 'queued' ? 'hidden' : 'block'}>
-              <Scanner onScan={handleScan} active={status === 'idle' || status === 'loading'} />
+        <div className="mb-8">
+          <BackButton to="/" className="mb-4" />
+          <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
+            <div>
+              <h1 className="text-2xl sm:text-3xl font-bold text-surface-900">Check In</h1>
+              <p className="text-surface-500 mt-1">
+                Today — {today.full}
+              </p>
             </div>
-          ) : (
-            <ManualSearch onSelect={handleManualSelect} />
-          )}
+            {pendingSyncCount > 0 && (
+              <Link to="/checkins/queue">
+                <Badge variant="warning" className="cursor-pointer hover:bg-amber-100 p-2 text-sm flex items-center gap-2">
+                  <Clock className="w-4 h-4" />
+                  {pendingSyncCount} {t('checkins.pending_sync')}
+                </Badge>
+              </Link>
+            )}
+          </div>
         </div>
 
+        {/* Stats Row */}
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+          {statCards.map((card) => {
+            const Icon = card.icon;
+            return (
+              <div
+                key={card.key}
+                className="bg-white rounded-xl border border-surface-200 p-4 flex items-center gap-3 shadow-sm"
+              >
+                <div className={`w-11 h-11 ${card.iconBg} rounded-full flex items-center justify-center shrink-0`}>
+                  <Icon className={`w-5 h-5 ${card.iconColor}`} />
+                </div>
+                <div className="min-w-0">
+                  <p className="text-2xl font-bold text-surface-900 leading-none">{card.value}</p>
+                  <p className="text-xs text-surface-500 mt-1 truncate">{card.label}</p>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+
+        {/* Two-Column Layout */}
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          {/* Left Column — Today's Schedule */}
+          <div className="lg:col-span-2 bg-white rounded-xl border border-surface-200 shadow-sm overflow-hidden">
+            <div className="px-5 py-4 border-b border-surface-200 flex items-center justify-between">
+              <h2 className="text-lg font-semibold text-surface-900 flex items-center gap-2">
+                <Calendar className="w-5 h-5 text-primary-500" />
+                Today&apos;s Schedule
+              </h2>
+              {recentCheckins.length > 0 && (
+                <Badge variant="info" size="sm">{recentCheckins.length} check-ins</Badge>
+              )}
+            </div>
+
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm">
+                <thead>
+                  <tr className="bg-surface-50 text-left">
+                    <th className="px-5 py-3 font-medium text-surface-500">Time</th>
+                    <th className="px-5 py-3 font-medium text-surface-500">Patient</th>
+                    <th className="px-5 py-3 font-medium text-surface-500 hidden sm:table-cell">Treatment</th>
+                    <th className="px-5 py-3 font-medium text-surface-500 hidden md:table-cell">Therapist</th>
+                    <th className="px-5 py-3 font-medium text-surface-500">Status</th>
+                    <th className="px-5 py-3 font-medium text-surface-500 text-right">Action</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-surface-100">
+                  {/* Current check-in result row */}
+                  {(status === 'success' || status === 'queued') && currentPatient && (
+                    <tr className="bg-primary-50/40">
+                      <td className="px-5 py-3 text-surface-600 font-mono">
+                        {format(new Date(), 'HH:mm')}
+                      </td>
+                      <td className="px-5 py-3">
+                        <div>
+                          <p className="font-semibold text-surface-900">{currentPatient.name}</p>
+                          <p className="text-xs text-surface-500 font-mono" dir="ltr">{currentPatient.id}</p>
+                        </div>
+                      </td>
+                      <td className="px-5 py-3 text-surface-600 hidden sm:table-cell">—</td>
+                      <td className="px-5 py-3 text-surface-600 hidden md:table-cell">—</td>
+                      <td className="px-5 py-3">
+                        <Badge variant={status === 'queued' ? 'warning' : 'success'} size="sm">
+                          {status === 'queued' ? 'Queued' : 'Checked In'}
+                        </Badge>
+                      </td>
+                      <td className="px-5 py-3 text-right">
+                        <span className="inline-flex items-center gap-1 text-green-600 font-medium text-sm">
+                          <CheckCircle2 className="w-4 h-4" />
+                          Done
+                        </span>
+                      </td>
+                    </tr>
+                  )}
+
+                  {/* Recently checked-in rows */}
+                  {recentCheckins.map((entry) => (
+                    <tr key={entry.id + entry.time} className="hover:bg-surface-50 transition-colors">
+                      <td className="px-5 py-3 text-surface-600 font-mono">{entry.time}</td>
+                      <td className="px-5 py-3">
+                        <div>
+                          <p className="font-semibold text-surface-900">{entry.name}</p>
+                          <p className="text-xs text-surface-500 font-mono" dir="ltr">{entry.phone || entry.id}</p>
+                        </div>
+                      </td>
+                      <td className="px-5 py-3 text-surface-600 hidden sm:table-cell">—</td>
+                      <td className="px-5 py-3 text-surface-600 hidden md:table-cell">—</td>
+                      <td className="px-5 py-3">
+                        <Badge variant={entry.status === 'checked_in' ? 'success' : 'warning'} size="sm">
+                          {entry.status === 'checked_in' ? 'Checked In' : 'Queued'}
+                        </Badge>
+                      </td>
+                      <td className="px-5 py-3 text-right">
+                        <span className="inline-flex items-center gap-1 text-green-600 font-medium text-sm">
+                          <CheckCircle2 className="w-4 h-4" />
+                          Done
+                        </span>
+                      </td>
+                    </tr>
+                  ))}
+
+                  {/* Empty state */}
+                  {!currentPatient && recentCheckins.length === 0 && (
+                    <tr>
+                      <td colSpan="6" className="px-5 py-12 text-center">
+                        <div className="flex flex-col items-center gap-3">
+                          <div className="w-12 h-12 bg-surface-100 rounded-full flex items-center justify-center">
+                            <Calendar className="w-6 h-6 text-surface-400" />
+                          </div>
+                          <div>
+                            <p className="text-surface-600 font-medium">No check-ins yet today</p>
+                            <p className="text-sm text-surface-500 mt-1">Scan a QR code or search manually to get started</p>
+                          </div>
+                        </div>
+                      </td>
+                    </tr>
+                  )}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          {/* Right Column — QR Check-In Panel */}
+          <div className="space-y-5">
+            {/* QR Scanner Card */}
+            <div className="bg-white rounded-xl border border-surface-200 shadow-sm overflow-hidden">
+              <div className="px-5 py-4 border-b border-surface-200">
+                <h2 className="text-lg font-semibold text-surface-900 flex items-center gap-2">
+                  <QrCode className="w-5 h-5 text-primary-500" />
+                  QR Check-In
+                </h2>
+              </div>
+
+              <div className="p-5 space-y-4">
+                {/* Tab Toggle */}
+                <div className="flex p-1 bg-surface-100 rounded-lg">
+                  <button
+                    onClick={() => setActiveTab('qr')}
+                    className={`flex-1 py-2 px-3 rounded-md text-sm font-medium transition-all flex items-center justify-center gap-1.5 ${
+                      activeTab === 'qr'
+                        ? 'bg-white shadow-sm text-primary-600'
+                        : 'text-surface-500 hover:text-surface-700'
+                    }`}
+                  >
+                    <QrCode className="w-4 h-4" />
+                    {t('checkins.tab_qr')}
+                  </button>
+                  <button
+                    onClick={() => setActiveTab('manual')}
+                    className={`flex-1 py-2 px-3 rounded-md text-sm font-medium transition-all flex items-center justify-center gap-1.5 ${
+                      activeTab === 'manual'
+                        ? 'bg-white shadow-sm text-primary-600'
+                        : 'text-surface-500 hover:text-surface-700'
+                    }`}
+                  >
+                    <Search className="w-4 h-4" />
+                    {t('checkins.tab_manual')}
+                  </button>
+                </div>
+
+                {/* Scanner Area */}
+                <div className={`min-h-[200px] ${status === 'success' || status === 'queued' ? 'hidden' : 'block'}`}>
+                  {activeTab === 'qr' ? (
+                    <div className="rounded-xl bg-surface-50 overflow-hidden">
+                      <Scanner onScan={handleScan} active={status === 'idle' || status === 'loading'} />
+                    </div>
+                  ) : (
+                    <div className="space-y-3">
+                      <ManualSearch onSelect={handleManualSelect} />
+                    </div>
+                  )}
+                </div>
+
+                {/* Manual ID Input */}
+                {activeTab === 'qr' && (status === 'idle' || status === 'loading') && (
+                  <form onSubmit={handleManualIdSubmit} className="flex gap-2">
+                    <input
+                      type="text"
+                      value={manualInputId}
+                      onChange={(e) => setManualInputId(e.target.value)}
+                      placeholder="Enter Patient ID..."
+                      className="flex-1 px-3 py-2 text-sm rounded-lg border border-surface-200 bg-white text-surface-900 placeholder:text-surface-400 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-colors"
+                    />
+                    <Button
+                      type="submit"
+                      variant="primary"
+                      size="md"
+                      disabled={!manualInputId.trim() || status === 'loading'}
+                      loading={status === 'loading'}
+                    >
+                      <Activity className="w-4 h-4" />
+                      Check In
+                    </Button>
+                  </form>
+                )}
+
+                {/* Loading State */}
+                {status === 'loading' && (
+                  <div className="flex items-center justify-center gap-3 py-6 text-primary-600">
+                    <Loader2 className="w-5 h-5 animate-spin" />
+                    <span className="text-sm font-medium">Processing check-in...</span>
+                  </div>
+                )}
+              </div>
+            </div>
+
+            {/* Recently Checked In */}
+            <div className="bg-white rounded-xl border border-surface-200 shadow-sm overflow-hidden">
+              <div className="px-5 py-4 border-b border-surface-200">
+                <h3 className="text-sm font-semibold text-surface-900 flex items-center gap-2">
+                  <Activity className="w-4 h-4 text-primary-500" />
+                  Recently Checked In
+                </h3>
+              </div>
+
+              <div className="divide-y divide-surface-100 max-h-64 overflow-y-auto">
+                {recentCheckins.length === 0 ? (
+                  <div className="px-5 py-6 text-center">
+                    <p className="text-sm text-surface-500">No recent check-ins</p>
+                  </div>
+                ) : (
+                  recentCheckins.map((entry) => (
+                    <div key={entry.id + '-recent-' + entry.time} className="px-5 py-3 flex items-center justify-between hover:bg-surface-50 transition-colors">
+                      <div className="min-w-0">
+                        <p className="font-medium text-surface-900 text-sm truncate">{entry.name}</p>
+                        <p className="text-xs text-surface-500" dir="ltr">{entry.time}</p>
+                      </div>
+                      <Badge variant={entry.status === 'checked_in' ? 'success' : 'warning'} size="sm">
+                        {entry.status === 'checked_in' ? 'Done' : 'Queued'}
+                      </Badge>
+                    </div>
+                  ))
+                )}
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
 
       {/* Popups & Modals */}
       {(status === 'success' || status === 'queued') && currentPatient && (
         <div className="space-y-4">
-          <ConfirmationCard 
+          <ConfirmationCard
             patient={currentPatient}
             status={status}
             onDismiss={handleClose}
@@ -240,9 +509,7 @@ const CheckinPage = () => {
       >
         <div className="p-4 bg-red-50 border border-red-100 rounded-xl flex items-center gap-4 mb-6">
           <div className="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center shrink-0">
-            <svg className="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
-            </svg>
+            <UserX className="w-6 h-6 text-red-600" />
           </div>
           <div>
             <p className="font-bold text-red-900">{t(`checkins.blocked_reasons.${error?.reason || 'unknown'}`)}</p>

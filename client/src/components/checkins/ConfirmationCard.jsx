@@ -51,7 +51,7 @@ const ConfirmationCard = ({ patient, status, onDismiss }) => {
       <div className="w-full flex flex-col gap-3">
         <Button 
           fullWidth
-          onClick={() => navigate(`/patients/${patient.id}`)}
+          onClick={() => navigate(`/dashboard/patients/${patient.id}`)}
         >
           {t('patients.viewProfile')}
         </Button>
