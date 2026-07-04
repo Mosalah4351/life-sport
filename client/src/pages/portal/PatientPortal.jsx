@@ -64,7 +64,7 @@ const PatientPortal = () => {
       <div className="bg-primary-700 text-white px-6 pt-10 pb-16 rounded-b-[2.5rem] shadow-lg">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center gap-4">
-            <div className="w-16 h-16 rounded-2xl bg-white/20 backdrop-blur-md flex items-center justify-center text-2xl font-bold border border-white/30">
+            <div className="w-16 h-16 rounded-2xl bg-white/40 backdrop-blur-md flex items-center justify-center text-2xl font-bold border border-white/30 text-surface-800">
               {profile.name.charAt(0)}
             </div>
             <div>
@@ -81,7 +81,7 @@ const PatientPortal = () => {
           </div>
 
           {/* Quick Balance Card */}
-          <div className="mt-8 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl p-4 flex justify-between items-center">
+          <div className="mt-8 p-4 flex justify-between items-center">
             <div>
               <p className="text-xs uppercase font-bold text-primary-200 tracking-wider mb-1">{t('portal.remaining_sessions', 'Remaining Sessions')}</p>
               <p className="text-3xl font-black">{profile.sessionBalance}</p>
@@ -111,7 +111,7 @@ const PatientPortal = () => {
         {profile.qrCode && (
           <div className="bg-white rounded-2xl shadow-sm border border-surface-100 p-4 flex flex-col items-center gap-3">
             <img src={profile.qrCode} alt="QR" className="w-32 h-32 rounded-xl border border-surface-100" />
-            <p className="text-xs text-surface-400 text-center">{t('portal.qr_hint', 'Show at reception to check in')}</p>
+            <p className="text-xs text-surface-500 text-center">{t('portal.qr_hint', 'Show at reception to check in')}</p>
           </div>
         )}
         {/* Schedule card */}
@@ -177,7 +177,7 @@ const PatientPortal = () => {
         {/* Tab content based on active tab */}
         {activeTab === 'history' && (
           <section className="space-y-3">
-            <h2 className="text-sm font-bold text-surface-400 uppercase tracking-widest px-1">{t('portal.recent_visits', 'Visit History')}</h2>
+            <h2 className="text-sm font-bold text-surface-500 uppercase tracking-widest px-1">{t('portal.recent_visits', 'Visit History')}</h2>
             <div className="bg-white rounded-2xl shadow-sm border border-surface-100 overflow-hidden">
               {attendanceHistory.length > 0 ? (
                 <div className="divide-y divide-surface-50">
@@ -192,7 +192,7 @@ const PatientPortal = () => {
                           <p className="font-bold text-surface-900 text-sm">
                             {new Date(visit.timestamp).toLocaleDateString(i18n.language, { weekday: 'short' })} · {new Date(visit.timestamp).toLocaleTimeString(i18n.language, { hour: '2-digit', minute: '2-digit' })}
                           </p>
-                          <p className="text-xs text-surface-400 font-medium">
+                          <p className="text-xs text-surface-500 font-medium">
                             {visit.method === 'qr'
                               ? t('checkins.method_qr')
                               : visit.method === 'excused'
@@ -205,7 +205,7 @@ const PatientPortal = () => {
                   ))}
                 </div>
               ) : (
-                <div className="p-12 text-center text-surface-400 italic text-sm">
+                <div className="p-12 text-center text-surface-500 italic text-sm">
                   {t('portal.no_visits', 'No visits recorded yet')}
                 </div>
               )}
@@ -215,7 +215,7 @@ const PatientPortal = () => {
 
         {activeTab === 'schedule' && (
           <section className="space-y-3">
-            <h2 className="text-sm font-bold text-surface-400 uppercase tracking-widest px-1">{t('portal.schedule', 'My Schedule')}</h2>
+            <h2 className="text-sm font-bold text-surface-500 uppercase tracking-widest px-1">{t('portal.schedule', 'My Schedule')}</h2>
 
             {/* Weekly Schedule */}
             <div className="bg-white rounded-2xl shadow-sm border border-surface-100 p-5">
@@ -229,7 +229,7 @@ const PatientPortal = () => {
                   ))}
                 </div>
               ) : (
-                <p className="text-surface-400 italic text-sm">{t('portal.no_schedule', 'No schedule set yet')}</p>
+                <p className="text-surface-500 italic text-sm">{t('portal.no_schedule', 'No schedule set yet')}</p>
               )}
             </div>
 
@@ -252,12 +252,12 @@ const PatientPortal = () => {
 
         {activeTab === 'qr' && (
           <section className="space-y-3">
-            <h2 className="text-sm font-bold text-surface-400 uppercase tracking-widest px-1">{t('portal.my_qr', 'My QR Code')}</h2>
+            <h2 className="text-sm font-bold text-surface-500 uppercase tracking-widest px-1">{t('portal.my_qr', 'My QR Code')}</h2>
             <div className="bg-white rounded-2xl shadow-sm border border-surface-100 p-6 flex flex-col items-center gap-4">
               {profile.qrCode ? (
                 <>
                   <img src={profile.qrCode} alt={t('portal.qr_alt', 'Your QR Code')} className="w-56 h-56 rounded-xl border border-surface-100 shadow-sm" />
-                  <p className="text-xs text-surface-400 text-center">{t('portal.qr_hint', 'Show this QR code at the reception to check in')}</p>
+                  <p className="text-xs text-surface-500 text-center">{t('portal.qr_hint', 'Show this QR code at the reception to check in')}</p>
                   <a
                     href={profile.qrCode}
                     download={`qr-${profile.phone}.png`}
@@ -267,7 +267,7 @@ const PatientPortal = () => {
                   </a>
                 </>
               ) : (
-                <div className="py-12 text-center text-surface-400">
+                <div className="py-12 text-center text-surface-500">
                   <QrCode className="w-12 h-12 mx-auto mb-3 opacity-30" />
                   <p className="italic text-sm">{t('portal.qr_not_available', 'QR code not available yet')}</p>
                 </div>
@@ -278,7 +278,7 @@ const PatientPortal = () => {
 
         {activeTab === 'notes' && (
           <section className="space-y-3">
-            <h2 className="text-sm font-bold text-surface-400 uppercase tracking-widest px-1">{t('portal.doctor_notes', 'Doctor Visit Notes')}</h2>
+            <h2 className="text-sm font-bold text-surface-500 uppercase tracking-widest px-1">{t('portal.doctor_notes', 'Doctor Visit Notes')}</h2>
             <div className="bg-white rounded-2xl shadow-sm border border-surface-100 overflow-hidden">
               {doctorVisitNotes.length > 0 ? (
                 <div className="divide-y divide-surface-50">
@@ -296,7 +296,7 @@ const PatientPortal = () => {
                             </span>
                           )}
                         </div>
-                        <p className="text-xs text-surface-400 mt-0.5">
+                        <p className="text-xs text-surface-500 mt-0.5">
                           {new Date(note.visitDate || note.createdAt).toLocaleDateString(i18n.language)}
                         </p>
                         <p className="text-sm text-surface-600 mt-2 leading-relaxed">{note.instructions || note.body}</p>
@@ -305,7 +305,7 @@ const PatientPortal = () => {
                   ))}
                 </div>
               ) : (
-                <div className="p-8 text-center text-surface-400 italic text-sm">
+                <div className="p-8 text-center text-surface-500 italic text-sm">
                   {t('portal.no_doctor_notes', 'No doctor visit notes recorded yet')}
                 </div>
               )}
@@ -355,7 +355,7 @@ const NavIcon = ({ icon, label, active, onClick }) => (
   <button
     onClick={onClick}
     className={`flex flex-col items-center gap-1 p-2 rounded-2xl transition-all ${
-      active ? 'bg-primary-600 text-white shadow-lg shadow-primary-200' : 'text-surface-400 hover:bg-surface-100'
+      active ? 'bg-primary-600 text-white shadow-lg shadow-primary-200' : 'text-surface-500 hover:bg-surface-100'
     }`}
   >
     {React.cloneElement(icon, { size: 20 })}
