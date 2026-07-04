@@ -298,9 +298,9 @@ export default function CompaniesPage() {
                       </span>
                     </div>
                     <div className="min-w-0">
-                      <h3 className="text-sm font-semibold text-surface-900 truncate">
+                      <h2 className="text-sm font-semibold text-surface-900 truncate">
                         {company.name}
-                      </h3>
+                      </h2>
                       <p className="text-xs text-surface-500 truncate">{company.contactPerson}</p>
                     </div>
                   </div>

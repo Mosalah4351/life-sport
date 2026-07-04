@@ -26,14 +26,14 @@ import BackButton from '../../components/atoms/BackButton';
 import Toast from '../../components/atoms/Toast';
 
 const AVATAR_COLORS = [
-  'bg-teal-500',
-  'bg-emerald-500',
-  'bg-cyan-500',
-  'bg-sky-500',
-  'bg-violet-500',
-  'bg-amber-500',
-  'bg-rose-500',
-  'bg-indigo-500',
+  'bg-teal-700',
+  'bg-emerald-700',
+  'bg-cyan-700',
+  'bg-sky-700',
+  'bg-violet-700',
+  'bg-amber-700',
+  'bg-rose-700',
+  'bg-indigo-700',
 ];
 
 function getAvatarColor(name) {
@@ -249,7 +249,7 @@ export default function StaffManagementPage() {
               setCreateError(null);
               setCreateModal(true);
             }}
-            className="bg-teal-500 hover:bg-teal-600 text-white shrink-0"
+            className="bg-teal-700 hover:bg-teal-800 text-white shrink-0"
           >
             <UserPlus className="w-4 h-4" />
             {t('staff.add', 'Add Staff')}
@@ -312,7 +312,7 @@ export default function StaffManagementPage() {
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder={t('staff.search_placeholder', 'Search staff by name or role...')}
-            className="w-full pl-10 pr-4 py-2.5 text-sm rounded-xl border border-surface-200 bg-white text-surface-900 placeholder:text-surface-400 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500 transition-colors"
+            className="w-full pl-10 pr-4 py-2.5 text-sm rounded-xl border border-surface-200 bg-white text-surface-900 placeholder:text-surface-400 focus:outline-none focus:ring-2 focus:ring-teal-700 focus:border-teal-700 transition-colors"
           />
         </div>
 
@@ -383,9 +383,9 @@ export default function StaffManagementPage() {
                         {getInitials(member.name)}
                       </div>
                       <div className="min-w-0">
-                        <h3 className="text-sm font-semibold text-surface-900 truncate">
+                        <h2 className="text-sm font-semibold text-surface-900 truncate">
                           {member.name || '—'}
-                        </h3>
+                        </h2>
                         <p className="text-xs text-surface-500 capitalize">
                           {t(`roles.${member.role}`, member.role)}
                         </p>
@@ -411,7 +411,7 @@ export default function StaffManagementPage() {
 
                     {/* Stats row */}
                     <div className="grid grid-cols-3 gap-2 mb-4">
-                      <div className="text-center">
+                      <div className="text-center px-1">
                         <div className="flex items-center justify-center gap-1 mb-0.5">
                           <Activity className="w-3 h-3 text-teal-500" />
                           <span className="text-sm font-bold text-surface-900">{patients}</span>
@@ -420,7 +420,7 @@ export default function StaffManagementPage() {
                           {t('staff.card.patients', 'Patients')}
                         </p>
                       </div>
-                      <div className="text-center border-x border-surface-100">
+                      <div className="text-center border-x border-surface-100 px-2">
                         <div className="flex items-center justify-center gap-1 mb-0.5">
                           <Clock className="w-3 h-3 text-teal-500" />
                           <span className="text-sm font-bold text-surface-900">{sessions}</span>
@@ -429,7 +429,7 @@ export default function StaffManagementPage() {
                           {t('staff.card.sessions', 'Sessions')}
                         </p>
                       </div>
-                      <div className="text-center">
+                      <div className="text-center px-1">
                         <div className="flex items-center justify-center gap-1 mb-0.5">
                           <Star className="w-3 h-3 text-amber-500" />
                           <span className="text-sm font-bold text-surface-900">{rating}</span>
@@ -534,7 +534,7 @@ export default function StaffManagementPage() {
             id="btn-create-staff"
             onClick={handleCreate}
             loading={createLoading}
-            className="w-full bg-teal-500 hover:bg-teal-600"
+            className="w-full bg-teal-700 hover:bg-teal-800"
           >
             {t('staff.add', 'Add Staff Member')}
           </Button>
@@ -603,7 +603,7 @@ export default function StaffManagementPage() {
               id="btn-save-staff"
               onClick={handleEdit}
               loading={editLoading}
-              className="w-full bg-teal-500 hover:bg-teal-600"
+              className="w-full bg-teal-700 hover:bg-teal-800"
             >
               {t('common.save')}
             </Button>
@@ -635,7 +635,7 @@ export default function StaffManagementPage() {
               id="btn-confirm-reset"
               onClick={handleResetPassword}
               loading={resetLoading}
-              className="w-full bg-teal-500 hover:bg-teal-600"
+              className="w-full bg-teal-700 hover:bg-teal-800"
             >
               {t('staff.reset_confirm', 'Reset Password')}
             </Button>

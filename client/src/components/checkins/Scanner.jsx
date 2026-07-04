@@ -102,7 +102,7 @@ const Scanner = ({ onScan, active = true }) => {
   }, [active]); // onScan kept current via ref; containerId is a module-level constant
 
   return (
-    <div className="flex flex-col items-center justify-center w-full max-w-md mx-auto overflow-hidden rounded-xl border-2 border-slate-200 bg-slate-50 aspect-square relative">
+    <div className="flex flex-col items-center justify-center w-full max-w-md mx-auto overflow-hidden aspect-square relative">
       <div id={containerId} className="w-full h-full" />
       
       {initializing && (

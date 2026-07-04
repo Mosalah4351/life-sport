@@ -404,7 +404,7 @@ export default function PatientProfilePage() {
               <div className="w-8 h-8 rounded-lg bg-primary-50 text-primary-600 flex items-center justify-center">
                 <Activity size={16} />
               </div>
-              <h3 className="text-sm font-bold text-surface-900">{t('balance.title', 'Session Balance')}</h3>
+              <h2 className="text-sm font-bold text-surface-900">{t('balance.title', 'Session Balance')}</h2>
             </div>
 
             <div className="text-center mb-4">
@@ -453,7 +453,7 @@ export default function PatientProfilePage() {
               <div className="w-8 h-8 rounded-lg bg-primary-50 text-primary-600 flex items-center justify-center">
                 <Calendar size={16} />
               </div>
-              <h3 className="text-sm font-bold text-surface-900">{t('patients.sections.schedule', 'Schedule & Limits')}</h3>
+              <h2 className="text-sm font-bold text-surface-900">{t('patients.sections.schedule', 'Schedule & Limits')}</h2>
             </div>
 
             {/* Weekly Schedule */}
@@ -623,7 +623,7 @@ export default function PatientProfilePage() {
                 <div className="w-8 h-8 rounded-lg bg-primary-50 text-primary-600 flex items-center justify-center">
                   <FileText size={16} />
                 </div>
-                <h3 className="text-sm font-bold text-surface-900">{t('patients.statusHeader', 'Patient Status')}</h3>
+                <h2 className="text-sm font-bold text-surface-900">{t('patients.statusHeader', 'Patient Status')}</h2>
               </div>
               <select
                 id="select-status"
@@ -644,7 +644,7 @@ export default function PatientProfilePage() {
               <div className="w-8 h-8 rounded-lg bg-primary-50 text-primary-600 flex items-center justify-center">
                 <BarChart3 size={16} />
               </div>
-              <h3 className="text-sm font-bold text-surface-900">{t('patients.sections.quickStats', 'Quick Stats')}</h3>
+              <h2 className="text-sm font-bold text-surface-900">{t('patients.sections.quickStats', 'Quick Stats')}</h2>
             </div>
             <div className="grid grid-cols-2 gap-2">
               <StatCard

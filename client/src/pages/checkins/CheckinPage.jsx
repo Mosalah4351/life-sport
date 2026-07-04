@@ -446,10 +446,10 @@ const CheckinPage = () => {
             {/* Recently Checked In */}
             <div className="bg-white rounded-xl border border-surface-200 shadow-sm overflow-hidden">
               <div className="px-5 py-4 border-b border-surface-200">
-                <h3 className="text-sm font-semibold text-surface-900 flex items-center gap-2">
+                <h2 className="text-sm font-semibold text-surface-900 flex items-center gap-2">
                   <Activity className="w-4 h-4 text-primary-500" />
                   {t('checkins.recently_checked_in')}
-                </h3>
+                </h2>
               </div>
 
               <div className="divide-y divide-surface-100 max-h-64 overflow-y-auto">
