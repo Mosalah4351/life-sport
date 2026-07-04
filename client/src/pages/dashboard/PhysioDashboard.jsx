@@ -84,11 +84,11 @@ const PhysioDashboard = () => {
         {/* Main Feed: Live Patient Queue */}
         <div className="lg:col-span-2 space-y-6">
           <div className="bg-white rounded-xl shadow-sm border border-surface-200 overflow-hidden">
-            <div className="px-5 py-4 border-b border-surface-100 flex items-center justify-between">
-              <h3 className="font-bold text-surface-900 flex items-center gap-2">
+            <div className="flex items-center justify-between px-5 py-4 border-b border-surface-100">
+              <h2 className="font-bold text-surface-900 flex items-center gap-2">
                 <ClipboardList className="w-5 h-5 text-primary-500" />
                 {t('dashboard.patient_queue', 'Patient Queue')}
-              </h3>
+              </h2>
               <button onClick={() => navigate('/checkins/history')} className="text-xs font-medium text-primary-600 hover:text-primary-700 flex items-center gap-1">
                 {t('common.view_all', 'View All')}
                 <ArrowRight className={`w-3 h-3 ${isRTL ? 'rotate-180' : ''}`} />
@@ -107,7 +107,7 @@ const PhysioDashboard = () => {
                   />
                 ))
               ) : (
-                <div className="p-10 text-center text-surface-400">
+                <div className="p-10 text-center text-surface-500">
                   <Users className="w-10 h-10 mx-auto mb-3 opacity-40" />
                   <p className="italic text-sm">{t('dashboard.no_queue', 'No patients checked in yet today')}</p>
                 </div>
@@ -119,7 +119,7 @@ const PhysioDashboard = () => {
         {/* Sidebar: Alerts */}
         <div className="space-y-6">
           <div className="bg-white rounded-xl shadow-sm border border-surface-200 overflow-hidden">
-            <div className="px-5 py-4 border-b border-surface-100 bg-amber-50">
+            <div className="flex items-center px-5 py-4 border-b border-surface-100 bg-amber-50">
               <h3 className="font-bold text-amber-900 flex items-center gap-2 text-sm uppercase tracking-wider">
                 <AlertCircle className="w-4 h-4" />
                 {t('dashboard.clinical_alerts', 'Clinical Alerts')}
@@ -137,7 +137,7 @@ const PhysioDashboard = () => {
                   />
                 ))
               ) : (
-                <div className="p-10 text-center text-surface-400">
+                <div className="p-10 text-center text-surface-500">
                   <CheckCircle2 className="w-10 h-10 mx-auto mb-3 text-green-400 opacity-70" />
                   <p className="italic text-sm">{t('dashboard.no_alerts', 'No active alerts')}</p>
                 </div>
@@ -164,7 +164,7 @@ const StatCard = React.memo(({ icon, title, value, color }) => {
         </div>
       </div>
       <div>
-        <p className="text-xs font-bold text-surface-400 uppercase tracking-wider mb-0.5">{title}</p>
+        <p className="text-xs font-bold text-surface-500 uppercase tracking-wider mb-0.5">{title}</p>
         <p className="text-xl font-black text-surface-900">{value}</p>
       </div>
     </div>
@@ -199,7 +199,7 @@ const QueueItem = React.memo(({ checkin, isRTL, i18n, t, navigate }) => (
     </div>
     <div className="flex items-center gap-6">
       <div className="text-right hidden sm:block">
-        <p className="text-[10px] font-black text-surface-400 uppercase tracking-widest">{t('common.balance', 'Balance')}</p>
+        <p className="text-[10px] font-black text-surface-500 uppercase tracking-widest">{t('common.balance', 'Balance')}</p>
         <p className={`text-sm font-bold ${checkin.patientId?.sessionBalance <= 2 ? 'text-red-600' : 'text-surface-900'}`}>
           {checkin.patientId?.sessionBalance} {t('common.sessions', 'sessions')}
         </p>
@@ -219,7 +219,7 @@ const AlertItem = React.memo(({ alert, t, navigate, i18n }) => (
   <div className="p-4 hover:bg-amber-50/30 transition-colors border-l-4 border-amber-400">
     <div className="flex justify-between items-start">
       <p className="font-bold text-sm text-surface-900">{alert.patientId.name}</p>
-      <span className="text-[10px] text-surface-400 font-bold">
+      <span className="text-[10px] text-surface-500 font-bold">
         {new Date(alert.createdAt).toLocaleTimeString(i18n.language, { hour: '2-digit', minute: '2-digit' })}
       </span>
     </div>
