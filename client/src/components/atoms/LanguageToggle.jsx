@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 
-export default function LanguageToggle() {
+export default function LanguageToggle({ variant = 'light' }) {
   const { i18n, t } = useTranslation();
 
   const toggleLanguage = () => {
@@ -8,14 +8,18 @@ export default function LanguageToggle() {
     i18n.changeLanguage(newLang);
   };
 
+  const isDark = variant === 'dark';
+
   return (
     <button
       onClick={toggleLanguage}
-      className="inline-flex items-center gap-2 px-3 py-1.5 text-sm font-medium
-                 rounded-lg border border-surface-200 bg-white
-                 text-surface-700 hover:bg-surface-100
-                 transition-colors duration-200
-                 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary-500"
+      className={`inline-flex items-center gap-2 px-3 py-1.5 text-sm font-medium
+                 rounded-lg transition-colors duration-200
+                 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary-500
+                 ${isDark
+                   ? 'border border-surface-700 bg-surface-800 text-surface-300 hover:bg-surface-700 hover:text-white'
+                   : 'border border-surface-200 bg-white text-surface-700 hover:bg-surface-100'
+                 }`}
       aria-label={t('language.toggle')}
       id="language-toggle"
       type="button"

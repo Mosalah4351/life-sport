@@ -1,0 +1,131 @@
+---
+title: Life Sport - Use Case Diagram (SRS)
+config:
+  securityLevel: loose
+  layout: elk
+  elk:
+    hierarchyHandling: INCLUDE_CHILDREN
+    mergeEdges: false
+    nodePlacementStrategy: SIMPLE
+  flowchart:
+    htmlLabels: true
+    nodeSpacing: 30
+    rankSpacing: 70
+---
+
+flowchart LR
+    %% =========================================================
+    %% ACTORS — each colored to match the lines they own.
+    %% =========================================================
+    Admin["<img src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA3MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIxMCIgcj0iNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWU0MGFmIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjAiIHkxPSIxNyIgeDI9IjIwIiB5Mj0iNDIiIHN0cm9rZT0iIzFlNDBhZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSI1IiB5Mj0iMzUiIHN0cm9rZT0iIzFlNDBhZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSIzNSIgeTI9IjM1IiBzdHJva2U9IiMxZTQwYWYiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iOCIgeTI9IjY1IiBzdHJva2U9IiMxZTQwYWYiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iMzIiIHkyPSI2NSIgc3Ryb2tlPSIjMWU0MGFmIiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=' width='44' height='66'/><br/><b>Admin</b>"]:::adminA
+    Recep["<img src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA3MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIxMCIgcj0iNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTZhMzRhIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjAiIHkxPSIxNyIgeDI9IjIwIiB5Mj0iNDIiIHN0cm9rZT0iIzE2YTM0YSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSI1IiB5Mj0iMzUiIHN0cm9rZT0iIzE2YTM0YSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSIzNSIgeTI9IjM1IiBzdHJva2U9IiMxNmEzNGEiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iOCIgeTI9IjY1IiBzdHJva2U9IiMxNmEzNGEiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iMzIiIHkyPSI2NSIgc3Ryb2tlPSIjMTZhMzRhIiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=' width='44' height='66'/><br/><b>Receptionist</b>"]:::recepA
+    Physio["<img src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA3MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIxMCIgcj0iNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZWE1ODBjIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjAiIHkxPSIxNyIgeDI9IjIwIiB5Mj0iNDIiIHN0cm9rZT0iI2VhNTgwYyIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSI1IiB5Mj0iMzUiIHN0cm9rZT0iI2VhNTgwYyIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSIzNSIgeTI9IjM1IiBzdHJva2U9IiNlYTU4MGMiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iOCIgeTI9IjY1IiBzdHJva2U9IiNlYTU4MGMiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iMzIiIHkyPSI2NSIgc3Ryb2tlPSIjZWE1ODBjIiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=' width='44' height='66'/><br/><b>Physiotherapist</b>"]:::physioA
+    Patient["<img src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA3MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIxMCIgcj0iNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDg5MWIyIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjAiIHkxPSIxNyIgeDI9IjIwIiB5Mj0iNDIiIHN0cm9rZT0iIzA4OTFiMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSI1IiB5Mj0iMzUiIHN0cm9rZT0iIzA4OTFiMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSIzNSIgeTI9IjM1IiBzdHJva2U9IiMwODkxYjIiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iOCIgeTI9IjY1IiBzdHJva2U9IiMwODkxYjIiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iMzIiIHkyPSI2NSIgc3Ryb2tlPSIjMDg5MWIyIiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=' width='44' height='66'/><br/><b>Patient</b>"]:::patientA
+    Scheduler["<img src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA3MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIxMCIgcj0iNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjAiIHkxPSIxNyIgeDI9IjIwIiB5Mj0iNDIiIHN0cm9rZT0iIzdjM2FlZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSI1IiB5Mj0iMzUiIHN0cm9rZT0iIzdjM2FlZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSIzNSIgeTI9IjM1IiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iOCIgeTI9IjY1IiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iMzIiIHkyPSI2NSIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=' width='44' height='66'/><br/><b>Scheduler</b><br/><i>(System)</i>"]:::sysA
+
+    %% =========================================================
+    %% LEGEND  (color → actor mapping; standalone, no edges)
+    %% =========================================================
+    LEGEND["<b>Legend</b> &nbsp;&mdash;&nbsp; actor &amp; matching line color<br/><br/><img src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA3MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIxMCIgcj0iNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWU0MGFmIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjAiIHkxPSIxNyIgeDI9IjIwIiB5Mj0iNDIiIHN0cm9rZT0iIzFlNDBhZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSI1IiB5Mj0iMzUiIHN0cm9rZT0iIzFlNDBhZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSIzNSIgeTI9IjM1IiBzdHJva2U9IiMxZTQwYWYiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iOCIgeTI9IjY1IiBzdHJva2U9IiMxZTQwYWYiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iMzIiIHkyPSI2NSIgc3Ryb2tlPSIjMWU0MGFmIiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=' width='22' height='35'/> Admin &nbsp;&nbsp; <img src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA3MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIxMCIgcj0iNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTZhMzRhIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjAiIHkxPSIxNyIgeDI9IjIwIiB5Mj0iNDIiIHN0cm9rZT0iIzE2YTM0YSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSI1IiB5Mj0iMzUiIHN0cm9rZT0iIzE2YTM0YSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSIzNSIgeTI9IjM1IiBzdHJva2U9IiMxNmEzNGEiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iOCIgeTI9IjY1IiBzdHJva2U9IiMxNmEzNGEiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iMzIiIHkyPSI2NSIgc3Ryb2tlPSIjMTZhMzRhIiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=' width='22' height='35'/> Receptionist &nbsp;&nbsp; <img src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA3MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIxMCIgcj0iNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZWE1ODBjIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjAiIHkxPSIxNyIgeDI9IjIwIiB5Mj0iNDIiIHN0cm9rZT0iI2VhNTgwYyIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSI1IiB5Mj0iMzUiIHN0cm9rZT0iI2VhNTgwYyIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSIzNSIgeTI9IjM1IiBzdHJva2U9IiNlYTU4MGMiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iOCIgeTI9IjY1IiBzdHJva2U9IiNlYTU4MGMiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iMzIiIHkyPSI2NSIgc3Ryb2tlPSIjZWE1ODBjIiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=' width='22' height='35'/> Physiotherapist &nbsp;&nbsp; <img src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA3MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIxMCIgcj0iNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDg5MWIyIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjAiIHkxPSIxNyIgeDI9IjIwIiB5Mj0iNDIiIHN0cm9rZT0iIzA4OTFiMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSI1IiB5Mj0iMzUiIHN0cm9rZT0iIzA4OTFiMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSIzNSIgeTI9IjM1IiBzdHJva2U9IiMwODkxYjIiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iOCIgeTI9IjY1IiBzdHJva2U9IiMwODkxYjIiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iMzIiIHkyPSI2NSIgc3Ryb2tlPSIjMDg5MWIyIiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=' width='22' height='35'/> Patient &nbsp;&nbsp; <img src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA3MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIxMCIgcj0iNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjAiIHkxPSIxNyIgeDI9IjIwIiB5Mj0iNDIiIHN0cm9rZT0iIzdjM2FlZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSI1IiB5Mj0iMzUiIHN0cm9rZT0iIzdjM2FlZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwIiB5MT0iMjUiIHgyPSIzNSIgeTI9IjM1IiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iOCIgeTI9IjY1IiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMCIgeTE9IjQyIiB4Mj0iMzIiIHkyPSI2NSIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=' width='22' height='35'/> Scheduler (System)"]:::legend
+
+    %% =========================================================
+    %% SYSTEM BOUNDARY
+    %%   Use cases ordered so include/extend pairs sit adjacent.
+    %%   FR labels mapped per REQUIREMENTS.md (FR-01 through FR-12).
+    %% =========================================================
+    subgraph LIFESPORT["Life Sport System"]
+        direction TB
+
+        UC_Login(["Login<br/>FR-11"]):::usecase
+
+        UC_Register(["Register Patient<br/>FR-01"]):::usecase
+        UC_ForceReg(["Force-Register<br/>Duplicate Phone"]):::usecase
+
+        UC_CheckIn(["Perform Check-In<br/>(QR or Manual)<br/>FR-02, FR-03"]):::usecase
+        UC_Override(["Override Session Limit<br/>FR-05"]):::usecase
+
+        UC_ManagePat(["Manage Patient Records<br/>FR-01"]):::usecase
+        UC_Companies(["Manage Companies<br/>and Contracts<br/>FR-04"]):::usecase
+
+        UC_Clinical(["Manage Clinical Notes<br/>FR-06"]):::usecase
+        UC_DocNotes(["Manage Doctor<br/>Visit Notes<br/>FR-08"]):::usecase
+        UC_Treatment(["Manage Treatment<br/>Program<br/>FR-09"]):::usecase
+
+        UC_Alerts(["View and Resolve<br/>Alerts<br/>FR-06, FR-07"]):::usecase
+        UC_Dashboard(["View Dashboard<br/>FR-10"]):::usecase
+
+        UC_Portal(["View My Portal<br/>FR-12"]):::usecase
+
+        UC_DetectAbs(["Detect Daily Absences<br/>FR-07"]):::usecase
+        UC_SendSMS(["Send Absence SMS"]):::usecase
+    end
+
+    %% =========================================================
+    %% ACTOR ASSOCIATIONS
+    %% =========================================================
+    Admin --- UC_Login
+    Admin --- UC_Register
+    Admin --- UC_ManagePat
+    Admin --- UC_CheckIn
+    Admin --- UC_Companies
+    Admin --- UC_Clinical
+    Admin --- UC_DocNotes
+    Admin --- UC_Treatment
+    Admin --- UC_Alerts
+    Admin --- UC_Dashboard
+
+    Recep --- UC_Login
+    Recep --- UC_Register
+    Recep --- UC_ManagePat
+    Recep --- UC_CheckIn
+    Recep --- UC_Alerts
+    Recep --- UC_Dashboard
+
+    Physio --- UC_Login
+    Physio --- UC_Clinical
+    Physio --- UC_DocNotes
+    Physio --- UC_Treatment
+    Physio --- UC_Alerts
+    Physio --- UC_Dashboard
+
+    Patient --- UC_Login
+    Patient --- UC_Portal
+
+    UC_DetectAbs --- Scheduler
+
+    %% =========================================================
+    %% INCLUDE / EXTEND RELATIONSHIPS
+    %%   Labels styled bold for visibility (HTML labels enabled).
+    %% =========================================================
+    UC_ForceReg -. "<b>&laquo;extend&raquo;</b>" .-> UC_Register
+    UC_Override -. "<b>&laquo;extend&raquo;</b>" .-> UC_CheckIn
+    UC_DetectAbs -. "<b>&laquo;include&raquo;</b>" .-> UC_SendSMS
+
+    %% =========================================================
+    %% LINK COLORS — match each line to its owning actor.
+    %% Edge index map (in declaration order above):
+    %%    0..9   Admin            (blue   #1e40af) [10 edges]
+    %%   10..15  Receptionist     (green  #16a34a) [ 6 edges]
+    %%   16..21  Physiotherapist  (orange #ea580c) [ 6 edges]
+    %%   22..23  Patient          (cyan   #0891b2) [ 2 edges]
+    %%   24      Scheduler        (purple #7c3aed) [ 1 edge ]
+    %%   25..27  extend / include (gray, dotted)
+    %% =========================================================
+    linkStyle 0,1,2,3,4,5,6,7,8,9 stroke:#1e40af,stroke-width:1.6px
+    linkStyle 10,11,12,13,14,15 stroke:#16a34a,stroke-width:1.6px
+    linkStyle 16,17,18,19,20,21 stroke:#ea580c,stroke-width:1.6px
+    linkStyle 22,23 stroke:#0891b2,stroke-width:1.6px
+    linkStyle 24 stroke:#7c3aed,stroke-width:1.6px
+    linkStyle 25,26,27 stroke:#475569,stroke-width:1.4px
+
+    %% =========================================================
+    %% STYLES
+    %% =========================================================
+    classDef adminA   fill:none,stroke:none,color:#1e40af
+    classDef recepA   fill:none,stroke:none,color:#16a34a
+    classDef physioA  fill:none,stroke:none,color:#ea580c
+    classDef patientA fill:none,stroke:none,color:#0891b2
+    classDef sysA     fill:none,stroke:none,color:#7c3aed
+    classDef usecase  fill:#f0f9ff,stroke:#0369a1,stroke-width:1.5px,color:#0c4a6e
+    classDef legend   fill:#fffbeb,stroke:#a16207,stroke-width:1px,stroke-dasharray:4 4,color:#1f2937
+    style LIFESPORT fill:#fafafa,stroke:#475569,stroke-width:1.5px

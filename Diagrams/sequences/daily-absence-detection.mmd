@@ -1,0 +1,37 @@
+---
+title: "Daily Absence Detection — FR-07"
+---
+sequenceDiagram
+    autonumber
+
+    participant Scheduler
+    participant System
+    participant Database
+    participant SMS as SMS Service
+    participant Patient
+
+    Note over Scheduler,Patient: SCENARIO - Daily Absence Detection (FR-07)<br/>Trigger: Scheduled daily check at end of business day.<br/>Precondition: Patients have an assigned weekly attendance schedule.<br/>Postcondition: SMS reminder is sent to each absent patient.
+
+    %% 1.
+    Scheduler->>System: trigger daily absence check
+    %% 2.
+    System->>Database: get today's expected patients
+    %% 3.
+    Database-->>System: return patient list
+
+    loop for each patient
+        %% 4.
+        System->>Database: check if attendance recorded today
+        %% 5.
+        Database-->>System: return attendance status
+
+        opt absent AND 2nd consecutive miss
+            %% 6.
+            System->>SMS: send absence warning
+            %% 7.
+            SMS->>Patient: SMS notification
+        end
+    end
+
+    %% 8.
+    System-->>Scheduler: job complete

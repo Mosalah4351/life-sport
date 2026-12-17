@@ -1,0 +1,42 @@
+---
+title: "Register Patient — FR-01, FR-04, FR-09"
+---
+sequenceDiagram
+    autonumber
+
+    participant Receptionist
+    participant System
+    participant Database
+
+    Note over Receptionist,Database: SCENARIO - Register Patient (FR-01) + Company Contract Assignment (FR-04) + Treatment Program (FR-09)<br/>Trigger: Receptionist submits new patient form.<br/>Precondition: Receptionist is logged in.<br/>Postcondition: Patient is registered with assigned company contract (if applicable), treatment program, and QR code is available.
+
+    %% 1.
+    Receptionist->>System: submit new patient form
+    %% 2.
+    System->>Database: check if phone number already exists
+    %% 3.
+    Database-->>System: return duplicate status
+
+    alt phone already exists
+        %% 4.
+        System->>Receptionist: show duplicate error
+    else phone available
+        %% 5.
+        Receptionist->>System: select treatment program (FR-09)
+
+        opt patient has company sponsorship (FR-04)
+            %% 6.
+            Receptionist->>System: select company contract
+            %% 7.
+            System->>Database: verify contract is active
+            %% 8.
+            Database-->>System: return contract status
+        end
+
+        %% 9.
+        System->>Database: save patient record + program assignment + contract (if applicable)
+        %% 10.
+        System->>System: generate unique QR code
+        %% 11.
+        System->>Receptionist: confirm registration + display QR code
+    end

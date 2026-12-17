@@ -1,0 +1,55 @@
+---
+title: "Perform Check-In — FR-02, FR-03, FR-05, FR-06, FR-08"
+---
+sequenceDiagram
+    autonumber
+
+    participant Receptionist
+    participant Admin
+    participant Physiotherapist
+    participant System
+    participant Database
+
+    Note over Receptionist,Database: SCENARIO - Perform Check-In (FR-02 QR + FR-03 Manual) + Override (FR-05) + Clinical Alerts (FR-06) + Doctor Notes (FR-08)<br/>Trigger: Receptionist scans patient QR code or selects the patient manually.<br/>Precondition: Patient is registered in the system.<br/>Postcondition: If the check-in is approved, attendance is recorded, session balance is updated, and clinical alerts/doctor notes are displayed.
+
+    %% 1.
+    Receptionist->>System: scan QR or select patient (FR-02/FR-03)
+    %% 2.
+    System->>Database: verify patient registration + session balance (FR-02/FR-03)
+    %% 3.
+    Database-->>System: return patient + balance
+
+    alt session balance = 0
+        %% 4.
+        Receptionist->>System: request admin override (FR-05)
+        %% 5.
+        System->>Admin: notify override request (FR-05)
+        alt override approved
+            %% 6.
+            Admin->>System: approve override (FR-05)
+            %% 7.
+            System->>Database: record check-in with override note (FR-05)
+            %% 8.
+            System->>Receptionist: confirm check-in (override applied) (FR-05)
+        else no override
+            %% 9.
+            System->>Receptionist: block check-in, show refill prompt
+        end
+    else balance > 0
+        %% 10.
+        System->>Database: record attendance, deduct 1 session (FR-02/FR-03)
+        %% 11.
+        System->>Receptionist: confirm check-in + remaining balance (FR-02/FR-03)
+
+        alt clinical alerts exist (FR-06)
+            %% 12.
+            System->>Receptionist: display clinical alerts for patient (FR-06)
+        end
+
+        alt pending doctor notes exist (FR-08)
+            %% 13.
+            System->>Physiotherapist: display pending doctor notes for acknowledgment (FR-08)
+            %% 14.
+            Physiotherapist->>System: acknowledge doctor notes (FR-08)
+        end
+    end

@@ -150,7 +150,7 @@ const ReceptionistDashboard = () => {
                     </div>
                   </div>
                   <button
-                    onClick={() => navigate(`/patients/${checkin.patientId?._id}`)}
+                    onClick={() => navigate(`/dashboard/patients/${checkin.patientId?._id}`)}
                     className="text-xs text-primary-600 hover:underline font-semibold shrink-0"
                   >
                     {t('common.view')}
@@ -186,7 +186,7 @@ const ReceptionistDashboard = () => {
                       {p.sessionBalance} {t('dashboard.sessions_left', 'sessions')}
                     </span>
                     <button
-                      onClick={() => navigate(`/patients/${p._id}`)}
+                      onClick={() => navigate(`/dashboard/patients/${p._id}`)}
                       className="p-1.5 hover:bg-surface-100 rounded-md text-surface-400 hover:text-primary-600 transition-colors"
                     >
                       <ArrowRight className={`w-4 h-4 ${isRTL ? 'rotate-180' : ''}`} />

@@ -1,0 +1,13 @@
+{
+  "name": "lifesport",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Life Sport — Railway deploy entrypoint (backend lives in server/)",
+  "scripts": {
+    "postinstall": "cd server && npm ci --omit=dev",
+    "start": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

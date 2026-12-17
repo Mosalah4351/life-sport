@@ -84,7 +84,7 @@ const CheckinHistoryPage = () => {
               {history.map((ci) => (
                 <tr
                   key={ci._id}
-                  onClick={() => navigate(`/patients/${ci.patientId._id || ci.patientId}`)}
+                  onClick={() => navigate(`/dashboard/patients/${ci.patientId._id || ci.patientId}`)}
                   className="hover:bg-surface-50/50 transition-colors cursor-pointer"
                 >
                   <td className="px-6 py-4">
