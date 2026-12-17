@@ -10,6 +10,17 @@
 
 const authService = require('../services/AuthService');
 
+const IS_PROD = process.env.NODE_ENV === 'production';
+
+// In production the frontend (Vercel) and API (Railway) are on different sites,
+// so the refresh cookie must be SameSite=None; Secure to be sent cross-site.
+const REFRESH_COOKIE_OPTIONS = {
+  httpOnly: true,
+  secure: IS_PROD,
+  sameSite: IS_PROD ? 'none' : 'strict',
+  path: '/'
+};
+
 /**
  * Wrap async route handlers for error handling
  */
@@ -40,10 +51,7 @@ const login = asyncHandler(async (req, res) => {
   
   // Set refresh token in HttpOnly cookie
   res.cookie('refreshToken', result.refreshToken, {
-    httpOnly: true,
-    secure: process.env.NODE_ENV === 'production',
-    sameSite: 'strict',
-    path: '/',
+    ...REFRESH_COOKIE_OPTIONS,
     maxAge: 7 * 24 * 60 * 60 * 1000 // 7 days
   });
   
@@ -84,10 +92,8 @@ const logout = asyncHandler(async (req, res) => {
     await authService.logout(refreshToken);
   }
   
-  // Clear refresh token cookie
-  res.clearCookie('refreshToken', {
-    path: '/'
-  });
+  // Clear refresh token cookie (must match the options used when setting it)
+  res.clearCookie('refreshToken', REFRESH_COOKIE_OPTIONS);
   
   res.json({ success: true });
 });
