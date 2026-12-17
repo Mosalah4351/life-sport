@@ -1,0 +1,39 @@
+---
+title: "Login — FR-11, FR-10, FR-12"
+---
+sequenceDiagram
+    autonumber
+
+    participant User
+    participant System
+    participant Database
+
+    Note over User,Database: SCENARIO - Login (FR-11) + Role-Based Routing (FR-10 Admin, FR-12 Patient, + Physio Dashboard)<br/>Trigger: User submits phone number and password on the login screen.<br/>Precondition: User account exists in the system.<br/>Postcondition: Authenticated user is redirected to their role-specific dashboard or portal.
+
+    %% 1.
+    User->>System: enter phone + password
+    %% 2.
+    System->>Database: look up user account
+    %% 3.
+    Database-->>System: return user record + role
+
+    alt invalid credentials or account locked
+        %% 4.
+        System->>User: show error message
+    else success
+        %% 5.
+        System->>Database: create user session
+        %% 6.
+        System->>User: return login confirmation + role
+
+        alt role is Admin or Receptionist
+            %% 7.
+            System->>User: redirect to Admin Dashboard (FR-10)
+        else role is Physiotherapist
+            %% 8.
+            System->>User: redirect to Physiotherapist Dashboard
+        else role is Patient
+            %% 9.
+            System->>User: redirect to Patient Portal (FR-12)
+        end
+    end
