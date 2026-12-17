@@ -22,10 +22,15 @@ async function startServer() {
     const httpServer = http.createServer(app);
     
     // Initialize Socket.IO
+    const socketOrigins = (process.env.FRONTEND_URL || '')
+      .split(',')
+      .map((url) => url.trim().replace(/\/+$/, ''))
+      .filter(Boolean);
+
     const io = new Server(httpServer, {
       cors: {
         origin: [
-          process.env.FRONTEND_URL,
+          ...socketOrigins,
           'http://localhost:5173',
           'http://localhost:5174',
           'http://localhost:5175',
