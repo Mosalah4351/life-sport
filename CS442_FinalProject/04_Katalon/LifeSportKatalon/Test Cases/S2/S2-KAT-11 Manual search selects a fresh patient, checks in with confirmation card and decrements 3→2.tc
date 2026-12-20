@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-11 - Manual search selects a fresh patient, checks in with confirmation card and decrements 3→2</description>
+   <name>S2-KAT-11 Manual search selects a fresh patient, checks in with confirmation card and decrements 3→2</name>
+   <tag>CS442</tag>
+   <comment>S2-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2460ea65-d686-51d3-8422-ff3074d5df2b</testCaseGuid>
+</TestCaseEntity>

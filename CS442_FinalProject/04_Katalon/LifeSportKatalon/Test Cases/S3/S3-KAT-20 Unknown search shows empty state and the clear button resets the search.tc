@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S3-KAT-20 - Unknown search shows empty state and the clear button resets the search</description>
+   <name>S3-KAT-20 Unknown search shows empty state and the clear button resets the search</name>
+   <tag>CS442</tag>
+   <comment>S3-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7de3b6f1-5776-5890-9894-8f20f88a13e1</testCaseGuid>
+</TestCaseEntity>

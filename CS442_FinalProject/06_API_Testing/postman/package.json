@@ -1,0 +1,12 @@
+{
+  "name": "lifesport-cs442-postman",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Newman runner for the CS442 LifeSport Postman collection",
+  "scripts": {
+    "test": "node run_newman.js"
+  },
+  "devDependencies": {
+    "newman": "^6.2.1"
+  }
+}

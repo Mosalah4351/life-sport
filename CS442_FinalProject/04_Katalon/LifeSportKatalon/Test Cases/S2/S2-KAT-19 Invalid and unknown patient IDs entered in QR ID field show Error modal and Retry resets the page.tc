@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-19 - Invalid and unknown patient IDs entered in QR ID field show Error modal and Retry resets the page</description>
+   <name>S2-KAT-19 Invalid and unknown patient IDs entered in QR ID field show Error modal and Retry resets the page</name>
+   <tag>CS442</tag>
+   <comment>S2-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>18df09bb-7b04-5ba1-8658-03e4aac9886a</testCaseGuid>
+</TestCaseEntity>

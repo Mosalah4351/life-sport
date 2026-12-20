@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S3-KAT-15 - Search is not trimmed for whitespace and does not match non-name/phone fields</description>
+   <name>S3-KAT-15 Search is not trimmed for whitespace and does not match non-name -phone fields</name>
+   <tag>CS442</tag>
+   <comment>S3-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b91c9d10-968e-5579-81d4-356957f73ac8</testCaseGuid>
+</TestCaseEntity>

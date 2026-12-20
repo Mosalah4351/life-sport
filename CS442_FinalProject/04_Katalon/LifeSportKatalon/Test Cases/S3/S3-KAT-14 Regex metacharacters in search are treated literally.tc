@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S3-KAT-14 - Regex metacharacters in search are treated literally</description>
+   <name>S3-KAT-14 Regex metacharacters in search are treated literally</name>
+   <tag>CS442</tag>
+   <comment>S3-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>469ad7a3-c452-5a74-8bcd-8b6652cc60cc</testCaseGuid>
+</TestCaseEntity>

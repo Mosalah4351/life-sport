@@ -1,0 +1,134 @@
+[0.043s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "groovy.lang.GroovyClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-20 02:26:05.022 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\mosal\AppData\Local\Temp\codo\katalon\Katalon_Studio_Windows_64-11.8.0\configuration\org.eclipse.osgi\174\0\.cp\resources\logback\logback-execution.xml
+2026-12-20 02:26:05.031 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: D:\construction quality project\cs442\submission\04_Katalon\LifeSportKatalon\Include\config\log.properties
+2026-12-20 02:26:06.116 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/S3/S3-M1 Patient Registration & Validation
+2026-12-20 02:26:06.366 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Mohamed Salah Mohamed Saied
+2026-12-20 02:26:06.370 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = LifeSportKatalon
+2026-12-20 02:26:06.372 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = mosal - host.docker.internal
+2026-12-20 02:26:06.379 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-20 02:26:06.381 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.11
+2026-12-20 02:26:06.384 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.8.0
+2026-12-20 02:26:06.722 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:26:06.723 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-01 Registration page renders profile, billing and schedule sections with company -self-pay toggle
+2026-12-20 02:26:07.434 DEBUG e sections with company -self-pay toggle - 1: S3Cases.run("S3-KAT-01")
+2026-12-20 02:26:08.238 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:26:08.283 WARN  c.k.k.core.webui.driver.DriverFactory    - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+2026-12-20 02:26:08.381 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:26:12.726 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 2ee424df72dcc30aaa1896dd5230393f
+2026-12-20 02:26:12.729 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:26:12.731 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:26:12.739 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:26:12.755 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:26:13.129 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M1: Registration page renders profile, billing and schedule sections with company/self-pay toggle.
+2026-12-20 02:26:26.677 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-01 Registration page renders profile, billing and schedule sections with company -self-pay toggle
+2026-12-20 02:26:26.685 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:26:26.685 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-02 Empty submit shows Required -Invalid phone -Min 8 characters -Required errors and stays on page
+2026-12-20 02:26:26.731 DEBUG cters -Required errors and stays on page - 1: S3Cases.run("S3-KAT-02")
+2026-12-20 02:26:26.735 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:26:26.742 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:26:28.597 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 1a52d041671ae6197e5ed5c5d79826bb
+2026-12-20 02:26:28.600 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:26:28.601 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:26:28.602 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:26:28.604 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:26:28.731 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M1: Empty submit shows Required/Invalid phone/Min 8 characters/Required errors and stays on page.
+2026-12-20 02:26:37.636 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-02 Empty submit shows Required -Invalid phone -Min 8 characters -Required errors and stays on page
+2026-12-20 02:26:37.639 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:26:37.640 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-03 UI phone regex rejects short, wrong-prefix, +20 international and spaced formats
+2026-12-20 02:26:37.685 DEBUG ix, +20 international and spaced formats - 1: S3Cases.run("S3-KAT-03")
+2026-12-20 02:26:37.689 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:26:37.694 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:26:39.284 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = fa9931faa3786e7fa2e520a7c9b6fcb4
+2026-12-20 02:26:39.285 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:26:39.286 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:26:39.288 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:26:39.290 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:26:39.418 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M1: UI phone regex rejects short, wrong-prefix, +20 international and spaced formats.
+2026-12-20 02:27:02.121 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-03 UI phone regex rejects short, wrong-prefix, +20 international and spaced formats
+2026-12-20 02:27:02.131 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:27:02.131 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-04 Password BVA - 7 characters rejected with Min 8 characters, 8 characters accepted
+2026-12-20 02:27:02.197 DEBUG  Min 8 characters, 8 characters accepted - 1: S3Cases.run("S3-KAT-04")
+2026-12-20 02:27:02.201 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:27:02.210 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:27:04.221 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = ba836fa850861180f2ca651c9fb90e16
+2026-12-20 02:27:04.222 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:27:04.227 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:27:04.229 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:27:04.230 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:27:04.321 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M1: Password BVA - 7 characters rejected with Min 8 characters, 8 characters accepted and logs in.
+2026-12-20 02:27:16.869 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-04 Password BVA - 7 characters rejected with Min 8 characters, 8 characters accepted
+2026-12-20 02:27:16.874 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:27:16.874 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-05 Full registration navigates to profile with 300px QR, default active status and persisted fields
+2026-12-20 02:27:16.932 DEBUG fault active status and persisted fields - 1: S3Cases.run("S3-KAT-05")
+2026-12-20 02:27:16.937 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:27:16.941 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:27:18.520 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 88df280a5a79aa6bd467f22bf151181a
+2026-12-20 02:27:18.522 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:27:18.523 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:27:18.525 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:27:18.532 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:27:18.649 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M1: Full registration navigates to profile with 300px QR, default active status and persisted fields.
+2026-12-20 02:27:35.834 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-05 Full registration navigates to profile with 300px QR, default active status and persisted fields
+2026-12-20 02:27:35.839 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:27:35.839 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-06 Minimal required-only registration succeeds with server defaults
+2026-12-20 02:27:35.876 DEBUG gistration succeeds with server defaults - 1: S3Cases.run("S3-KAT-06")
+2026-12-20 02:27:35.886 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:27:35.890 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:27:37.575 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = e52c8b9d731256b51f7e08f3e99a77ca
+2026-12-20 02:27:37.580 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:27:37.583 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:27:37.584 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:27:37.585 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:27:37.680 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M1: Minimal required-only registration succeeds with server defaults.
+2026-12-20 02:27:47.097 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-06 Minimal required-only registration succeeds with server defaults
+2026-12-20 02:27:47.102 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:27:47.102 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-07 Day pills toggle correctly and minimum session limits 1 -1 -1 are accepted
+2026-12-20 02:27:47.152 DEBUG imum session limits 1 -1 -1 are accepted - 1: S3Cases.run("S3-KAT-07")
+2026-12-20 02:27:47.160 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:27:47.164 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:27:49.206 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 9cfb15a78e06a988a8cf04b16f3ce67e
+2026-12-20 02:27:49.207 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:27:49.208 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:27:49.208 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:27:49.209 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:27:49.297 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M1: Day pills toggle correctly and minimum session limits 1/1/1 are accepted.
+2026-12-20 02:28:04.092 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-07 Day pills toggle correctly and minimum session limits 1 -1 -1 are accepted
+2026-12-20 02:28:04.096 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:28:04.096 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-08 Native HTML5 min validation blocks negative self-pay and zero -negative limits before any API call
+2026-12-20 02:28:04.126 DEBUG ero -negative limits before any API call - 1: S3Cases.run("S3-KAT-08")
+2026-12-20 02:28:04.127 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:28:04.130 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:28:05.664 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = db805f7ad4b691d6121458d4cda16daf
+2026-12-20 02:28:05.666 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:28:05.666 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:28:05.667 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:28:05.667 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:28:05.780 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M1: Native HTML5 min validation blocks negative self-pay and zero/negative limits before any API call.
+2026-12-20 02:28:21.037 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-08 Native HTML5 min validation blocks negative self-pay and zero -negative limits before any API call
+2026-12-20 02:28:21.043 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:28:21.043 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-09 Duplicate phone shows amber warning and Cancel dismisses it without creating a patient
+2026-12-20 02:28:21.084 DEBUG  dismisses it without creating a patient - 1: S3Cases.run("S3-KAT-09")
+2026-12-20 02:28:21.086 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:28:21.090 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:28:22.451 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 9146bdbb3f09ee0a07155e6e4f4297a5
+2026-12-20 02:28:22.452 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:28:22.453 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:28:22.454 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:28:22.454 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:28:22.544 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M1: Duplicate phone shows amber warning and Cancel dismisses it without creating a patient.
+2026-12-20 02:28:30.984 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-09 Duplicate phone shows amber warning and Cancel dismisses it without creating a patient
+2026-12-20 02:28:30.988 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:28:30.988 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-10 Confirmed duplicate Continue currently fails with E11000 duplicate key error (defect)
+2026-12-20 02:28:31.023 DEBUG with E11000 duplicate key error (defect) - 1: S3Cases.run("S3-KAT-10")
+2026-12-20 02:28:31.026 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:28:31.029 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:28:32.375 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 87e56e711ebf063fccfe2bbf41a24153
+2026-12-20 02:28:32.377 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:28:32.378 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:28:32.378 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:28:32.378 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:28:32.477 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M1: Confirmed duplicate Continue currently fails with E11000 duplicate key error (documented defect).
+2026-12-20 02:28:40.214 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-10 Confirmed duplicate Continue currently fails with E11000 duplicate key error (defect)
+2026-12-20 02:28:40.251 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-20 02:28:40.251 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/S3/S3-M1 Patient Registration & Validation
+2026-12-20 02:28:40.252 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

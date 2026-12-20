@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-04 - Fresh zero_balance alert shows critical refill message and can be dismissed from the popover</description>
+   <name>S2-KAT-04 Fresh zero_balance alert shows critical refill message and can be dismissed from the popover</name>
+   <tag>CS442</tag>
+   <comment>S2-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9eb92b74-026d-565b-9431-4812c6d209e8</testCaseGuid>
+</TestCaseEntity>

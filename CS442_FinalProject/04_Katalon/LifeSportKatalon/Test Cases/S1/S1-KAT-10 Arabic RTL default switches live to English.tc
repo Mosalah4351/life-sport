@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S1-KAT-10 - Arabic RTL default switches live to English</description>
+   <name>S1-KAT-10 Arabic RTL default switches live to English</name>
+   <tag>CS442</tag>
+   <comment>S1-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2c4beff1-14ba-5fdb-a37f-43d640707cff</testCaseGuid>
+</TestCaseEntity>

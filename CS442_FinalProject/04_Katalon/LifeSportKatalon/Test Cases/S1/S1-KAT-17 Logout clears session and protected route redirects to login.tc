@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S1-KAT-17 - Logout clears session and protected route redirects to login</description>
+   <name>S1-KAT-17 Logout clears session and protected route redirects to login</name>
+   <tag>CS442</tag>
+   <comment>S1-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4d47d819-e4f4-5a5c-a180-b7d981e5523e</testCaseGuid>
+</TestCaseEntity>

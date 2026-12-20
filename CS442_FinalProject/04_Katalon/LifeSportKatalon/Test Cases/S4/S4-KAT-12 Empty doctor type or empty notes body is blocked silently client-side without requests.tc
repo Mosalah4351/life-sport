@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-12 - Empty doctor type or empty notes body is blocked silently client-side without requests</description>
+   <name>S4-KAT-12 Empty doctor type or empty notes body is blocked silently client-side without requests</name>
+   <tag>CS442</tag>
+   <comment>S4-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>99c5b45c-71ce-523c-9508-ba005d388047</testCaseGuid>
+</TestCaseEntity>

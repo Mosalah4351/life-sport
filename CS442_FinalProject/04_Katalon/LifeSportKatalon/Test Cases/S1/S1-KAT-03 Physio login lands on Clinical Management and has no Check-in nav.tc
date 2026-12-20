@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S1-KAT-03 - Physio login lands on Clinical Management and has no Check-in nav</description>
+   <name>S1-KAT-03 Physio login lands on Clinical Management and has no Check-in nav</name>
+   <tag>CS442</tag>
+   <comment>S1-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>eee8a6c1-1186-5432-a930-338066e6ec59</testCaseGuid>
+</TestCaseEntity>

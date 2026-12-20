@@ -1,0 +1,16 @@
+{
+  "name": "lifesport-cs442-api-jest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CS442 Postman + Jest API tests for LifeSport (S1-S4)",
+  "scripts": {
+    "test": "jest --runInBand --forceExit",
+    "test:S1": "jest tests/S1 --runInBand --forceExit",
+    "test:S2": "jest tests/S2 --runInBand --forceExit",
+    "test:S3": "jest tests/S3 --runInBand --forceExit",
+    "test:S4": "jest tests/S4 --runInBand --forceExit"
+  },
+  "devDependencies": {
+    "jest": "29.7.0"
+  }
+}

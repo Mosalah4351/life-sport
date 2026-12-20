@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S3-KAT-01 - Registration page renders profile, billing and schedule sections with company/self-pay toggle</description>
+   <name>S3-KAT-01 Registration page renders profile, billing and schedule sections with company -self-pay toggle</name>
+   <tag>CS442</tag>
+   <comment>S3-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b35d6030-97e0-5c83-9e64-e8ea1f57eec5</testCaseGuid>
+</TestCaseEntity>

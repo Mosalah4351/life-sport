@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-10 - Invalid treatment modality or zero duration is rejected silently; a valid edit then saves</description>
+   <name>S4-KAT-10 Invalid treatment modality or zero duration is rejected silently; a valid edit then saves</name>
+   <tag>CS442</tag>
+   <comment>S4-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>244ae21b-fc0f-5038-ad44-aada40b8d612</testCaseGuid>
+</TestCaseEntity>

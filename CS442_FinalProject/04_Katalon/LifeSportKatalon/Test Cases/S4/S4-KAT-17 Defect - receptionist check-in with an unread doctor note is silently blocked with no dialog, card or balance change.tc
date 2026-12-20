@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-17 - Defect: receptionist check-in with an unread doctor note is silently blocked with no dialog, card or balance change</description>
+   <name>S4-KAT-17 Defect - receptionist check-in with an unread doctor note is silently blocked with no dialog, card or balance change</name>
+   <tag>CS442</tag>
+   <comment>S4-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>94d6da25-1712-587e-ad18-6d8dff5fe2a8</testCaseGuid>
+</TestCaseEntity>

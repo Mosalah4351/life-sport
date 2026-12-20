@@ -1,0 +1,138 @@
+[0.034s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "groovy.lang.GroovyClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-20 02:15:13.063 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\mosal\AppData\Local\Temp\codo\katalon\Katalon_Studio_Windows_64-11.8.0\configuration\org.eclipse.osgi\174\0\.cp\resources\logback\logback-execution.xml
+2026-12-20 02:15:13.068 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: D:\construction quality project\cs442\submission\04_Katalon\LifeSportKatalon\Include\config\log.properties
+2026-12-20 02:15:14.284 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/S1/S1-M2 Password Change & Session Security
+2026-12-20 02:15:14.519 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Mohamed Salah Mohamed Saied
+2026-12-20 02:15:14.521 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = LifeSportKatalon
+2026-12-20 02:15:14.527 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = mosal - host.docker.internal
+2026-12-20 02:15:14.530 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-20 02:15:14.531 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.11
+2026-12-20 02:15:14.533 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.8.0
+2026-12-20 02:15:14.865 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:15:14.865 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-11 Change Password modal validates empty fields and resets after X
+2026-12-20 02:15:15.533 DEBUG alidates empty fields and resets after X - 1: S1Cases.run("S1-KAT-11")
+2026-12-20 02:15:16.432 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:15:16.478 WARN  c.k.k.core.webui.driver.DriverFactory    - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+2026-12-20 02:15:16.569 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:15:20.396 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 9f5f6c3d5f5e91db419a3cffd1ade0a7
+2026-12-20 02:15:20.404 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:15:20.406 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:15:20.409 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:15:20.424 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:15:20.698 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Change Password modal opens from the user menu; empty submit is rejected and closing with X resets the form.
+2026-12-20 02:15:52.484 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: dialog[open] p.text-red-500'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:15:54.464 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-11 Change Password modal validates empty fields and resets after X
+2026-12-20 02:15:54.471 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:15:54.471 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-12 New password under 6 characters is rejected client-side
+2026-12-20 02:15:54.524 DEBUG der 6 characters is rejected client-side - 1: S1Cases.run("S1-KAT-12")
+2026-12-20 02:15:54.530 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:15:54.537 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:15:56.414 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = ab93cb888d48ab4192991a83f9d4ed18
+2026-12-20 02:15:56.416 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:15:56.418 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:15:56.423 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:15:56.426 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:15:56.567 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - New password below 6 characters is rejected client-side.
+2026-12-20 02:16:21.510 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: dialog[open] .bg-emerald-50'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:16:23.236 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-12 New password under 6 characters is rejected client-side
+2026-12-20 02:16:23.240 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:16:23.240 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-13 Six-character new password fails server minimum of 8
+2026-12-20 02:16:23.292 DEBUG r new password fails server minimum of 8 - 1: S1Cases.run("S1-KAT-13")
+2026-12-20 02:16:23.295 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:16:23.304 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:16:24.950 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 2b7ce9c32d04310067641c9dc0b92456
+2026-12-20 02:16:24.952 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:16:24.952 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:16:24.953 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:16:24.955 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:16:25.054 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Six-character new password passes the client check but fails the server minimum of 8 characters.
+2026-12-20 02:16:50.954 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: dialog[open] .bg-emerald-50'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:16:52.829 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-13 Six-character new password fails server minimum of 8
+2026-12-20 02:16:52.835 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:16:52.835 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-14 Mismatched confirmation blocks password change
+2026-12-20 02:16:52.892 DEBUG ched confirmation blocks password change - 1: S1Cases.run("S1-KAT-14")
+2026-12-20 02:16:52.898 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:16:52.903 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:16:54.766 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 8e07eb798b861524a1b146f69e7bab6b
+2026-12-20 02:16:54.767 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:16:54.768 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:16:54.768 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:16:54.774 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:16:54.898 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Mismatched confirmation blocks password change.
+2026-12-20 02:17:23.339 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: dialog[open] .bg-emerald-50'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:17:24.975 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-14 Mismatched confirmation blocks password change
+2026-12-20 02:17:24.983 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:17:24.983 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-15 Wrong current password surfaces server error
+2026-12-20 02:17:25.035 DEBUG g current password surfaces server error - 1: S1Cases.run("S1-KAT-15")
+2026-12-20 02:17:25.039 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:17:25.044 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:17:27.017 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 121f6e5f48d23b38c95d023f4bafd8cb
+2026-12-20 02:17:27.018 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:17:27.019 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:17:27.019 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:17:27.020 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:17:27.156 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Wrong current password surfaces the server error and closing the modal keeps the session.
+2026-12-20 02:17:53.358 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-15 Wrong current password surfaces server error
+2026-12-20 02:17:53.366 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:17:53.367 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-16 Valid password change round-trips old fail and new login
+2026-12-20 02:17:53.442 DEBUG hange round-trips old fail and new login - 1: S1Cases.run("S1-KAT-16")
+2026-12-20 02:17:53.446 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:17:53.456 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:17:55.208 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = b05e1344046904107fa7b04a97e05963
+2026-12-20 02:17:55.209 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:17:55.210 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:17:55.211 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:17:55.212 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:17:55.355 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Valid password change succeeds; after logout the old password fails and the new password logs in.
+2026-12-20 02:18:29.632 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-16 Valid password change round-trips old fail and new login
+2026-12-20 02:18:29.638 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:18:29.638 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-17 Logout clears session and protected route redirects to login
+2026-12-20 02:18:29.690 DEBUG n and protected route redirects to login - 1: S1Cases.run("S1-KAT-17")
+2026-12-20 02:18:29.693 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:18:29.696 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:18:31.295 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = f33a5363808b7f357f9f6134007dc059
+2026-12-20 02:18:31.296 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:18:31.297 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:18:31.298 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:18:31.298 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:18:31.384 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Logout clears local session and a protected route redirects back to login.
+2026-12-20 02:18:40.390 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-17 Logout clears session and protected route redirects to login
+2026-12-20 02:18:40.396 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:18:40.397 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-18 Patient changes password from portal key icon
+2026-12-20 02:18:40.433 DEBUG nt changes password from portal key icon - 1: S1Cases.run("S1-KAT-18")
+2026-12-20 02:18:40.436 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:18:40.439 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:18:41.964 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = c9bc23197cc2cd99013496b2c293b116
+2026-12-20 02:18:41.964 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:18:41.966 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:18:41.966 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:18:41.967 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:18:42.043 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Patient changes password from the portal key icon and logs in with the new password.
+2026-12-20 02:19:01.497 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-18 Patient changes password from portal key icon
+2026-12-20 02:19:01.512 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:19:01.512 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-19 Reusing the current password is accepted
+2026-12-20 02:19:01.550 DEBUG Reusing the current password is accepted - 1: S1Cases.run("S1-KAT-19")
+2026-12-20 02:19:01.553 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:19:01.558 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:19:03.053 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 4ddc8601ea44f88b2960321253f05da1
+2026-12-20 02:19:03.055 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:19:03.056 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:19:03.057 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:19:03.062 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:19:03.155 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Reusing the current password is accepted (no password-history rule).
+2026-12-20 02:19:25.053 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-19 Reusing the current password is accepted
+2026-12-20 02:19:25.061 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:19:25.061 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-20 After password change session stays active and new API login works
+2026-12-20 02:19:25.100 DEBUG ion stays active and new API login works - 1: S1Cases.run("S1-KAT-20")
+2026-12-20 02:19:25.104 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:19:25.109 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:19:26.738 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 4b1db46d3c9b04c28ac8d121fbec3190
+2026-12-20 02:19:26.739 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:19:26.740 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:19:26.741 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:19:26.743 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:19:26.828 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - After a successful change the user stays signed in and the new password works for a fresh API login.
+2026-12-20 02:19:51.753 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-20 After password change session stays active and new API login works
+2026-12-20 02:19:51.809 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-20 02:19:51.809 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/S1/S1-M2 Password Change & Session Security
+2026-12-20 02:19:51.809 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

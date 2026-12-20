@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S3-KAT-09 - Duplicate phone shows amber warning and Cancel dismisses it without creating a patient</description>
+   <name>S3-KAT-09 Duplicate phone shows amber warning and Cancel dismisses it without creating a patient</name>
+   <tag>CS442</tag>
+   <comment>S3-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d7bf42bc-601f-55ab-9653-a7e156e78b3c</testCaseGuid>
+</TestCaseEntity>

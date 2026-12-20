@@ -1,0 +1,1458 @@
+{
+  "stats": {
+    "suites": 8,
+    "tests": 80,
+    "passes": 80,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-12-20T00:38:03.582Z",
+    "end": "2026-12-20T00:47:10.770Z",
+    "duration": 547188
+  },
+  "tests": [
+    {
+      "title": "S1-SEL-01 Default login page renders Arabic RTL",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-01 Default login page renders Arabic RTL",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1225,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-02 Language toggle switches to English and persists after reload",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-02 Language toggle switches to English and persists after reload",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1441,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-03 Password visibility toggle reveals and re-hides the typed password",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-03 Password visibility toggle reveals and re-hides the typed password",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1753,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-04 Admin login redirects to Operations Center and stores an HttpOnly-backed session",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-04 Admin login redirects to Operations Center and stores an HttpOnly-backed session",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1949,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-05 Physio login redirects to Clinical Management",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-05 Physio login redirects to Clinical Management",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1686,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-06 Patient login redirects to the read-only portal",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-06 Patient login redirects to the read-only portal",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1603,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-07 E.164 phone notation logs in and is normalised to local format",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-07 E.164 phone notation logs in and is normalised to local format",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1606,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-08 Wrong password for a disposable staff account shows a generic error",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-08 Wrong password for a disposable staff account shows a generic error",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1468,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-09 Five wrong passwords lock a disposable account even for the next correct password",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-09 Five wrong passwords lock a disposable account even for the next correct password",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 3642,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-10 Deactivated staff account is refused with the inactive-account message",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-10 Deactivated staff account is refused with the inactive-account message",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1460,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-11 Change Password modal validates empty fields and resets after closing with X",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-11 Change Password modal validates empty fields and resets after closing with X",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 10153,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-12 New password shorter than 6 characters is rejected client-side",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-12 New password shorter than 6 characters is rejected client-side",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 9908,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-13 Six-character new password passes client check but fails the server minimum of 8",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-13 Six-character new password passes client check but fails the server minimum of 8",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 14066,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-14 Mismatched confirmation blocks the password change",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-14 Mismatched confirmation blocks the password change",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 9770,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-15 Wrong current password surfaces the server error",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-15 Wrong current password surfaces the server error",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 10554,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-16 Valid password change succeeds, old password fails and new password logs in",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-16 Valid password change succeeds, old password fails and new password logs in",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 15668,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-17 Password change revokes the refresh session while the current page stays signed in",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-17 Password change revokes the refresh session while the current page stays signed in",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 11723,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-18 Tampered access token is silently refreshed using the HttpOnly cookie",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-18 Tampered access token is silently refreshed using the HttpOnly cookie",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 2534,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-19 Logout clears local session and protected routes redirect to login",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-19 Logout clears local session and protected routes redirect to login",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 6210,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-20 Patient changes password from the portal key icon and signs in with it",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-20 Patient changes password from the portal key icon and signs in with it",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 3880,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-01 Admin bell shows active alert badge, opens Notifications popover and clears badge on click",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-01 Admin bell shows active alert badge, opens Notifications popover and clears badge on click",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 3349,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-02 Dismiss on a fresh low_balance alert removes the row and stores resolutionAction dismissed",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-02 Dismiss on a fresh low_balance alert removes the row and stores resolutionAction dismissed",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 4588,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-03 Toast Acknowledge removes the toast and keeps an acknowledged row in the popover without actions",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-03 Toast Acknowledge removes the toast and keeps an acknowledged row in the popover without actions",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 3378,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-04 Fresh zero_balance alert shows critical refill message and can be dismissed from the popover",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-04 Fresh zero_balance alert shows critical refill message and can be dismissed from the popover",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 4602,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-05 Popover caps at 5 rows and bell badge caps at 9+ when more than 9 alerts are active",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-05 Popover caps at 5 rows and bell badge caps at 9+ when more than 9 alerts are active",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 5546,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-06 Physio notifications are scoped to clinical alerts and hide fresh balance alerts",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-06 Physio notifications are scoped to clinical alerts and hide fresh balance alerts",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 2739,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-07 Patient portal has no notification bell or popover",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-07 Patient portal has no notification bell or popover",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 2054,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-08 Receptionist catches up a newly created alert on page reload (no live socket push room)",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-08 Receptionist catches up a newly created alert on page reload (no live socket push room)",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 6438,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-09 Absence alert offers Contacted (not Dismiss) and resolves as contacted from the popover",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-09 Absence alert offers Contacted (not Dismiss) and resolves as contacted from the popover",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 4647,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-10 Catch-up on login loads only active alerts and excludes an alert resolved via API",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-10 Catch-up on login loads only active alerts and excludes an alert resolved via API",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 3541,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-11 Manual search selects a fresh patient, checks in with confirmation card and decrements 3→2",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-11 Manual search selects a fresh patient, checks in with confirmation card and decrements 3→2",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 8569,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-12 Zero balance patient is blocked with Insufficient balance dialog and unknown search shows no results",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-12 Zero balance patient is blocked with Insufficient balance dialog and unknown search shows no results",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 9101,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-13 Tab toggle exposes QR patient ID input and QR check-in records method qr",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-13 Tab toggle exposes QR patient ID input and QR check-in records method qr",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 10123,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-14 On-hold warning requires a reason: Cancel leaves balance intact, Confirm override succeeds and audits",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-14 On-hold warning requires a reason: Cancel leaves balance intact, Confirm override succeeds and audits",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 17085,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-15 Daily, weekly and monthly limit warnings all render and override audit records all conditions",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-15 Daily, weekly and monthly limit warnings all render and override audit records all conditions",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 13830,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-16 Duplicate check-in within 5 seconds returns success duplicate without decrement; after 5.2s it decrements",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-16 Duplicate check-in within 5 seconds returns success duplicate without decrement; after 5.2s it decrements",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 16571,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-17 Admin check-in opens Clinical Requirements modal with clinical note and proceeds to session",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-17 Admin check-in opens Clinical Requirements modal with clinical note and proceeds to session",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 10136,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-18 Unread doctor note blocks admin check-in until acknowledged, then Proceed and re-check-in succeed",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-18 Unread doctor note blocks admin check-in until acknowledged, then Proceed and re-check-in succeed",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 16197,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-19 Invalid and unknown patient IDs entered in QR ID field show Error modal and Retry resets the page",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-19 Invalid and unknown patient IDs entered in QR ID field show Error modal and Retry resets the page",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 13242,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-20 Check-in below the daily limit after guard window succeeds without warning dialog",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-20 Check-in below the daily limit after guard window succeeds without warning dialog",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 11554,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-01 Registration page renders profile, billing and schedule sections with company/self-pay toggle",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-01 Registration page renders profile, billing and schedule sections with company/self-pay toggle",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 2230,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-02 Empty submit shows Required/Invalid phone/Min 8 characters/Required errors and stays on page",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-02 Empty submit shows Required/Invalid phone/Min 8 characters/Required errors and stays on page",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 1752,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-03 UI phone regex rejects short, wrong-prefix, +20 international and spaced formats",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-03 UI phone regex rejects short, wrong-prefix, +20 international and spaced formats",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 2993,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-04 Password BVA: 7 characters rejected with Min 8 characters, 8 characters accepted",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-04 Password BVA: 7 characters rejected with Min 8 characters, 8 characters accepted",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 2405,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-05 Full registration navigates to profile with 300px QR, default active status and persisted fields",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-05 Full registration navigates to profile with 300px QR, default active status and persisted fields",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 3041,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-06 Minimal required-only registration succeeds with server defaults",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-06 Minimal required-only registration succeeds with server defaults",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 2082,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-07 Day pills toggle correctly and minimum session limits 1/1/1 are accepted",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-07 Day pills toggle correctly and minimum session limits 1/1/1 are accepted",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 2700,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-08 Native HTML5 min validation blocks negative self-pay and zero/negative limits before any API call",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-08 Native HTML5 min validation blocks negative self-pay and zero/negative limits before any API call",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 3440,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-09 Duplicate phone shows amber warning and Cancel dismisses it without creating a patient",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-09 Duplicate phone shows amber warning and Cancel dismisses it without creating a patient",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 1998,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-10 Confirmed duplicate Continue currently fails with E11000 duplicate key error (defect)",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-10 Confirmed duplicate Continue currently fails with E11000 duplicate key error (defect)",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 2087,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-11 Patients list renders controls/stats and our fixture row with all table columns",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-11 Patients list renders controls/stats and our fixture row with all table columns",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 6725,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-12 Name search is case-insensitive substring",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-12 Name search is case-insensitive substring",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 8441,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-13 Phone search matches full number and partial digits",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-13 Phone search matches full number and partial digits",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 6615,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-14 Regex metacharacters in search are treated literally",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-14 Regex metacharacters in search are treated literally",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 7622,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-15 Search is not trimmed for whitespace and does not match non-name/phone fields",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-15 Search is not trimmed for whitespace and does not match non-name/phone fields",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 7555,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-16 Active tab shows only active patients and includes our active fixtures",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-16 Active tab shows only active patients and includes our active fixtures",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 3506,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-17 Suspended tab maps to on_hold and shows only suspended patients",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-17 Suspended tab maps to on_hold and shows only suspended patients",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 3000,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-18 Inactive tab maps to discharged and shows only inactive patients",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-18 Inactive tab maps to discharged and shows only inactive patients",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 2933,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-19 Search text and status tab combine with AND semantics",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-19 Search text and status tab combine with AND semantics",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 6662,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-20 Unknown search shows empty state and the clear button resets the search",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-20 Unknown search shows empty state and the clear button resets the search",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 8722,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-01 Admin patient profile shows Clinical Notes empty state and Add/Cancel form toggle",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-01 Admin patient profile shows Clinical Notes empty state and Add/Cancel form toggle",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 1560,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-02 Physio adds a default-severity clinical note and it renders with an Information badge",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-02 Physio adds a default-severity clinical note and it renders with an Information badge",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 1788,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-03 Admin adds warning and critical notes and both render with their severity badges",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-03 Admin adds warning and critical notes and both render with their severity badges",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 2426,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-04 Empty clinical note body is blocked silently client-side with no request and no error",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-04 Empty clinical note body is blocked silently client-side with no request and no error",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 1643,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-05 Quirk: whitespace-only clinical note body is accepted and saved as spaces",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-05 Quirk: whitespace-only clinical note body is accepted and saved as spaces",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 1739,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-06 Quirk: Cancel retains clinical note draft body and severity when the form is reopened",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-06 Quirk: Cancel retains clinical note draft body and severity when the form is reopened",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 1728,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-07 Deactivated clinical notes are hidden in the UI while active notes remain visible",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-07 Deactivated clinical notes are hidden in the UI while active notes remain visible",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 1528,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-08 Receptionist patient profile hides Clinical Notes, Doctor Visit Notes and Treatment Program cards",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-08 Receptionist patient profile hides Clinical Notes, Doctor Visit Notes and Treatment Program cards",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 1370,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-09 Admin adds two treatment modalities via UI and view mode lists them with durations",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-09 Admin adds two treatment modalities via UI and view mode lists them with durations",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 2413,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-10 Invalid treatment modality or zero duration is rejected silently; a valid edit then saves",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-10 Invalid treatment modality or zero duration is rejected silently; a valid edit then saves",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 2618,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-11 Admin adds a full doctor visit note via UI; card shows Unread badge, details and Instructions, API forces unacknowledged",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-11 Admin adds a full doctor visit note via UI; card shows Unread badge, details and Instructions, API forces unacknowledged",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 2521,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-12 Empty doctor type or empty notes body is blocked silently client-side without requests",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-12 Empty doctor type or empty notes body is blocked silently client-side without requests",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 2034,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-13 Doctor visit form Cancel works and a minimal note without instructions renders without an Instructions line",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-13 Doctor visit form Cancel works and a minimal note without instructions renders without an Instructions line",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 2250,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-14 Unread doctor note opens blocking Clinical Requirements modal; Acknowledge enables Proceed which only closes the dialog",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-14 Unread doctor note opens blocking Clinical Requirements modal; Acknowledge enables Proceed which only closes the dialog",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 9258,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-15 Reselecting the same patient after acknowledgment completes check-in and View Profile navigates to the profile",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-15 Reselecting the same patient after acknowledgment completes check-in and View Profile navigates to the profile",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 13864,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-16 Next Check-in resets state and a second patient with an unread note gets the blocking modal again",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-16 Next Check-in resets state and a second patient with an unread note gets the blocking modal again",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 20862,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-17 Defect: receptionist check-in with an unread doctor note is silently blocked with no dialog, card or balance change",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-17 Defect: receptionist check-in with an unread doctor note is silently blocked with no dialog, card or balance change",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 7862,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-18 Zero balance takes precedence over unread note and shows Check-in Blocked dialog with Close",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-18 Zero balance takes precedence over unread note and shows Check-in Blocked dialog with Close",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 7812,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-19 Successful check-in with acknowledged note, clinical note and treatment opens informational modal without Action Required",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-19 Successful check-in with acknowledged note, clinical note and treatment opens informational modal without Action Required",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 9090,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-20 Quirk: manual search no-match shows raw common.no_results key; clean patient checks in without any clinical modal",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-20 Quirk: manual search no-match shows raw common.no_results key; clean patient checks in without any clinical modal",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 8919,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    }
+  ],
+  "pending": [],
+  "failures": [],
+  "passes": [
+    {
+      "title": "S1-SEL-01 Default login page renders Arabic RTL",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-01 Default login page renders Arabic RTL",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1225,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-02 Language toggle switches to English and persists after reload",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-02 Language toggle switches to English and persists after reload",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1441,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-03 Password visibility toggle reveals and re-hides the typed password",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-03 Password visibility toggle reveals and re-hides the typed password",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1753,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-04 Admin login redirects to Operations Center and stores an HttpOnly-backed session",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-04 Admin login redirects to Operations Center and stores an HttpOnly-backed session",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1949,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-05 Physio login redirects to Clinical Management",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-05 Physio login redirects to Clinical Management",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1686,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-06 Patient login redirects to the read-only portal",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-06 Patient login redirects to the read-only portal",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1603,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-07 E.164 phone notation logs in and is normalised to local format",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-07 E.164 phone notation logs in and is normalised to local format",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1606,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-08 Wrong password for a disposable staff account shows a generic error",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-08 Wrong password for a disposable staff account shows a generic error",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1468,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-09 Five wrong passwords lock a disposable account even for the next correct password",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-09 Five wrong passwords lock a disposable account even for the next correct password",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 3642,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-10 Deactivated staff account is refused with the inactive-account message",
+      "fullTitle": "S1-M1 Login & Account Lockout — Selenium S1-SEL-10 Deactivated staff account is refused with the inactive-account message",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\login.test.js",
+      "duration": 1460,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-11 Change Password modal validates empty fields and resets after closing with X",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-11 Change Password modal validates empty fields and resets after closing with X",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 10153,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-12 New password shorter than 6 characters is rejected client-side",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-12 New password shorter than 6 characters is rejected client-side",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 9908,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-13 Six-character new password passes client check but fails the server minimum of 8",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-13 Six-character new password passes client check but fails the server minimum of 8",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 14066,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-14 Mismatched confirmation blocks the password change",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-14 Mismatched confirmation blocks the password change",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 9770,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-15 Wrong current password surfaces the server error",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-15 Wrong current password surfaces the server error",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 10554,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-16 Valid password change succeeds, old password fails and new password logs in",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-16 Valid password change succeeds, old password fails and new password logs in",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 15668,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-17 Password change revokes the refresh session while the current page stays signed in",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-17 Password change revokes the refresh session while the current page stays signed in",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 11723,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-18 Tampered access token is silently refreshed using the HttpOnly cookie",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-18 Tampered access token is silently refreshed using the HttpOnly cookie",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 2534,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-19 Logout clears local session and protected routes redirect to login",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-19 Logout clears local session and protected routes redirect to login",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 6210,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S1-SEL-20 Patient changes password from the portal key icon and signs in with it",
+      "fullTitle": "S1-M2 Password Change & Session Security — Selenium S1-SEL-20 Patient changes password from the portal key icon and signs in with it",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S1\\password-session.test.js",
+      "duration": 3880,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-01 Admin bell shows active alert badge, opens Notifications popover and clears badge on click",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-01 Admin bell shows active alert badge, opens Notifications popover and clears badge on click",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 3349,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-02 Dismiss on a fresh low_balance alert removes the row and stores resolutionAction dismissed",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-02 Dismiss on a fresh low_balance alert removes the row and stores resolutionAction dismissed",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 4588,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-03 Toast Acknowledge removes the toast and keeps an acknowledged row in the popover without actions",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-03 Toast Acknowledge removes the toast and keeps an acknowledged row in the popover without actions",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 3378,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-04 Fresh zero_balance alert shows critical refill message and can be dismissed from the popover",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-04 Fresh zero_balance alert shows critical refill message and can be dismissed from the popover",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 4602,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-05 Popover caps at 5 rows and bell badge caps at 9+ when more than 9 alerts are active",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-05 Popover caps at 5 rows and bell badge caps at 9+ when more than 9 alerts are active",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 5546,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-06 Physio notifications are scoped to clinical alerts and hide fresh balance alerts",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-06 Physio notifications are scoped to clinical alerts and hide fresh balance alerts",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 2739,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-07 Patient portal has no notification bell or popover",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-07 Patient portal has no notification bell or popover",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 2054,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-08 Receptionist catches up a newly created alert on page reload (no live socket push room)",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-08 Receptionist catches up a newly created alert on page reload (no live socket push room)",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 6438,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-09 Absence alert offers Contacted (not Dismiss) and resolves as contacted from the popover",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-09 Absence alert offers Contacted (not Dismiss) and resolves as contacted from the popover",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 4647,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-10 Catch-up on login loads only active alerts and excludes an alert resolved via API",
+      "fullTitle": "S2-M1 In-App Alerts Lifecycle — Selenium S2-SEL-10 Catch-up on login loads only active alerts and excludes an alert resolved via API",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\alerts.test.js",
+      "duration": 3541,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-11 Manual search selects a fresh patient, checks in with confirmation card and decrements 3→2",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-11 Manual search selects a fresh patient, checks in with confirmation card and decrements 3→2",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 8569,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-12 Zero balance patient is blocked with Insufficient balance dialog and unknown search shows no results",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-12 Zero balance patient is blocked with Insufficient balance dialog and unknown search shows no results",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 9101,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-13 Tab toggle exposes QR patient ID input and QR check-in records method qr",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-13 Tab toggle exposes QR patient ID input and QR check-in records method qr",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 10123,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-14 On-hold warning requires a reason: Cancel leaves balance intact, Confirm override succeeds and audits",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-14 On-hold warning requires a reason: Cancel leaves balance intact, Confirm override succeeds and audits",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 17085,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-15 Daily, weekly and monthly limit warnings all render and override audit records all conditions",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-15 Daily, weekly and monthly limit warnings all render and override audit records all conditions",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 13830,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-16 Duplicate check-in within 5 seconds returns success duplicate without decrement; after 5.2s it decrements",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-16 Duplicate check-in within 5 seconds returns success duplicate without decrement; after 5.2s it decrements",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 16571,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-17 Admin check-in opens Clinical Requirements modal with clinical note and proceeds to session",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-17 Admin check-in opens Clinical Requirements modal with clinical note and proceeds to session",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 10136,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-18 Unread doctor note blocks admin check-in until acknowledged, then Proceed and re-check-in succeed",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-18 Unread doctor note blocks admin check-in until acknowledged, then Proceed and re-check-in succeed",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 16197,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-19 Invalid and unknown patient IDs entered in QR ID field show Error modal and Retry resets the page",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-19 Invalid and unknown patient IDs entered in QR ID field show Error modal and Retry resets the page",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 13242,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S2-SEL-20 Check-in below the daily limit after guard window succeeds without warning dialog",
+      "fullTitle": "S2-M2 Manual Check-In, Limits & Overrides — Selenium S2-SEL-20 Check-in below the daily limit after guard window succeeds without warning dialog",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S2\\checkin.test.js",
+      "duration": 11554,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-01 Registration page renders profile, billing and schedule sections with company/self-pay toggle",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-01 Registration page renders profile, billing and schedule sections with company/self-pay toggle",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 2230,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-02 Empty submit shows Required/Invalid phone/Min 8 characters/Required errors and stays on page",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-02 Empty submit shows Required/Invalid phone/Min 8 characters/Required errors and stays on page",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 1752,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-03 UI phone regex rejects short, wrong-prefix, +20 international and spaced formats",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-03 UI phone regex rejects short, wrong-prefix, +20 international and spaced formats",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 2993,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-04 Password BVA: 7 characters rejected with Min 8 characters, 8 characters accepted",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-04 Password BVA: 7 characters rejected with Min 8 characters, 8 characters accepted",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 2405,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-05 Full registration navigates to profile with 300px QR, default active status and persisted fields",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-05 Full registration navigates to profile with 300px QR, default active status and persisted fields",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 3041,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-06 Minimal required-only registration succeeds with server defaults",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-06 Minimal required-only registration succeeds with server defaults",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 2082,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-07 Day pills toggle correctly and minimum session limits 1/1/1 are accepted",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-07 Day pills toggle correctly and minimum session limits 1/1/1 are accepted",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 2700,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-08 Native HTML5 min validation blocks negative self-pay and zero/negative limits before any API call",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-08 Native HTML5 min validation blocks negative self-pay and zero/negative limits before any API call",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 3440,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-09 Duplicate phone shows amber warning and Cancel dismisses it without creating a patient",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-09 Duplicate phone shows amber warning and Cancel dismisses it without creating a patient",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 1998,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-10 Confirmed duplicate Continue currently fails with E11000 duplicate key error (defect)",
+      "fullTitle": "S3-M1 Patient Registration & Validation — Selenium S3-SEL-10 Confirmed duplicate Continue currently fails with E11000 duplicate key error (defect)",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\registration.test.js",
+      "duration": 2087,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-11 Patients list renders controls/stats and our fixture row with all table columns",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-11 Patients list renders controls/stats and our fixture row with all table columns",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 6725,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-12 Name search is case-insensitive substring",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-12 Name search is case-insensitive substring",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 8441,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-13 Phone search matches full number and partial digits",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-13 Phone search matches full number and partial digits",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 6615,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-14 Regex metacharacters in search are treated literally",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-14 Regex metacharacters in search are treated literally",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 7622,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-15 Search is not trimmed for whitespace and does not match non-name/phone fields",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-15 Search is not trimmed for whitespace and does not match non-name/phone fields",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 7555,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-16 Active tab shows only active patients and includes our active fixtures",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-16 Active tab shows only active patients and includes our active fixtures",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 3506,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-17 Suspended tab maps to on_hold and shows only suspended patients",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-17 Suspended tab maps to on_hold and shows only suspended patients",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 3000,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-18 Inactive tab maps to discharged and shows only inactive patients",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-18 Inactive tab maps to discharged and shows only inactive patients",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 2933,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-19 Search text and status tab combine with AND semantics",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-19 Search text and status tab combine with AND semantics",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 6662,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S3-SEL-20 Unknown search shows empty state and the clear button resets the search",
+      "fullTitle": "S3-M2 Patient Search & Status Filtering — Selenium S3-SEL-20 Unknown search shows empty state and the clear button resets the search",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S3\\search.test.js",
+      "duration": 8722,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-01 Admin patient profile shows Clinical Notes empty state and Add/Cancel form toggle",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-01 Admin patient profile shows Clinical Notes empty state and Add/Cancel form toggle",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 1560,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-02 Physio adds a default-severity clinical note and it renders with an Information badge",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-02 Physio adds a default-severity clinical note and it renders with an Information badge",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 1788,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-03 Admin adds warning and critical notes and both render with their severity badges",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-03 Admin adds warning and critical notes and both render with their severity badges",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 2426,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-04 Empty clinical note body is blocked silently client-side with no request and no error",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-04 Empty clinical note body is blocked silently client-side with no request and no error",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 1643,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-05 Quirk: whitespace-only clinical note body is accepted and saved as spaces",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-05 Quirk: whitespace-only clinical note body is accepted and saved as spaces",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 1739,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-06 Quirk: Cancel retains clinical note draft body and severity when the form is reopened",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-06 Quirk: Cancel retains clinical note draft body and severity when the form is reopened",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 1728,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-07 Deactivated clinical notes are hidden in the UI while active notes remain visible",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-07 Deactivated clinical notes are hidden in the UI while active notes remain visible",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 1528,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-08 Receptionist patient profile hides Clinical Notes, Doctor Visit Notes and Treatment Program cards",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-08 Receptionist patient profile hides Clinical Notes, Doctor Visit Notes and Treatment Program cards",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 1370,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-09 Admin adds two treatment modalities via UI and view mode lists them with durations",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-09 Admin adds two treatment modalities via UI and view mode lists them with durations",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 2413,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-10 Invalid treatment modality or zero duration is rejected silently; a valid edit then saves",
+      "fullTitle": "S4-M1 Clinical Notes Management — Selenium S4-SEL-10 Invalid treatment modality or zero duration is rejected silently; a valid edit then saves",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\clinical-notes.test.js",
+      "duration": 2618,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-11 Admin adds a full doctor visit note via UI; card shows Unread badge, details and Instructions, API forces unacknowledged",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-11 Admin adds a full doctor visit note via UI; card shows Unread badge, details and Instructions, API forces unacknowledged",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 2521,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-12 Empty doctor type or empty notes body is blocked silently client-side without requests",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-12 Empty doctor type or empty notes body is blocked silently client-side without requests",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 2034,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-13 Doctor visit form Cancel works and a minimal note without instructions renders without an Instructions line",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-13 Doctor visit form Cancel works and a minimal note without instructions renders without an Instructions line",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 2250,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-14 Unread doctor note opens blocking Clinical Requirements modal; Acknowledge enables Proceed which only closes the dialog",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-14 Unread doctor note opens blocking Clinical Requirements modal; Acknowledge enables Proceed which only closes the dialog",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 9258,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-15 Reselecting the same patient after acknowledgment completes check-in and View Profile navigates to the profile",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-15 Reselecting the same patient after acknowledgment completes check-in and View Profile navigates to the profile",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 13864,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-16 Next Check-in resets state and a second patient with an unread note gets the blocking modal again",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-16 Next Check-in resets state and a second patient with an unread note gets the blocking modal again",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 20862,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-17 Defect: receptionist check-in with an unread doctor note is silently blocked with no dialog, card or balance change",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-17 Defect: receptionist check-in with an unread doctor note is silently blocked with no dialog, card or balance change",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 7862,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-18 Zero balance takes precedence over unread note and shows Check-in Blocked dialog with Close",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-18 Zero balance takes precedence over unread note and shows Check-in Blocked dialog with Close",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 7812,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-19 Successful check-in with acknowledged note, clinical note and treatment opens informational modal without Action Required",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-19 Successful check-in with acknowledged note, clinical note and treatment opens informational modal without Action Required",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 9090,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "S4-SEL-20 Quirk: manual search no-match shows raw common.no_results key; clean patient checks in without any clinical modal",
+      "fullTitle": "S4-M2 Doctor Visit Notes & Acknowledgment Gate — Selenium S4-SEL-20 Quirk: manual search no-match shows raw common.no_results key; clean patient checks in without any clinical modal",
+      "file": "D:\\construction quality project\\cs442\\submission\\05_Selenium\\tests\\S4\\doctor-notes-gate.test.js",
+      "duration": 8919,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    }
+  ]
+}

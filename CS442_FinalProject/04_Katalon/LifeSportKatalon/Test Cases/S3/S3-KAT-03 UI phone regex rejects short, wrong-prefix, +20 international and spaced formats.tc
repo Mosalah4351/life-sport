@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S3-KAT-03 - UI phone regex rejects short, wrong-prefix, +20 international and spaced formats</description>
+   <name>S3-KAT-03 UI phone regex rejects short, wrong-prefix, +20 international and spaced formats</name>
+   <tag>CS442</tag>
+   <comment>S3-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cd0163a8-a597-50f7-aa75-07aeede75c14</testCaseGuid>
+</TestCaseEntity>

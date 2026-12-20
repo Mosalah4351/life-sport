@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-03 - Admin adds warning and critical notes and both render with their severity badges</description>
+   <name>S4-KAT-03 Admin adds warning and critical notes and both render with their severity badges</name>
+   <tag>CS442</tag>
+   <comment>S4-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f9e1792d-17dc-5eed-bcc5-f2d0947fa8b8</testCaseGuid>
+</TestCaseEntity>

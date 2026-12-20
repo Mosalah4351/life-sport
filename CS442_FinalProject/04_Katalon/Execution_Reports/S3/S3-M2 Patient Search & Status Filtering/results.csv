@@ -1,0 +1,32 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+S3-M2 Patient Search & Status Filtering,Chrome 159.0.8154.59,S3-M2 Patient Search & Status Filtering - 10 Katalon WebUI cases,,19-12-2026 04:14:58,19-12-2026 04:17:17,2m - 18.431s,PASSED
+,,,,,,,
+Test Cases/S3/S3-KAT-11 Patients list renders controls -stats and our fixture row with all table columns,Chrome 159.0.8154.59,S3-KAT-11 - Patients list renders controls/stats and our fixture row with all table columns,CS442,19-12-2026 04:14:59,19-12-2026 04:15:20,20.915s,PASSED
+"S3Cases.run(""S3-KAT-11"")",Chrome 159.0.8154.59,,,19-12-2026 04:15:00,19-12-2026 04:15:20,20.244s,PASSED
+,,,,,,,
+Test Cases/S3/S3-KAT-12 Name search is case-insensitive substring,Chrome 159.0.8154.59,S3-KAT-12 - Name search is case-insensitive substring,CS442,19-12-2026 04:15:20,19-12-2026 04:15:36,16.544s,PASSED
+"S3Cases.run(""S3-KAT-12"")",Chrome 159.0.8154.59,,,19-12-2026 04:15:20,19-12-2026 04:15:36,16.475s,PASSED
+,,,,,,,
+Test Cases/S3/S3-KAT-13 Phone search matches full number and partial digits,Chrome 159.0.8154.59,S3-KAT-13 - Phone search matches full number and partial digits,CS442,19-12-2026 04:15:36,19-12-2026 04:15:50,13.826s,PASSED
+"S3Cases.run(""S3-KAT-13"")",Chrome 159.0.8154.59,,,19-12-2026 04:15:36,19-12-2026 04:15:50,13.759s,PASSED
+,,,,,,,
+Test Cases/S3/S3-KAT-14 Regex metacharacters in search are treated literally,Chrome 159.0.8154.59,S3-KAT-14 - Regex metacharacters in search are treated literally,CS442,19-12-2026 04:15:50,19-12-2026 04:16:06,16.026s,PASSED
+"S3Cases.run(""S3-KAT-14"")",Chrome 159.0.8154.59,,,19-12-2026 04:15:50,19-12-2026 04:16:06,15.966s,PASSED
+,,,,,,,
+Test Cases/S3/S3-KAT-15 Search is not trimmed for whitespace and does not match non-name -phone fields,Chrome 159.0.8154.59,S3-KAT-15 - Search is not trimmed for whitespace and does not match non-name/phone fields,CS442,19-12-2026 04:16:06,19-12-2026 04:16:23,17.167s,PASSED
+"S3Cases.run(""S3-KAT-15"")",Chrome 159.0.8154.59,,,19-12-2026 04:16:06,19-12-2026 04:16:23,17.117s,PASSED
+,,,,,,,
+Test Cases/S3/S3-KAT-16 Active tab shows only active patients and includes our active fixtures,Chrome 159.0.8154.59,S3-KAT-16 - Active tab shows only active patients and includes our active fixtures,CS442,19-12-2026 04:16:23,19-12-2026 04:16:33,9.872s,PASSED
+"S3Cases.run(""S3-KAT-16"")",Chrome 159.0.8154.59,,,19-12-2026 04:16:23,19-12-2026 04:16:33,9.815s,PASSED
+,,,,,,,
+Test Cases/S3/S3-KAT-17 Suspended tab maps to on_hold and shows only suspended patients,Chrome 159.0.8154.59,S3-KAT-17 - Suspended tab maps to on_hold and shows only suspended patients,CS442,19-12-2026 04:16:33,19-12-2026 04:16:41,7.894s,PASSED
+"S3Cases.run(""S3-KAT-17"")",Chrome 159.0.8154.59,,,19-12-2026 04:16:33,19-12-2026 04:16:41,7.857s,PASSED
+,,,,,,,
+Test Cases/S3/S3-KAT-18 Inactive tab maps to discharged and shows only inactive patients,Chrome 159.0.8154.59,S3-KAT-18 - Inactive tab maps to discharged and shows only inactive patients,CS442,19-12-2026 04:16:41,19-12-2026 04:16:49,7.528s,PASSED
+"S3Cases.run(""S3-KAT-18"")",Chrome 159.0.8154.59,,,19-12-2026 04:16:41,19-12-2026 04:16:49,7.499s,PASSED
+,,,,,,,
+Test Cases/S3/S3-KAT-19 Search text and status tab combine with AND semantics,Chrome 159.0.8154.59,S3-KAT-19 - Search text and status tab combine with AND semantics,CS442,19-12-2026 04:16:49,19-12-2026 04:17:02,13.497s,PASSED
+"S3Cases.run(""S3-KAT-19"")",Chrome 159.0.8154.59,,,19-12-2026 04:16:49,19-12-2026 04:17:02,13.461s,PASSED
+,,,,,,,
+Test Cases/S3/S3-KAT-20 Unknown search shows empty state and the clear button resets the search,Chrome 159.0.8154.59,S3-KAT-20 - Unknown search shows empty state and the clear button resets the search,CS442,19-12-2026 04:17:02,19-12-2026 04:17:17,14.597s,PASSED
+"S3Cases.run(""S3-KAT-20"")",Chrome 159.0.8154.59,,,19-12-2026 04:17:02,19-12-2026 04:17:17,14.573s,PASSED

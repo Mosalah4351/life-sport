@@ -1,0 +1,32 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+S1-M2 Password Change & Session Security,Chrome 159.0.8154.59,S1-M2 Password Change & Session Security - 10 Katalon WebUI cases,,20-12-2026 02:15:14,20-12-2026 02:19:51,4m - 37.330s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-11 Change Password modal validates empty fields and resets after X,Chrome 159.0.8154.59,S1-KAT-11 - Change Password modal validates empty fields and resets after X,CS442,20-12-2026 02:15:14,20-12-2026 02:15:54,39.598s,PASSED
+"S1Cases.run(""S1-KAT-11"")",Chrome 159.0.8154.59,,,20-12-2026 02:15:15,20-12-2026 02:15:54,38.929s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-12 New password under 6 characters is rejected client-side,Chrome 159.0.8154.59,S1-KAT-12 - New password under 6 characters is rejected client-side,CS442,20-12-2026 02:15:54,20-12-2026 02:16:23,28.765s,PASSED
+"S1Cases.run(""S1-KAT-12"")",Chrome 159.0.8154.59,,,20-12-2026 02:15:54,20-12-2026 02:16:23,28.710s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-13 Six-character new password fails server minimum of 8,Chrome 159.0.8154.59,S1-KAT-13 - Six-character new password fails server minimum of 8,CS442,20-12-2026 02:16:23,20-12-2026 02:16:52,29.589s,PASSED
+"S1Cases.run(""S1-KAT-13"")",Chrome 159.0.8154.59,,,20-12-2026 02:16:23,20-12-2026 02:16:52,29.536s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-14 Mismatched confirmation blocks password change,Chrome 159.0.8154.59,S1-KAT-14 - Mismatched confirmation blocks password change,CS442,20-12-2026 02:16:52,20-12-2026 02:17:24,32.140s,PASSED
+"S1Cases.run(""S1-KAT-14"")",Chrome 159.0.8154.59,,,20-12-2026 02:16:52,20-12-2026 02:17:24,32.081s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-15 Wrong current password surfaces server error,Chrome 159.0.8154.59,S1-KAT-15 - Wrong current password surfaces server error,CS442,20-12-2026 02:17:24,20-12-2026 02:17:53,28.376s,PASSED
+"S1Cases.run(""S1-KAT-15"")",Chrome 159.0.8154.59,,,20-12-2026 02:17:25,20-12-2026 02:17:53,28.322s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-16 Valid password change round-trips old fail and new login,Chrome 159.0.8154.59,S1-KAT-16 - Valid password change round-trips old fail and new login,CS442,20-12-2026 02:17:53,20-12-2026 02:18:29,36.265s,PASSED
+"S1Cases.run(""S1-KAT-16"")",Chrome 159.0.8154.59,,,20-12-2026 02:17:53,20-12-2026 02:18:29,36.189s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-17 Logout clears session and protected route redirects to login,Chrome 159.0.8154.59,S1-KAT-17 - Logout clears session and protected route redirects to login,CS442,20-12-2026 02:18:29,20-12-2026 02:18:40,10.752s,PASSED
+"S1Cases.run(""S1-KAT-17"")",Chrome 159.0.8154.59,,,20-12-2026 02:18:29,20-12-2026 02:18:40,10.698s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-18 Patient changes password from portal key icon,Chrome 159.0.8154.59,S1-KAT-18 - Patient changes password from portal key icon,CS442,20-12-2026 02:18:40,20-12-2026 02:19:01,21.100s,PASSED
+"S1Cases.run(""S1-KAT-18"")",Chrome 159.0.8154.59,,,20-12-2026 02:18:40,20-12-2026 02:19:01,21.063s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-19 Reusing the current password is accepted,Chrome 159.0.8154.59,S1-KAT-19 - Reusing the current password is accepted,CS442,20-12-2026 02:19:01,20-12-2026 02:19:25,23.542s,PASSED
+"S1Cases.run(""S1-KAT-19"")",Chrome 159.0.8154.59,,,20-12-2026 02:19:01,20-12-2026 02:19:25,23.503s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-20 After password change session stays active and new API login works,Chrome 159.0.8154.59,S1-KAT-20 - After password change session stays active and new API login works,CS442,20-12-2026 02:19:25,20-12-2026 02:19:51,26.692s,PASSED
+"S1Cases.run(""S1-KAT-20"")",Chrome 159.0.8154.59,,,20-12-2026 02:19:25,20-12-2026 02:19:51,26.651s,PASSED

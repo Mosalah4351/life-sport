@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-08 - Receptionist patient profile hides Clinical Notes, Doctor Visit Notes and Treatment Program cards</description>
+   <name>S4-KAT-08 Receptionist patient profile hides Clinical Notes, Doctor Visit Notes and Treatment Program cards</name>
+   <tag>CS442</tag>
+   <comment>S4-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>940881eb-8d00-54aa-8078-6257faa4b2e0</testCaseGuid>
+</TestCaseEntity>

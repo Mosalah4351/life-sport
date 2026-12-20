@@ -1,0 +1,32 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+S2-M1 In-App Alerts Lifecycle,Chrome 159.0.8154.59,S2-M1 In-App Alerts Lifecycle - 10 Katalon WebUI cases,,19-12-2026 04:04:56,19-12-2026 04:06:37,1m - 40.791s,PASSED
+,,,,,,,
+"Test Cases/S2/S2-KAT-01 Admin bell shows active alert badge, opens Notifications popover and clears badge on click",Chrome 159.0.8154.59,"S2-KAT-01 - Admin bell shows active alert badge, opens Notifications popover and clears badge on click",CS442,19-12-2026 04:04:57,19-12-2026 04:05:11,14.102s,PASSED
+"S2Cases.run(""S2-KAT-01"")",Chrome 159.0.8154.59,,,19-12-2026 04:04:58,19-12-2026 04:05:11,13.332s,PASSED
+,,,,,,,
+Test Cases/S2/S2-KAT-02 Dismiss on a fresh low_balance alert removes the row and stores resolutionAction dismissed,Chrome 159.0.8154.59,S2-KAT-02 - Dismiss on a fresh low_balance alert removes the row and stores resolutionAction dismissed,CS442,19-12-2026 04:05:11,19-12-2026 04:05:19,7.417s,PASSED
+"S2Cases.run(""S2-KAT-02"")",Chrome 159.0.8154.59,,,19-12-2026 04:05:11,19-12-2026 04:05:19,7.361s,PASSED
+,,,,,,,
+Test Cases/S2/S2-KAT-03 Toast Acknowledge removes the toast and keeps an acknowledged row in the popover without actions,Chrome 159.0.8154.59,S2-KAT-03 - Toast Acknowledge removes the toast and keeps an acknowledged row in the popover without actions,CS442,19-12-2026 04:05:19,19-12-2026 04:05:26,7.624s,PASSED
+"S2Cases.run(""S2-KAT-03"")",Chrome 159.0.8154.59,,,19-12-2026 04:05:19,19-12-2026 04:05:26,7.575s,PASSED
+,,,,,,,
+Test Cases/S2/S2-KAT-04 Fresh zero_balance alert shows critical refill message and can be dismissed from the popover,Chrome 159.0.8154.59,S2-KAT-04 - Fresh zero_balance alert shows critical refill message and can be dismissed from the popover,CS442,19-12-2026 04:05:26,19-12-2026 04:05:33,6.883s,PASSED
+"S2Cases.run(""S2-KAT-04"")",Chrome 159.0.8154.59,,,19-12-2026 04:05:26,19-12-2026 04:05:33,6.821s,PASSED
+,,,,,,,
+Test Cases/S2/S2-KAT-05 Popover caps at 5 rows and bell badge caps at 9+ when more than 9 alerts are active,Chrome 159.0.8154.59,S2-KAT-05 - Popover caps at 5 rows and bell badge caps at 9+ when more than 9 alerts are active,CS442,19-12-2026 04:05:33,19-12-2026 04:05:41,8.370s,PASSED
+"S2Cases.run(""S2-KAT-05"")",Chrome 159.0.8154.59,,,19-12-2026 04:05:33,19-12-2026 04:05:41,8.298s,PASSED
+,,,,,,,
+Test Cases/S2/S2-KAT-06 Physio notifications are scoped to clinical alerts and hide fresh balance alerts,Chrome 159.0.8154.59,S2-KAT-06 - Physio notifications are scoped to clinical alerts and hide fresh balance alerts,CS442,19-12-2026 04:05:41,19-12-2026 04:05:55,13.349s,PASSED
+"S2Cases.run(""S2-KAT-06"")",Chrome 159.0.8154.59,,,19-12-2026 04:05:42,19-12-2026 04:05:55,13.274s,PASSED
+,,,,,,,
+Test Cases/S2/S2-KAT-07 Patient portal has no notification bell or popover,Chrome 159.0.8154.59,S2-KAT-07 - Patient portal has no notification bell or popover,CS442,19-12-2026 04:05:55,19-12-2026 04:06:07,12.491s,PASSED
+"S2Cases.run(""S2-KAT-07"")",Chrome 159.0.8154.59,,,19-12-2026 04:05:55,19-12-2026 04:06:07,12.429s,PASSED
+,,,,,,,
+Test Cases/S2/S2-KAT-08 Receptionist catches up a newly created alert on page reload (no live socket push room),Chrome 159.0.8154.59,S2-KAT-08 - Receptionist catches up a newly created alert on page reload (no live socket push room),CS442,19-12-2026 04:06:07,19-12-2026 04:06:20,12.850s,PASSED
+"S2Cases.run(""S2-KAT-08"")",Chrome 159.0.8154.59,,,19-12-2026 04:06:07,19-12-2026 04:06:20,12.808s,PASSED
+,,,,,,,
+Test Cases/S2/S2-KAT-09 Absence alert offers Contacted (not Dismiss) and resolves as contacted from the popover,Chrome 159.0.8154.59,S2-KAT-09 - Absence alert offers Contacted (not Dismiss) and resolves as contacted from the popover,CS442,19-12-2026 04:06:20,19-12-2026 04:06:30,10.273s,PASSED
+"S2Cases.run(""S2-KAT-09"")",Chrome 159.0.8154.59,,,19-12-2026 04:06:20,19-12-2026 04:06:30,10.237s,PASSED
+,,,,,,,
+Test Cases/S2/S2-KAT-10 Catch-up on login loads only active alerts and excludes an alert resolved via API,Chrome 159.0.8154.59,S2-KAT-10 - Catch-up on login loads only active alerts and excludes an alert resolved via API,CS442,19-12-2026 04:06:30,19-12-2026 04:06:37,6.761s,PASSED
+"S2Cases.run(""S2-KAT-10"")",Chrome 159.0.8154.59,,,19-12-2026 04:06:31,19-12-2026 04:06:37,6.674s,PASSED

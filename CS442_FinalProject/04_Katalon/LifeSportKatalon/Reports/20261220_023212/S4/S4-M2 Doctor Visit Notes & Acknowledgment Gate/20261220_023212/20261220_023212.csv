@@ -1,0 +1,32 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+S4-M2 Doctor Visit Notes & Acknowledgment Gate,Chrome 159.0.8154.59,S4-M2 Doctor Visit Notes & Acknowledgment Gate - 10 Katalon WebUI cases,,20-12-2026 02:32:18,20-12-2026 02:36:59,4m - 40.847s,PASSED
+,,,,,,,
+"Test Cases/S4/S4-KAT-11 Admin adds a full doctor visit note via UI; card shows Unread badge, details and Instructions, API forces unacknowledged",Chrome 159.0.8154.59,"S4-KAT-11 - Admin adds a full doctor visit note via UI; card shows Unread badge, details and Instructions, API forces unacknowledged",CS442,20-12-2026 02:32:18,20-12-2026 02:32:35,16.146s,PASSED
+"S4Cases.run(""S4-KAT-11"")",Chrome 159.0.8154.59,,,20-12-2026 02:32:19,20-12-2026 02:32:35,15.662s,PASSED
+,,,,,,,
+Test Cases/S4/S4-KAT-12 Empty doctor type or empty notes body is blocked silently client-side without requests,Chrome 159.0.8154.59,S4-KAT-12 - Empty doctor type or empty notes body is blocked silently client-side without requests,CS442,20-12-2026 02:32:35,20-12-2026 02:32:54,19.087s,PASSED
+"S4Cases.run(""S4-KAT-12"")",Chrome 159.0.8154.59,,,20-12-2026 02:32:35,20-12-2026 02:32:54,19.050s,PASSED
+,,,,,,,
+Test Cases/S4/S4-KAT-13 Doctor visit form Cancel works and a minimal note without instructions renders without an Instructions line,Chrome 159.0.8154.59,S4-KAT-13 - Doctor visit form Cancel works and a minimal note without instructions renders without an Instructions line,CS442,20-12-2026 02:32:54,20-12-2026 02:33:05,11.387s,PASSED
+"S4Cases.run(""S4-KAT-13"")",Chrome 159.0.8154.59,,,20-12-2026 02:32:54,20-12-2026 02:33:05,11.350s,PASSED
+,,,,,,,
+Test Cases/S4/S4-KAT-14 Unread doctor note opens blocking Clinical Requirements modal; Acknowledge enables Proceed which only closes the dialog,Chrome 159.0.8154.59,S4-KAT-14 - Unread doctor note opens blocking Clinical Requirements modal; Acknowledge enables Proceed which only closes the dialog,CS442,20-12-2026 02:33:05,20-12-2026 02:33:33,27.646s,PASSED
+"S4Cases.run(""S4-KAT-14"")",Chrome 159.0.8154.59,,,20-12-2026 02:33:05,20-12-2026 02:33:33,27.610s,PASSED
+,,,,,,,
+Test Cases/S4/S4-KAT-15 Reselecting the same patient after acknowledgment completes check-in and View Profile navigates to the profile,Chrome 159.0.8154.59,S4-KAT-15 - Reselecting the same patient after acknowledgment completes check-in and View Profile navigates to the profile,CS442,20-12-2026 02:33:33,20-12-2026 02:34:18,45.005s,PASSED
+"S4Cases.run(""S4-KAT-15"")",Chrome 159.0.8154.59,,,20-12-2026 02:33:33,20-12-2026 02:34:18,44.966s,PASSED
+,,,,,,,
+Test Cases/S4/S4-KAT-16 Next Check-in resets state and a second patient with an unread note gets the blocking modal again,Chrome 159.0.8154.59,S4-KAT-16 - Next Check-in resets state and a second patient with an unread note gets the blocking modal again,CS442,20-12-2026 02:34:18,20-12-2026 02:35:14,55.834s,PASSED
+"S4Cases.run(""S4-KAT-16"")",Chrome 159.0.8154.59,,,20-12-2026 02:34:18,20-12-2026 02:35:14,55.803s,PASSED
+,,,,,,,
+"Test Cases/S4/S4-KAT-17 Defect - receptionist check-in with an unread doctor note is silently blocked with no dialog, card or balance change",Chrome 159.0.8154.59,"S4-KAT-17 - Defect: receptionist check-in with an unread doctor note is silently blocked with no dialog, card or balance change",CS442,20-12-2026 02:35:14,20-12-2026 02:35:37,22.885s,PASSED
+"S4Cases.run(""S4-KAT-17"")",Chrome 159.0.8154.59,,,20-12-2026 02:35:14,20-12-2026 02:35:37,22.845s,PASSED
+,,,,,,,
+Test Cases/S4/S4-KAT-18 Zero balance takes precedence over unread note and shows Check-in Blocked dialog with Close,Chrome 159.0.8154.59,S4-KAT-18 - Zero balance takes precedence over unread note and shows Check-in Blocked dialog with Close,CS442,20-12-2026 02:35:37,20-12-2026 02:36:00,23.821s,PASSED
+"S4Cases.run(""S4-KAT-18"")",Chrome 159.0.8154.59,,,20-12-2026 02:35:37,20-12-2026 02:36:00,23.789s,PASSED
+,,,,,,,
+"Test Cases/S4/S4-KAT-19 Successful check-in with acknowledged note, clinical note and treatment opens informational modal without Action Required",Chrome 159.0.8154.59,"S4-KAT-19 - Successful check-in with acknowledged note, clinical note and treatment opens informational modal without Action Required",CS442,20-12-2026 02:36:00,20-12-2026 02:36:29,28.489s,PASSED
+"S4Cases.run(""S4-KAT-19"")",Chrome 159.0.8154.59,,,20-12-2026 02:36:00,20-12-2026 02:36:29,28.460s,PASSED
+,,,,,,,
+Test Cases/S4/S4-KAT-20 Quirk - manual search no-match shows raw common.no_results key; clean patient checks in without any clinical modal,Chrome 159.0.8154.59,S4-KAT-20 - Quirk: manual search no-match shows raw common.no_results key; clean patient checks in without any clinical modal,CS442,20-12-2026 02:36:29,20-12-2026 02:36:59,30.163s,PASSED
+"S4Cases.run(""S4-KAT-20"")",Chrome 159.0.8154.59,,,20-12-2026 02:36:29,20-12-2026 02:36:59,30.129s,PASSED

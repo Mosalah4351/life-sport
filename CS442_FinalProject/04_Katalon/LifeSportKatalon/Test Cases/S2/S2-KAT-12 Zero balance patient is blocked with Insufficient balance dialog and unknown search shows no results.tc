@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-12 - Zero balance patient is blocked with Insufficient balance dialog and unknown search shows no results</description>
+   <name>S2-KAT-12 Zero balance patient is blocked with Insufficient balance dialog and unknown search shows no results</name>
+   <tag>CS442</tag>
+   <comment>S2-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>611885f9-d75b-58f2-9c0c-7c20c2cd2195</testCaseGuid>
+</TestCaseEntity>

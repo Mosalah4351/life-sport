@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S3-KAT-10 - Confirmed duplicate Continue currently fails with E11000 duplicate key error (defect)</description>
+   <name>S3-KAT-10 Confirmed duplicate Continue currently fails with E11000 duplicate key error (defect)</name>
+   <tag>CS442</tag>
+   <comment>S3-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b0305a8d-5ecf-5441-a9fd-af454e57a9fb</testCaseGuid>
+</TestCaseEntity>

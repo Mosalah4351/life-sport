@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-11 - Admin adds a full doctor visit note via UI; card shows Unread badge, details and Instructions, API forces unacknowledged</description>
+   <name>S4-KAT-11 Admin adds a full doctor visit note via UI; card shows Unread badge, details and Instructions, API forces unacknowledged</name>
+   <tag>CS442</tag>
+   <comment>S4-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dd27dc23-8f07-56b5-86c1-1153a9761eb7</testCaseGuid>
+</TestCaseEntity>

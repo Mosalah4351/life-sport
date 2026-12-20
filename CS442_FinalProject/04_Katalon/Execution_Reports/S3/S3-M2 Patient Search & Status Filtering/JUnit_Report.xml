@@ -1,0 +1,794 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="S3-M2 Patient Search &amp; Status Filtering" time="138.36" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="S3-M2 Patient Search &amp; Status Filtering" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0" time="138.36" timestamp="2026-12-19T02:14:58.964Z" hostname="mosal - host.docker.internal" id="Test Suites/S3/S3-M2 Patient Search &amp; Status Filtering" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261219_041450\\S3\\S3-M2 Patient Search &amp; Status Filtering\\20261219_041450"/>
+         <property name="logFiles" value="D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261219_041450\\S3\\S3-M2 Patient Search &amp; Status Filtering\\20261219_041450\\console0.log, D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261219_041450\\S3\\S3-M2 Patient Search &amp; Status Filtering\\20261219_041450\\execution0.log"/>
+         <property name="attachments" value="C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-11.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-12.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-13.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-14.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-15.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-16.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-17.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-18.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-19.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-20.png"/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="mosal - host.docker.internal"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.8.0"/>
+         <property name="browser" value="Chrome 159.0.8154.59"/>
+         <property name="userFullName" value="Mohamed Salah Mohamed Saied"/>
+         <property name="hostAddress" value="192.168.1.11"/>
+         <property name="sessionId" value="f2c0ece5545df49f2e8ccfa91c510016"/>
+         <property name="projectName" value="LifeSportKatalon"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/S3/S3-KAT-11 Patients list renders controls -stats and our fixture row with all table columns" time="20.915" classname="Test Cases/S3/S3-KAT-11 Patients list renders controls -stats and our fixture row with all table columns" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:14:59 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-11 Patients list renders controls -stats and our fixture row with all table columns: Test Cases/S3/S3-KAT-11 Patients list renders controls -stats and our fixture row with all table columns
+
+19-12-2026T04:15:00 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-11"): Browser is closed
+
+19-12-2026T04:15:00 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:15:00 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:15:00 - [MESSAGE][WARNING] - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+
+19-12-2026T04:15:00 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:15:04 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:15:04 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:15:04 - [MESSAGE][INFO] - S3-M2: Patients list renders controls/stats and our fixture row with all table columns.
+
+19-12-2026T04:15:07 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:15:07 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NjQ2NTA1LCJleHAiOjE3OTc2NzUzMDV9.fxStlUS3RrFPAal3xcdDrgtc2rqV-JXaPClW4BG_t78"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:15:07 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients' successfully
+
+19-12-2026T04:15:07 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:15:07 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:15:09 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:15:10 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:15:10 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:15:10 - [MESSAGE][PASSED] - Text of object '' is: 'Patients'
+
+19-12-2026T04:15:10 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:11 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:15:11 - [MESSAGE][PASSED] - Text of object '' is: 'Patients'
+
+19-12-2026T04:15:11 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').placeholder' successfully
+
+19-12-2026T04:15:11 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:15:11 - [MESSAGE][PASSED] - Found web element by test object 
+
+19-12-2026T04:15:12 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:15:12 - [MESSAGE][PASSED] - Found web element by test object 
+
+19-12-2026T04:15:12 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:15:12 - [MESSAGE][PASSED] - Found web element by test object 
+
+19-12-2026T04:15:13 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:15:13 - [MESSAGE][PASSED] - Found web element by test object 
+
+19-12-2026T04:15:13 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+19-12-2026T04:15:13 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:15:13 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:15:14 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+19-12-2026T04:15:17 - [MESSAGE][PASSED] - Keys 'S3QK46504910' sent to object: ''
+
+19-12-2026T04:15:17 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').value' successfully
+
+19-12-2026T04:15:17 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:18 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:18 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:18 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:19 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-11.png]]
+
+19-12-2026T04:15:20 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-12 Name search is case-insensitive substring" time="16.544" classname="Test Cases/S3/S3-KAT-12 Name search is case-insensitive substring" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:15:20 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-12 Name search is case-insensitive substring: Test Cases/S3/S3-KAT-12 Name search is case-insensitive substring
+
+19-12-2026T04:15:20 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-12"): Browser is closed
+
+19-12-2026T04:15:20 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:15:20 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:15:20 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:15:22 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:15:22 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:15:22 - [MESSAGE][INFO] - S3-M2: Name search is case-insensitive substring.
+
+19-12-2026T04:15:24 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:15:24 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NjQ2NTA1LCJleHAiOjE3OTc2NzUzMDV9.fxStlUS3RrFPAal3xcdDrgtc2rqV-JXaPClW4BG_t78"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:15:24 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients' successfully
+
+19-12-2026T04:15:24 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:15:24 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:15:26 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:15:26 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:15:26 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:15:27 - [MESSAGE][PASSED] - Text of object '' is: 'Patients'
+
+19-12-2026T04:15:27 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:27 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:15:27 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+19-12-2026T04:15:33 - [MESSAGE][PASSED] - Keys 's3qk46522435 ALPHA' sent to object: ''
+
+19-12-2026T04:15:33 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').value' successfully
+
+19-12-2026T04:15:33 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:34 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:34 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:34 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:15:34 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+19-12-2026T04:15:35 - [MESSAGE][PASSED] - Keys 'S3QK46522435' sent to object: ''
+
+19-12-2026T04:15:35 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').value' successfully
+
+19-12-2026T04:15:35 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:35 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:35 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:35 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:36 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-12.png]]
+
+19-12-2026T04:15:36 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-13 Phone search matches full number and partial digits" time="13.826" classname="Test Cases/S3/S3-KAT-13 Phone search matches full number and partial digits" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:15:36 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-13 Phone search matches full number and partial digits: Test Cases/S3/S3-KAT-13 Phone search matches full number and partial digits
+
+19-12-2026T04:15:36 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-13"): Browser is closed
+
+19-12-2026T04:15:36 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:15:36 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:15:36 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:15:38 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:15:38 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:15:38 - [MESSAGE][INFO] - S3-M2: Phone search matches full number and partial digits.
+
+19-12-2026T04:15:40 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:15:40 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NjQ2NTA1LCJleHAiOjE3OTc2NzUzMDV9.fxStlUS3RrFPAal3xcdDrgtc2rqV-JXaPClW4BG_t78"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:15:40 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients' successfully
+
+19-12-2026T04:15:40 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:15:40 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:15:42 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:15:43 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:15:43 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:15:43 - [MESSAGE][PASSED] - Text of object '' is: 'Patients'
+
+19-12-2026T04:15:43 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:43 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:15:44 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+19-12-2026T04:15:47 - [MESSAGE][PASSED] - Keys '01538859010' sent to object: ''
+
+19-12-2026T04:15:47 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').value' successfully
+
+19-12-2026T04:15:47 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:48 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:48 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:48 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:15:48 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+19-12-2026T04:15:49 - [MESSAGE][PASSED] - Keys '1539015011' sent to object: ''
+
+19-12-2026T04:15:49 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').value' successfully
+
+19-12-2026T04:15:49 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:49 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:49 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:49 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:50 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-13.png]]
+
+19-12-2026T04:15:50 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-14 Regex metacharacters in search are treated literally" time="16.026" classname="Test Cases/S3/S3-KAT-14 Regex metacharacters in search are treated literally" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:15:50 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-14 Regex metacharacters in search are treated literally: Test Cases/S3/S3-KAT-14 Regex metacharacters in search are treated literally
+
+19-12-2026T04:15:50 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-14"): Browser is closed
+
+19-12-2026T04:15:50 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:15:50 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:15:50 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:15:52 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:15:52 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:15:52 - [MESSAGE][INFO] - S3-M2: Regex metacharacters in search are treated literally.
+
+19-12-2026T04:15:54 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:15:54 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NjQ2NTA1LCJleHAiOjE3OTc2NzUzMDV9.fxStlUS3RrFPAal3xcdDrgtc2rqV-JXaPClW4BG_t78"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:15:54 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients' successfully
+
+19-12-2026T04:15:54 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:15:54 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:15:56 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:15:56 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:15:56 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:15:56 - [MESSAGE][PASSED] - Text of object '' is: 'Patients'
+
+19-12-2026T04:15:56 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:15:57 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:15:57 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+19-12-2026T04:16:00 - [MESSAGE][PASSED] - Keys 'S3QK46552390' sent to object: ''
+
+19-12-2026T04:16:00 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').value' successfully
+
+19-12-2026T04:16:00 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:01 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:01 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:01 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:16:02 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+19-12-2026T04:16:02 - [MESSAGE][PASSED] - Keys '^S3QK46552390' sent to object: ''
+
+19-12-2026T04:16:02 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').value' successfully
+
+19-12-2026T04:16:02 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:16:02 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:16:02 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:16:02 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+19-12-2026T04:16:02 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:16:03 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:16:03 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+19-12-2026T04:16:03 - [MESSAGE][PASSED] - Keys 'S3QK46552390' sent to object: ''
+
+19-12-2026T04:16:03 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').value' successfully
+
+19-12-2026T04:16:03 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:04 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:04 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:04 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:16:04 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+19-12-2026T04:16:05 - [MESSAGE][PASSED] - Keys 'S3QK46552390.*' sent to object: ''
+
+19-12-2026T04:16:05 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').value' successfully
+
+19-12-2026T04:16:05 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:16:05 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:16:05 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:16:05 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+19-12-2026T04:16:05 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:16:06 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-14.png]]
+
+19-12-2026T04:16:06 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-15 Search is not trimmed for whitespace and does not match non-name -phone fields" time="17.167" classname="Test Cases/S3/S3-KAT-15 Search is not trimmed for whitespace and does not match non-name -phone fields" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:16:06 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-15 Search is not trimmed for whitespace and does not match non-name -phone fields: Test Cases/S3/S3-KAT-15 Search is not trimmed for whitespace and does not match non-name -phone fields
+
+19-12-2026T04:16:06 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-15"): Browser is closed
+
+19-12-2026T04:16:06 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:16:06 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:16:06 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:16:08 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:16:08 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:16:08 - [MESSAGE][INFO] - S3-M2: Search is not trimmed for whitespace and does not match non-name/phone fields.
+
+19-12-2026T04:16:09 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:16:09 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NjQ2NTA1LCJleHAiOjE3OTc2NzUzMDV9.fxStlUS3RrFPAal3xcdDrgtc2rqV-JXaPClW4BG_t78"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:16:10 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients' successfully
+
+19-12-2026T04:16:10 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:16:10 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:16:11 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:16:12 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:16:12 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:16:12 - [MESSAGE][PASSED] - Text of object '' is: 'Patients'
+
+19-12-2026T04:16:12 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:12 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:16:13 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+19-12-2026T04:16:17 - [MESSAGE][PASSED] - Keys ' S3QK46568263' sent to object: ''
+
+19-12-2026T04:16:17 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').value' successfully
+
+19-12-2026T04:16:17 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:16:17 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:16:18 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:16:18 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+19-12-2026T04:16:18 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:16:18 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+19-12-2026T04:16:19 - [MESSAGE][PASSED] - Keys 'S3QK46568263 ' sent to object: ''
+
+19-12-2026T04:16:19 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').value' successfully
+
+19-12-2026T04:16:19 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:19 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:19 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:20 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:16:20 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+19-12-2026T04:16:20 - [MESSAGE][PASSED] - Keys 'S3 knee injury' sent to object: ''
+
+19-12-2026T04:16:20 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').value' successfully
+
+19-12-2026T04:16:20 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:16:20 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:16:21 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:16:21 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+19-12-2026T04:16:21 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:16:21 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+19-12-2026T04:16:21 - [MESSAGE][PASSED] - Keys 'Dr. S3 Therapist' sent to object: ''
+
+19-12-2026T04:16:21 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').value' successfully
+
+19-12-2026T04:16:21 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:16:21 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+19-12-2026T04:16:22 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:16:22 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+19-12-2026T04:16:23 - [MESSAGE][PASSED] - Keys 'Accountant' sent to object: ''
+
+19-12-2026T04:16:23 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').value' successfully
+
+19-12-2026T04:16:23 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:16:23 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+19-12-2026T04:16:23 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-15.png]]
+
+19-12-2026T04:16:23 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-16 Active tab shows only active patients and includes our active fixtures" time="9.872" classname="Test Cases/S3/S3-KAT-16 Active tab shows only active patients and includes our active fixtures" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:16:23 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-16 Active tab shows only active patients and includes our active fixtures: Test Cases/S3/S3-KAT-16 Active tab shows only active patients and includes our active fixtures
+
+19-12-2026T04:16:23 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-16"): Browser is closed
+
+19-12-2026T04:16:23 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:16:23 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:16:23 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:16:25 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:16:25 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:16:25 - [MESSAGE][INFO] - S3-M2: Active tab shows only active patients and includes our active fixtures.
+
+19-12-2026T04:16:27 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:16:27 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NjQ2NTA1LCJleHAiOjE3OTc2NzUzMDV9.fxStlUS3RrFPAal3xcdDrgtc2rqV-JXaPClW4BG_t78"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:16:27 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients' successfully
+
+19-12-2026T04:16:27 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:16:27 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:16:29 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:16:29 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:16:29 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:16:30 - [MESSAGE][PASSED] - Text of object '' is: 'Patients'
+
+19-12-2026T04:16:30 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:30 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:16:30 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Active']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Active']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+19-12-2026T04:16:30 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:31 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:31 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-16.png]]
+
+19-12-2026T04:16:33 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-17 Suspended tab maps to on_hold and shows only suspended patients" time="7.894" classname="Test Cases/S3/S3-KAT-17 Suspended tab maps to on_hold and shows only suspended patients" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:16:33 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-17 Suspended tab maps to on_hold and shows only suspended patients: Test Cases/S3/S3-KAT-17 Suspended tab maps to on_hold and shows only suspended patients
+
+19-12-2026T04:16:33 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-17"): Browser is closed
+
+19-12-2026T04:16:33 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:16:33 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:16:33 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:16:35 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:16:35 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:16:35 - [MESSAGE][INFO] - S3-M2: Suspended tab maps to on_hold and shows only suspended patients.
+
+19-12-2026T04:16:36 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:16:36 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NjQ2NTA1LCJleHAiOjE3OTc2NzUzMDV9.fxStlUS3RrFPAal3xcdDrgtc2rqV-JXaPClW4BG_t78"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:16:37 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients' successfully
+
+19-12-2026T04:16:37 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:16:37 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:16:39 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:16:39 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:16:39 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:16:39 - [MESSAGE][PASSED] - Text of object '' is: 'Patients'
+
+19-12-2026T04:16:39 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:40 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:16:40 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Suspended']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Suspended']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+19-12-2026T04:16:40 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:41 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-17.png]]
+
+19-12-2026T04:16:41 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-18 Inactive tab maps to discharged and shows only inactive patients" time="7.528" classname="Test Cases/S3/S3-KAT-18 Inactive tab maps to discharged and shows only inactive patients" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:16:41 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-18 Inactive tab maps to discharged and shows only inactive patients: Test Cases/S3/S3-KAT-18 Inactive tab maps to discharged and shows only inactive patients
+
+19-12-2026T04:16:41 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-18"): Browser is closed
+
+19-12-2026T04:16:41 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:16:41 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:16:41 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:16:43 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:16:43 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:16:43 - [MESSAGE][INFO] - S3-M2: Inactive tab maps to discharged and shows only inactive patients.
+
+19-12-2026T04:16:44 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:16:44 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NjQ2NTA1LCJleHAiOjE3OTc2NzUzMDV9.fxStlUS3RrFPAal3xcdDrgtc2rqV-JXaPClW4BG_t78"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:16:45 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients' successfully
+
+19-12-2026T04:16:45 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:16:45 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:16:46 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:16:47 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:16:47 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:16:47 - [MESSAGE][PASSED] - Text of object '' is: 'Patients'
+
+19-12-2026T04:16:47 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:47 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:16:48 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Inactive']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Inactive']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+19-12-2026T04:16:48 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:48 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-18.png]]
+
+19-12-2026T04:16:49 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-19 Search text and status tab combine with AND semantics" time="13.497" classname="Test Cases/S3/S3-KAT-19 Search text and status tab combine with AND semantics" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:16:49 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-19 Search text and status tab combine with AND semantics: Test Cases/S3/S3-KAT-19 Search text and status tab combine with AND semantics
+
+19-12-2026T04:16:49 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-19"): Browser is closed
+
+19-12-2026T04:16:49 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:16:49 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:16:49 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:16:50 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:16:50 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:16:50 - [MESSAGE][INFO] - S3-M2: Search text and status tab combine with AND semantics.
+
+19-12-2026T04:16:52 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:16:52 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NjQ2NTA1LCJleHAiOjE3OTc2NzUzMDV9.fxStlUS3RrFPAal3xcdDrgtc2rqV-JXaPClW4BG_t78"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:16:52 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients' successfully
+
+19-12-2026T04:16:52 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:16:52 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:16:54 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:16:54 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:16:55 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:16:55 - [MESSAGE][PASSED] - Text of object '' is: 'Patients'
+
+19-12-2026T04:16:55 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:55 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:16:55 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+19-12-2026T04:16:59 - [MESSAGE][PASSED] - Keys 'S3QK46610719' sent to object: ''
+
+19-12-2026T04:16:59 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').value' successfully
+
+19-12-2026T04:16:59 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:59 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:16:59 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:17:00 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:17:00 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Active']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Active']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+19-12-2026T04:17:00 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:17:00 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:17:00 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:17:00 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Suspended']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Suspended']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+19-12-2026T04:17:00 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:17:01 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:17:01 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:17:01 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Inactive']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Inactive']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+19-12-2026T04:17:01 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:17:01 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:17:01 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='All']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='All']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+19-12-2026T04:17:01 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:17:02 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:17:02 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-19.png]]
+
+19-12-2026T04:17:02 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-20 Unknown search shows empty state and the clear button resets the search" time="14.597" classname="Test Cases/S3/S3-KAT-20 Unknown search shows empty state and the clear button resets the search" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:17:02 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-20 Unknown search shows empty state and the clear button resets the search: Test Cases/S3/S3-KAT-20 Unknown search shows empty state and the clear button resets the search
+
+19-12-2026T04:17:02 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-20"): Browser is closed
+
+19-12-2026T04:17:02 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:17:02 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:17:02 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:17:04 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:17:04 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:17:04 - [MESSAGE][INFO] - S3-M2: Unknown search shows empty state and the clear button resets the search.
+
+19-12-2026T04:17:05 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:17:05 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NjQ2NTA1LCJleHAiOjE3OTc2NzUzMDV9.fxStlUS3RrFPAal3xcdDrgtc2rqV-JXaPClW4BG_t78"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:17:06 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients' successfully
+
+19-12-2026T04:17:06 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:17:06 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:17:07 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:17:08 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:17:08 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:17:08 - [MESSAGE][PASSED] - Text of object '' is: 'Patients'
+
+19-12-2026T04:17:08 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:17:08 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:17:09 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+19-12-2026T04:17:14 - [MESSAGE][PASSED] - Keys 'zzzS3QK46624229zzz' sent to object: ''
+
+19-12-2026T04:17:14 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').value' successfully
+
+19-12-2026T04:17:14 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:17:14 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:17:14 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:17:14 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+19-12-2026T04:17:14 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('table tbody tr').length)' successfully
+
+19-12-2026T04:17:14 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+19-12-2026T04:17:15 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:17:15 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("div.relative.flex-1 > button"); if(!el){throw new Error('Element not found: '+"div.relative.flex-1 > button");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+19-12-2026T04:17:15 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('input-patient-search').value' successfully
+
+19-12-2026T04:17:15 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:17:15 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:17:15 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:17:16 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll('table tbody tr')).map(function(tr){return Array.from(tr.querySelectorAll('td')).map(function(td){return (td.innerText || '').trim();});}))' successfully
+
+19-12-2026T04:17:16 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+19-12-2026T04:17:16 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-20.png]]
+
+19-12-2026T04:17:17 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[19-12-2026T04:14:58 - [TEST_SUITE][PASSED] - S3-M2 Patient Search & Status Filtering: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

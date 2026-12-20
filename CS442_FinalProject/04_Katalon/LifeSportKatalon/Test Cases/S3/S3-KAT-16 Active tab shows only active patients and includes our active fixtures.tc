@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S3-KAT-16 - Active tab shows only active patients and includes our active fixtures</description>
+   <name>S3-KAT-16 Active tab shows only active patients and includes our active fixtures</name>
+   <tag>CS442</tag>
+   <comment>S3-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>07508d66-5df2-5b85-8023-a9b5b4a18ec7</testCaseGuid>
+</TestCaseEntity>

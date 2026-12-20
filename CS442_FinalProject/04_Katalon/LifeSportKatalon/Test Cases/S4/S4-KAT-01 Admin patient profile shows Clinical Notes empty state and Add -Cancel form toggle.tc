@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-01 - Admin patient profile shows Clinical Notes empty state and Add/Cancel form toggle</description>
+   <name>S4-KAT-01 Admin patient profile shows Clinical Notes empty state and Add -Cancel form toggle</name>
+   <tag>CS442</tag>
+   <comment>S4-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2bb22b4b-9e3a-5a25-b0b6-141bbb36ed5c</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-02 - Physio adds a default-severity clinical note and it renders with an Information badge</description>
+   <name>S4-KAT-02 Physio adds a default-severity clinical note and it renders with an Information badge</name>
+   <tag>CS442</tag>
+   <comment>S4-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bc5966c0-f8b7-581b-9220-159f5ef15868</testCaseGuid>
+</TestCaseEntity>

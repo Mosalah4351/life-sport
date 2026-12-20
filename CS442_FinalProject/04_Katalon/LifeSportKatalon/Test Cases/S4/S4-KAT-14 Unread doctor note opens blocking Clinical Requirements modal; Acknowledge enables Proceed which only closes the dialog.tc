@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-14 - Unread doctor note opens blocking Clinical Requirements modal; Acknowledge enables Proceed which only closes the dialog</description>
+   <name>S4-KAT-14 Unread doctor note opens blocking Clinical Requirements modal; Acknowledge enables Proceed which only closes the dialog</name>
+   <tag>CS442</tag>
+   <comment>S4-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d7f95f2d-3540-531d-8601-b5ae2f5308cb</testCaseGuid>
+</TestCaseEntity>

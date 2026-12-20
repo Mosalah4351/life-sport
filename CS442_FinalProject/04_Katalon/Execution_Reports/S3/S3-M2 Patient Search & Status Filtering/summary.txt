@@ -1,0 +1,9 @@
+LifeSport CS442 — Katalon Studio execution report
+Suite: S3-M2 Patient Search & Status Filtering
+Student: S3
+Run timestamp: 20261219_041450
+Executed: Windows 11 64bit | Katalon 11.8.0 | Chrome 159.0.8154.59 | Selenium 4.46.0
+Result: 10/10 passed (PASSED)
+Duration: 138.36 s
+
+Files: report.html (Katalon HTML report), results.csv (case rows), JUnit_Report.xml, ../screenshots/S3-KAT-*.png (per-case screenshots taken by WebUI.takeScreenshot).

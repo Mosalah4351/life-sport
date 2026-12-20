@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-06 - Quirk: Cancel retains clinical note draft body and severity when the form is reopened</description>
+   <name>S4-KAT-06 Quirk - Cancel retains clinical note draft body and severity when the form is reopened</name>
+   <tag>CS442</tag>
+   <comment>S4-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a70efdfb-1445-5c6e-a8ba-cdaf267cb151</testCaseGuid>
+</TestCaseEntity>

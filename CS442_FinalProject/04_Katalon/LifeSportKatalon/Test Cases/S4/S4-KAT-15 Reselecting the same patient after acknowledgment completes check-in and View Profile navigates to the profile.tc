@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-15 - Reselecting the same patient after acknowledgment completes check-in and View Profile navigates to the profile</description>
+   <name>S4-KAT-15 Reselecting the same patient after acknowledgment completes check-in and View Profile navigates to the profile</name>
+   <tag>CS442</tag>
+   <comment>S4-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8408d7db-d2ba-519d-9c86-02866af19d9d</testCaseGuid>
+</TestCaseEntity>

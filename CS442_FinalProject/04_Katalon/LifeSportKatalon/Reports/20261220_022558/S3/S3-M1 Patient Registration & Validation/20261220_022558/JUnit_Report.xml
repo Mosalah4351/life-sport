@@ -1,0 +1,1180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="S3-M1 Patient Registration &amp; Validation" time="153.903" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="S3-M1 Patient Registration &amp; Validation" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0" time="153.903" timestamp="2026-12-20T00:26:06.312Z" hostname="mosal - host.docker.internal" id="Test Suites/S3/S3-M1 Patient Registration &amp; Validation" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_022558\\S3\\S3-M1 Patient Registration &amp; Validation\\20261220_022558"/>
+         <property name="logFiles" value="D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_022558\\S3\\S3-M1 Patient Registration &amp; Validation\\20261220_022558\\console0.log, D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_022558\\S3\\S3-M1 Patient Registration &amp; Validation\\20261220_022558\\execution0.log"/>
+         <property name="attachments" value="C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-01.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-02.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-03.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-04.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-05.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-06.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-07.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-08.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-09.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-10.png"/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="mosal - host.docker.internal"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.8.0"/>
+         <property name="browser" value="Chrome 159.0.8154.59"/>
+         <property name="userFullName" value="Mohamed Salah Mohamed Saied"/>
+         <property name="hostAddress" value="192.168.1.11"/>
+         <property name="sessionId" value="87e56e711ebf063fccfe2bbf41a24153"/>
+         <property name="projectName" value="LifeSportKatalon"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/S3/S3-KAT-01 Registration page renders profile, billing and schedule sections with company -self-pay toggle" time="19.949" classname="Test Cases/S3/S3-KAT-01 Registration page renders profile, billing and schedule sections with company -self-pay toggle" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:26:06 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-01 Registration page renders profile, billing and schedule sections with company -self-pay toggle: Test Cases/S3/S3-KAT-01 Registration page renders profile, billing and schedule sections with company -self-pay toggle
+
+20-12-2026T02:26:07 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-01"): Browser is closed
+
+20-12-2026T02:26:08 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:26:08 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:26:08 - [MESSAGE][WARNING] - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+
+20-12-2026T02:26:08 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:26:12 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:26:13 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:26:13 - [MESSAGE][INFO] - S3-M1: Registration page renders profile, billing and schedule sections with company/self-pay toggle.
+
+20-12-2026T02:26:14 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:26:14 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2MzczLCJleHAiOjE3OTc3NTUxNzN9.ku4DWYbcdZBmleVWtpSb-Nr_MCUexMX4AhN_VifQ9lk"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:26:15 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/new' successfully
+
+20-12-2026T02:26:15 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:26:15 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:26:16 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:26:16 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:16 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:26:16 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:26:17 - [MESSAGE][PASSED] - Text of object '' is: 'Register Patient'
+
+20-12-2026T02:26:17 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:17 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#input-name")' successfully
+
+20-12-2026T02:26:17 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:17 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#input-phone")' successfully
+
+20-12-2026T02:26:17 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:17 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#input-password")' successfully
+
+20-12-2026T02:26:18 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:18 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#input-age")' successfully
+
+20-12-2026T02:26:18 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:18 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#input-job")' successfully
+
+20-12-2026T02:26:18 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:18 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#input-address")' successfully
+
+20-12-2026T02:26:18 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:18 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#input-referring-doctor")' successfully
+
+20-12-2026T02:26:19 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:19 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#input-injury")' successfully
+
+20-12-2026T02:26:19 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:19 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#select-company")' successfully
+
+20-12-2026T02:26:19 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('select-company').value' successfully
+
+20-12-2026T02:26:19 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#input-self-pay")' successfully
+
+20-12-2026T02:26:19 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#select-contract")' successfully
+
+20-12-2026T02:26:19 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:19 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#day-Saturday")' successfully
+
+20-12-2026T02:26:19 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:19 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#day-Sunday")' successfully
+
+20-12-2026T02:26:20 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:20 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#day-Monday")' successfully
+
+20-12-2026T02:26:20 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:20 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#day-Tuesday")' successfully
+
+20-12-2026T02:26:20 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:20 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#day-Wednesday")' successfully
+
+20-12-2026T02:26:20 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:20 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#day-Thursday")' successfully
+
+20-12-2026T02:26:21 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:21 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#day-Friday")' successfully
+
+20-12-2026T02:26:21 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:21 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:22 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:22 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:22 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.querySelectorAll('#select-company option').length)' successfully
+
+20-12-2026T02:26:22 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:23 - [MESSAGE][PASSED] - All options with value '6b25bfc628cee029733da9b7' are selected in object '' 
+
+20-12-2026T02:26:23 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:24 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: #input-self-pay' is not present after '15' second(s)
+
+20-12-2026T02:26:24 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:25 - [MESSAGE][PASSED] - All options with value '' are selected in object '' 
+
+20-12-2026T02:26:25 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:25 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: #select-contract' is not present after '15' second(s)
+
+20-12-2026T02:26:26 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-01.png]]
+
+20-12-2026T02:26:26 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-02 Empty submit shows Required -Invalid phone -Min 8 characters -Required errors and stays on page" time="10.951" classname="Test Cases/S3/S3-KAT-02 Empty submit shows Required -Invalid phone -Min 8 characters -Required errors and stays on page" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:26:26 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-02 Empty submit shows Required -Invalid phone -Min 8 characters -Required errors and stays on page: Test Cases/S3/S3-KAT-02 Empty submit shows Required -Invalid phone -Min 8 characters -Required errors and stays on page
+
+20-12-2026T02:26:26 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-02"): Browser is closed
+
+20-12-2026T02:26:26 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:26:26 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:26:26 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:26:28 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:26:28 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:26:28 - [MESSAGE][INFO] - S3-M1: Empty submit shows Required/Invalid phone/Min 8 characters/Required errors and stays on page.
+
+20-12-2026T02:26:29 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:26:29 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2MzczLCJleHAiOjE3OTc3NTUxNzN9.ku4DWYbcdZBmleVWtpSb-Nr_MCUexMX4AhN_VifQ9lk"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:26:30 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/new' successfully
+
+20-12-2026T02:26:30 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:26:30 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:26:31 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:26:31 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:31 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:26:31 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:26:32 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:26:32 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:32 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:26:33 - [MESSAGE][PASSED] - Text of object '' is: 'Required'
+
+20-12-2026T02:26:33 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:33 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:26:33 - [MESSAGE][PASSED] - Text of object '' is: 'Invalid phone'
+
+20-12-2026T02:26:34 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:34 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:26:34 - [MESSAGE][PASSED] - Text of object '' is: 'Min 8 characters'
+
+20-12-2026T02:26:34 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:35 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:26:35 - [MESSAGE][PASSED] - Text of object '' is: 'Required'
+
+20-12-2026T02:26:35 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:26:35 - [MESSAGE][PASSED] - Attribute 'aria-invalid' of object '' is: 'true'
+
+20-12-2026T02:26:36 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:26:36 - [MESSAGE][PASSED] - Attribute 'aria-invalid' of object '' is: 'true'
+
+20-12-2026T02:26:36 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:26:36 - [MESSAGE][PASSED] - Attribute 'aria-invalid' of object '' is: 'true'
+
+20-12-2026T02:26:36 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:26:37 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-02.png]]
+
+20-12-2026T02:26:37 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-03 UI phone regex rejects short, wrong-prefix, +20 international and spaced formats" time="24.482" classname="Test Cases/S3/S3-KAT-03 UI phone regex rejects short, wrong-prefix, +20 international and spaced formats" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:26:37 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-03 UI phone regex rejects short, wrong-prefix, +20 international and spaced formats: Test Cases/S3/S3-KAT-03 UI phone regex rejects short, wrong-prefix, +20 international and spaced formats
+
+20-12-2026T02:26:37 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-03"): Browser is closed
+
+20-12-2026T02:26:37 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:26:37 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:26:37 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:26:39 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:26:39 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:26:39 - [MESSAGE][INFO] - S3-M1: UI phone regex rejects short, wrong-prefix, +20 international and spaced formats.
+
+20-12-2026T02:26:40 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:26:40 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2MzczLCJleHAiOjE3OTc3NTUxNzN9.ku4DWYbcdZBmleVWtpSb-Nr_MCUexMX4AhN_VifQ9lk"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:26:41 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/new' successfully
+
+20-12-2026T02:26:41 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:26:41 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:26:41 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:26:42 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:42 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:26:42 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:42 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:26:43 - [MESSAGE][PASSED] - Keys 'S3 UI Phone Check' sent to object: ''
+
+20-12-2026T02:26:43 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:43 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:26:43 - [MESSAGE][PASSED] - Keys 'Patient@123' sent to object: ''
+
+20-12-2026T02:26:44 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:44 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:26:44 - [MESSAGE][PASSED] - Keys '100' sent to object: ''
+
+20-12-2026T02:26:45 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:45 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:26:45 - [MESSAGE][PASSED] - Keys '0101234567' sent to object: ''
+
+20-12-2026T02:26:46 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:26:46 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:26:46 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:47 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:26:47 - [MESSAGE][PASSED] - Text of object '' is: 'Invalid phone'
+
+20-12-2026T02:26:47 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:47 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:26:48 - [MESSAGE][PASSED] - Keys '01007314001' sent to object: ''
+
+20-12-2026T02:26:48 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: #input-phone-error' is not present after '15' second(s)
+
+20-12-2026T02:26:48 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:49 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:26:49 - [MESSAGE][PASSED] - Keys '01612345678' sent to object: ''
+
+20-12-2026T02:26:50 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:26:50 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:26:50 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:51 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:26:51 - [MESSAGE][PASSED] - Text of object '' is: 'Invalid phone'
+
+20-12-2026T02:26:51 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:26:51 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:51 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:26:52 - [MESSAGE][PASSED] - Keys '01011363002' sent to object: ''
+
+20-12-2026T02:26:52 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: #input-phone-error' is not present after '15' second(s)
+
+20-12-2026T02:26:52 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:53 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:26:53 - [MESSAGE][PASSED] - Keys '+201012345678' sent to object: ''
+
+20-12-2026T02:26:54 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:26:54 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:26:55 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:55 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:26:55 - [MESSAGE][PASSED] - Text of object '' is: 'Invalid phone'
+
+20-12-2026T02:26:55 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:26:55 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:56 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:26:56 - [MESSAGE][PASSED] - Keys '01015545003' sent to object: ''
+
+20-12-2026T02:26:56 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: #input-phone-error' is not present after '15' second(s)
+
+20-12-2026T02:26:57 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:57 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:26:57 - [MESSAGE][PASSED] - Keys '010 1234 5678' sent to object: ''
+
+20-12-2026T02:26:58 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:26:58 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:26:59 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:26:59 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:26:59 - [MESSAGE][PASSED] - Text of object '' is: 'Invalid phone'
+
+20-12-2026T02:26:59 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:26:59 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:00 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:00 - [MESSAGE][PASSED] - Keys '01119673004' sent to object: ''
+
+20-12-2026T02:27:01 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: #input-phone-error' is not present after '15' second(s)
+
+20-12-2026T02:27:01 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:27:01 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-03.png]]
+
+20-12-2026T02:27:02 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-04 Password BVA - 7 characters rejected with Min 8 characters, 8 characters accepted" time="14.738" classname="Test Cases/S3/S3-KAT-04 Password BVA - 7 characters rejected with Min 8 characters, 8 characters accepted" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:27:02 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-04 Password BVA - 7 characters rejected with Min 8 characters, 8 characters accepted: Test Cases/S3/S3-KAT-04 Password BVA - 7 characters rejected with Min 8 characters, 8 characters accepted
+
+20-12-2026T02:27:02 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-04"): Browser is closed
+
+20-12-2026T02:27:02 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:27:02 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:27:02 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:27:04 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:27:04 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:27:04 - [MESSAGE][INFO] - S3-M1: Password BVA - 7 characters rejected with Min 8 characters, 8 characters accepted and logs in.
+
+20-12-2026T02:27:05 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:27:05 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2MzczLCJleHAiOjE3OTc3NTUxNzN9.ku4DWYbcdZBmleVWtpSb-Nr_MCUexMX4AhN_VifQ9lk"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:27:06 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/new' successfully
+
+20-12-2026T02:27:06 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:27:06 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:27:07 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:27:07 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:07 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:27:07 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:08 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:08 - [MESSAGE][PASSED] - Keys 'S3 UI Pw BVA 24326-1' sent to object: ''
+
+20-12-2026T02:27:08 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:09 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:09 - [MESSAGE][PASSED] - Keys '01224327005' sent to object: ''
+
+20-12-2026T02:27:09 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:10 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:10 - [MESSAGE][PASSED] - Keys '1234567' sent to object: ''
+
+20-12-2026T02:27:10 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:10 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:11 - [MESSAGE][PASSED] - Keys '120' sent to object: ''
+
+20-12-2026T02:27:11 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:27:11 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:27:12 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:12 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:27:12 - [MESSAGE][PASSED] - Text of object '' is: 'Min 8 characters'
+
+20-12-2026T02:27:12 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:27:13 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:13 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:13 - [MESSAGE][PASSED] - Keys '12345678' sent to object: ''
+
+20-12-2026T02:27:14 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: #input-password-error' is not present after '15' second(s)
+
+20-12-2026T02:27:14 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:27:14 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:27:14 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:27:15 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:27:15 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:27:15 - [MESSAGE][PASSED] - Text of object '' is: 'S3 UI Pw BVA 24326-1'
+
+20-12-2026T02:27:16 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-04.png]]
+
+20-12-2026T02:27:16 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-05 Full registration navigates to profile with 300px QR, default active status and persisted fields" time="18.96" classname="Test Cases/S3/S3-KAT-05 Full registration navigates to profile with 300px QR, default active status and persisted fields" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:27:16 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-05 Full registration navigates to profile with 300px QR, default active status and persisted fields: Test Cases/S3/S3-KAT-05 Full registration navigates to profile with 300px QR, default active status and persisted fields
+
+20-12-2026T02:27:16 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-05"): Browser is closed
+
+20-12-2026T02:27:16 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:27:16 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:27:16 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:27:18 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:27:18 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:27:18 - [MESSAGE][INFO] - S3-M1: Full registration navigates to profile with 300px QR, default active status and persisted fields.
+
+20-12-2026T02:27:20 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:27:20 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2MzczLCJleHAiOjE3OTc3NTUxNzN9.ku4DWYbcdZBmleVWtpSb-Nr_MCUexMX4AhN_VifQ9lk"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:27:20 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/new' successfully
+
+20-12-2026T02:27:20 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:27:20 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:27:21 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:27:21 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:21 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:27:21 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:22 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:22 - [MESSAGE][PASSED] - Keys 'S3 UI Full 38657-2' sent to object: ''
+
+20-12-2026T02:27:22 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:23 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:23 - [MESSAGE][PASSED] - Keys '01038658006' sent to object: ''
+
+20-12-2026T02:27:23 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:23 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:24 - [MESSAGE][PASSED] - Keys 'Patient@123' sent to object: ''
+
+20-12-2026T02:27:24 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:24 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:25 - [MESSAGE][PASSED] - Keys '250' sent to object: ''
+
+20-12-2026T02:27:25 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:25 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:25 - [MESSAGE][PASSED] - Keys '34' sent to object: ''
+
+20-12-2026T02:27:26 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:26 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:26 - [MESSAGE][PASSED] - Keys 'Engineer' sent to object: ''
+
+20-12-2026T02:27:26 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:27 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:27 - [MESSAGE][PASSED] - Keys 'Giza' sent to object: ''
+
+20-12-2026T02:27:27 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:27 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:28 - [MESSAGE][PASSED] - Keys 'Dr. S3' sent to object: ''
+
+20-12-2026T02:27:28 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:28 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:29 - [MESSAGE][PASSED] - Keys 'Lower back pain' sent to object: ''
+
+20-12-2026T02:27:29 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:29 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:30 - [MESSAGE][PASSED] - Keys '2' sent to object: ''
+
+20-12-2026T02:27:30 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:30 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:31 - [MESSAGE][PASSED] - Keys '6' sent to object: ''
+
+20-12-2026T02:27:31 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:31 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:31 - [MESSAGE][PASSED] - Keys '20' sent to object: ''
+
+20-12-2026T02:27:32 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:32 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#day-Saturday"); if(!el){throw new Error('Element not found: '+"#day-Saturday");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:27:32 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:32 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#day-Monday"); if(!el){throw new Error('Element not found: '+"#day-Monday");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:27:32 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:32 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#day-Wednesday"); if(!el){throw new Error('Element not found: '+"#day-Wednesday");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:27:33 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:27:33 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:27:33 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:27:33 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:27:34 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:27:34 - [MESSAGE][PASSED] - Text of object '' is: 'S3 UI Full 38657-2'
+
+20-12-2026T02:27:34 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:34 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var img=document.getElementById('patient-qr-image'); return !!img && img.complete && img.naturalWidth > 0;})()' successfully
+
+20-12-2026T02:27:34 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.getElementById('patient-qr-image').naturalWidth)' successfully
+
+20-12-2026T02:27:34 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.getElementById('patient-qr-image').naturalHeight)' successfully
+
+20-12-2026T02:27:34 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('patient-qr-image').getAttribute('src').slice(0,22)' successfully
+
+20-12-2026T02:27:34 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:34 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('select-status').value' successfully
+
+20-12-2026T02:27:35 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-05.png]]
+
+20-12-2026T02:27:35 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-06 Minimal required-only registration succeeds with server defaults" time="11.258" classname="Test Cases/S3/S3-KAT-06 Minimal required-only registration succeeds with server defaults" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:27:35 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-06 Minimal required-only registration succeeds with server defaults: Test Cases/S3/S3-KAT-06 Minimal required-only registration succeeds with server defaults
+
+20-12-2026T02:27:35 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-06"): Browser is closed
+
+20-12-2026T02:27:35 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:27:35 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:27:35 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:27:37 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:27:37 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:27:37 - [MESSAGE][INFO] - S3-M1: Minimal required-only registration succeeds with server defaults.
+
+20-12-2026T02:27:38 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:27:38 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2MzczLCJleHAiOjE3OTc3NTUxNzN9.ku4DWYbcdZBmleVWtpSb-Nr_MCUexMX4AhN_VifQ9lk"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:27:39 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/new' successfully
+
+20-12-2026T02:27:39 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:27:39 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:27:40 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:27:40 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:40 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:27:40 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:40 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:41 - [MESSAGE][PASSED] - Keys 'S3 UI Minimal 57683-3' sent to object: ''
+
+20-12-2026T02:27:41 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:41 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:42 - [MESSAGE][PASSED] - Keys '01557683007' sent to object: ''
+
+20-12-2026T02:27:42 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:42 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:43 - [MESSAGE][PASSED] - Keys 'Patient@123' sent to object: ''
+
+20-12-2026T02:27:43 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:43 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:43 - [MESSAGE][PASSED] - Keys '150' sent to object: ''
+
+20-12-2026T02:27:44 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:27:44 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:27:44 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:27:44 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:27:45 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:27:45 - [MESSAGE][PASSED] - Text of object '' is: 'S3 UI Minimal 57683-3'
+
+20-12-2026T02:27:45 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:45 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('select-status').value' successfully
+
+20-12-2026T02:27:45 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:46 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var img=document.getElementById('patient-qr-image'); return !!img && img.complete && img.naturalWidth > 0;})()' successfully
+
+20-12-2026T02:27:46 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.getElementById('patient-qr-image').naturalWidth)' successfully
+
+20-12-2026T02:27:46 - [MESSAGE][PASSED] - Execute JavaScript 'return String(document.getElementById('patient-qr-image').naturalHeight)' successfully
+
+20-12-2026T02:27:46 - [MESSAGE][PASSED] - Execute JavaScript 'return document.getElementById('patient-qr-image').getAttribute('src').slice(0,22)' successfully
+
+20-12-2026T02:27:46 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-06.png]]
+
+20-12-2026T02:27:47 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-07 Day pills toggle correctly and minimum session limits 1 -1 -1 are accepted" time="16.99" classname="Test Cases/S3/S3-KAT-07 Day pills toggle correctly and minimum session limits 1 -1 -1 are accepted" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:27:47 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-07 Day pills toggle correctly and minimum session limits 1 -1 -1 are accepted: Test Cases/S3/S3-KAT-07 Day pills toggle correctly and minimum session limits 1 -1 -1 are accepted
+
+20-12-2026T02:27:47 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-07"): Browser is closed
+
+20-12-2026T02:27:47 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:27:47 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:27:47 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:27:49 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:27:49 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:27:49 - [MESSAGE][INFO] - S3-M1: Day pills toggle correctly and minimum session limits 1/1/1 are accepted.
+
+20-12-2026T02:27:50 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:27:50 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2MzczLCJleHAiOjE3OTc3NTUxNzN9.ku4DWYbcdZBmleVWtpSb-Nr_MCUexMX4AhN_VifQ9lk"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:27:51 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/new' successfully
+
+20-12-2026T02:27:51 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:27:51 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:27:51 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:27:51 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:51 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:27:52 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:52 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:52 - [MESSAGE][PASSED] - Keys 'S3 UI Schedule 69298-4' sent to object: ''
+
+20-12-2026T02:27:53 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:53 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:53 - [MESSAGE][PASSED] - Keys '01169299008' sent to object: ''
+
+20-12-2026T02:27:54 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:54 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:54 - [MESSAGE][PASSED] - Keys 'Patient@123' sent to object: ''
+
+20-12-2026T02:27:54 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:55 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:55 - [MESSAGE][PASSED] - Keys '100' sent to object: ''
+
+20-12-2026T02:27:55 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:55 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#day-Saturday"); if(!el){throw new Error('Element not found: '+"#day-Saturday");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:27:55 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:27:56 - [MESSAGE][PASSED] - Attribute 'class' of object '' is: 'px-3 py-1.5 rounded-full text-xs font-medium border transition-colors bg-primary-100 border-primary-500 text-primary-700'
+
+20-12-2026T02:27:56 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#day-Monday"); if(!el){throw new Error('Element not found: '+"#day-Monday");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:27:56 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:27:56 - [MESSAGE][PASSED] - Attribute 'class' of object '' is: 'px-3 py-1.5 rounded-full text-xs font-medium border transition-colors bg-primary-100 border-primary-500 text-primary-700'
+
+20-12-2026T02:27:56 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#day-Monday"); if(!el){throw new Error('Element not found: '+"#day-Monday");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:27:56 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:27:57 - [MESSAGE][PASSED] - Attribute 'class' of object '' is: 'px-3 py-1.5 rounded-full text-xs font-medium border transition-colors bg-white border-surface-200 text-surface-600'
+
+20-12-2026T02:27:57 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#day-Tuesday"); if(!el){throw new Error('Element not found: '+"#day-Tuesday");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:27:57 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#day-Wednesday"); if(!el){throw new Error('Element not found: '+"#day-Wednesday");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:27:57 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:27:57 - [MESSAGE][PASSED] - Attribute 'class' of object '' is: 'px-3 py-1.5 rounded-full text-xs font-medium border transition-colors bg-primary-100 border-primary-500 text-primary-700'
+
+20-12-2026T02:27:57 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:27:58 - [MESSAGE][PASSED] - Attribute 'class' of object '' is: 'px-3 py-1.5 rounded-full text-xs font-medium border transition-colors bg-white border-surface-200 text-surface-600'
+
+20-12-2026T02:27:58 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:27:58 - [MESSAGE][PASSED] - Attribute 'class' of object '' is: 'px-3 py-1.5 rounded-full text-xs font-medium border transition-colors bg-primary-100 border-primary-500 text-primary-700'
+
+20-12-2026T02:27:58 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:27:59 - [MESSAGE][PASSED] - Attribute 'class' of object '' is: 'px-3 py-1.5 rounded-full text-xs font-medium border transition-colors bg-primary-100 border-primary-500 text-primary-700'
+
+20-12-2026T02:27:59 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:27:59 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:27:59 - [MESSAGE][PASSED] - Keys '1' sent to object: ''
+
+20-12-2026T02:28:00 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:00 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:00 - [MESSAGE][PASSED] - Keys '1' sent to object: ''
+
+20-12-2026T02:28:00 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:01 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:01 - [MESSAGE][PASSED] - Keys '1' sent to object: ''
+
+20-12-2026T02:28:01 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:28:02 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:28:02 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:28:02 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:28:03 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:28:03 - [MESSAGE][PASSED] - Text of object '' is: 'S3 UI Schedule 69298-4'
+
+20-12-2026T02:28:03 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-07.png]]
+
+20-12-2026T02:28:04 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-08 Native HTML5 min validation blocks negative self-pay and zero -negative limits before any API call" time="16.941" classname="Test Cases/S3/S3-KAT-08 Native HTML5 min validation blocks negative self-pay and zero -negative limits before any API call" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:28:04 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-08 Native HTML5 min validation blocks negative self-pay and zero -negative limits before any API call: Test Cases/S3/S3-KAT-08 Native HTML5 min validation blocks negative self-pay and zero -negative limits before any API call
+
+20-12-2026T02:28:04 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-08"): Browser is closed
+
+20-12-2026T02:28:04 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:28:04 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:28:04 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:28:05 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:28:05 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:28:05 - [MESSAGE][INFO] - S3-M1: Native HTML5 min validation blocks negative self-pay and zero/negative limits before any API call.
+
+20-12-2026T02:28:06 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:28:06 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2MzczLCJleHAiOjE3OTc3NTUxNzN9.ku4DWYbcdZBmleVWtpSb-Nr_MCUexMX4AhN_VifQ9lk"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:28:07 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/new' successfully
+
+20-12-2026T02:28:07 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:28:07 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:28:08 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:28:08 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:08 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:28:08 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:09 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:09 - [MESSAGE][PASSED] - Keys 'S3 UI NativeMin 85781-5' sent to object: ''
+
+20-12-2026T02:28:09 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:09 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:10 - [MESSAGE][PASSED] - Keys '01085782009' sent to object: ''
+
+20-12-2026T02:28:10 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:10 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:10 - [MESSAGE][PASSED] - Keys 'Patient@123' sent to object: ''
+
+20-12-2026T02:28:11 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:11 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:11 - [MESSAGE][PASSED] - Keys '-1' sent to object: ''
+
+20-12-2026T02:28:12 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:12 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:12 - [MESSAGE][PASSED] - Keys '0' sent to object: ''
+
+20-12-2026T02:28:12 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:13 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:13 - [MESSAGE][PASSED] - Keys '-1' sent to object: ''
+
+20-12-2026T02:28:13 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:13 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:14 - [MESSAGE][PASSED] - Keys '0' sent to object: ''
+
+20-12-2026T02:28:14 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify((function(){var sp=document.getElementById('input-self-pay');var d=document.getElementById('input-max-day');var w=document.getElementById('input-max-week');var m=document.getElementById('input-max-month');return {formValid: document.querySelector('form').checkValidity(), selfPayUnderflow: sp.validity.rangeUnderflow, dayUnderflow: d.validity.rangeUnderflow, weekUnderflow: w.validity.rangeUnderflow, monthUnderflow: m.validity.rangeUnderflow};})())' successfully
+
+20-12-2026T02:28:14 - [MESSAGE][PASSED] - Execute JavaScript 'window.__s3SubmitFired = 0; document.querySelector('form').addEventListener('submit', function(){ window.__s3SubmitFired += 1; }); return true;' successfully
+
+20-12-2026T02:28:14 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:28:14 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:28:14 - [MESSAGE][PASSED] - Execute JavaScript 'return String(window.__s3SubmitFired)' successfully
+
+20-12-2026T02:28:14 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:28:14 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("#input-self-pay-error")' successfully
+
+20-12-2026T02:28:14 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:15 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:15 - [MESSAGE][PASSED] - Keys '0' sent to object: ''
+
+20-12-2026T02:28:15 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify((function(){var el=document.getElementById('input-self-pay');return {underflow: el.validity.rangeUnderflow, valid: el.checkValidity()};})())' successfully
+
+20-12-2026T02:28:15 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:15 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:16 - [MESSAGE][PASSED] - Keys '100' sent to object: ''
+
+20-12-2026T02:28:16 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:16 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:17 - [MESSAGE][PASSED] - Keys '1' sent to object: ''
+
+20-12-2026T02:28:17 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:17 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:17 - [MESSAGE][PASSED] - Keys '1' sent to object: ''
+
+20-12-2026T02:28:18 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:18 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:18 - [MESSAGE][PASSED] - Keys '1' sent to object: ''
+
+20-12-2026T02:28:18 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:28:19 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:28:19 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:28:19 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:28:20 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:28:20 - [MESSAGE][PASSED] - Text of object '' is: 'S3 UI NativeMin 85781-5'
+
+20-12-2026T02:28:20 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-08.png]]
+
+20-12-2026T02:28:21 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-09 Duplicate phone shows amber warning and Cancel dismisses it without creating a patient" time="9.941" classname="Test Cases/S3/S3-KAT-09 Duplicate phone shows amber warning and Cancel dismisses it without creating a patient" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:28:21 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-09 Duplicate phone shows amber warning and Cancel dismisses it without creating a patient: Test Cases/S3/S3-KAT-09 Duplicate phone shows amber warning and Cancel dismisses it without creating a patient
+
+20-12-2026T02:28:21 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-09"): Browser is closed
+
+20-12-2026T02:28:21 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:28:21 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:28:21 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:28:22 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:28:22 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:28:22 - [MESSAGE][INFO] - S3-M1: Duplicate phone shows amber warning and Cancel dismisses it without creating a patient.
+
+20-12-2026T02:28:23 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:28:23 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2MzczLCJleHAiOjE3OTc3NTUxNzN9.ku4DWYbcdZBmleVWtpSb-Nr_MCUexMX4AhN_VifQ9lk"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:28:24 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/new' successfully
+
+20-12-2026T02:28:24 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:28:24 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:28:24 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:28:24 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:24 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:28:25 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:25 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:25 - [MESSAGE][PASSED] - Keys 'S3 UI Duplicate Cancel' sent to object: ''
+
+20-12-2026T02:28:26 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:26 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:26 - [MESSAGE][PASSED] - Keys '01112345678' sent to object: ''
+
+20-12-2026T02:28:26 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:27 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:27 - [MESSAGE][PASSED] - Keys 'Patient@123' sent to object: ''
+
+20-12-2026T02:28:27 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:27 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:28 - [MESSAGE][PASSED] - Keys '100' sent to object: ''
+
+20-12-2026T02:28:28 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:28:28 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:28:28 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:28:29 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:29 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:28:29 - [MESSAGE][PASSED] - Text of object '' is: 'Continue'
+
+20-12-2026T02:28:29 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:29 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'bg-amber-50')]//button[normalize-space()='Cancel']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'bg-amber-50')]//button[normalize-space()='Cancel']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:28:29 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:28:29 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:28:29 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:28:30 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-09.png]]
+
+20-12-2026T02:28:30 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/S3-KAT-10 Confirmed duplicate Continue currently fails with E11000 duplicate key error (defect)" time="9.227" classname="Test Cases/S3/S3-KAT-10 Confirmed duplicate Continue currently fails with E11000 duplicate key error (defect)" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:28:30 - [TEST_CASE][PASSED] - Test Cases/S3/S3-KAT-10 Confirmed duplicate Continue currently fails with E11000 duplicate key error (defect): Test Cases/S3/S3-KAT-10 Confirmed duplicate Continue currently fails with E11000 duplicate key error (defect)
+
+20-12-2026T02:28:31 - [TEST_STEP][PASSED] - S3Cases.run("S3-KAT-10"): Browser is closed
+
+20-12-2026T02:28:31 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:28:31 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:28:31 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:28:32 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:28:32 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:28:32 - [MESSAGE][INFO] - S3-M1: Confirmed duplicate Continue currently fails with E11000 duplicate key error (documented defect).
+
+20-12-2026T02:28:33 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:28:33 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2MzczLCJleHAiOjE3OTc3NTUxNzN9.ku4DWYbcdZBmleVWtpSb-Nr_MCUexMX4AhN_VifQ9lk"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:28:34 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/new' successfully
+
+20-12-2026T02:28:34 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:28:34 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:28:34 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:28:34 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:34 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:28:35 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:35 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:35 - [MESSAGE][PASSED] - Keys 'S3 UI Duplicate Continue' sent to object: ''
+
+20-12-2026T02:28:35 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:36 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:36 - [MESSAGE][PASSED] - Keys '01112345678' sent to object: ''
+
+20-12-2026T02:28:36 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:36 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:37 - [MESSAGE][PASSED] - Keys 'Patient@123' sent to object: ''
+
+20-12-2026T02:28:37 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:37 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:28:38 - [MESSAGE][PASSED] - Keys '100' sent to object: ''
+
+20-12-2026T02:28:38 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:28:38 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:28:38 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:28:39 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:28:39 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#btn-confirm-duplicate"); if(!el){throw new Error('Element not found: '+"#btn-confirm-duplicate");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:28:39 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:28:39 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:28:39 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:28:39 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:28:39 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S3\S3-KAT-10.png]]
+
+20-12-2026T02:28:40 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[20-12-2026T02:26:06 - [TEST_SUITE][PASSED] - S3-M1 Patient Registration & Validation: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

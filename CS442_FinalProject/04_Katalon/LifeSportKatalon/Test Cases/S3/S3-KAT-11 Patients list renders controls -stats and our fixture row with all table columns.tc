@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S3-KAT-11 - Patients list renders controls/stats and our fixture row with all table columns</description>
+   <name>S3-KAT-11 Patients list renders controls -stats and our fixture row with all table columns</name>
+   <tag>CS442</tag>
+   <comment>S3-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>53d3d9ef-a0dc-5030-9671-fd32e1c05460</testCaseGuid>
+</TestCaseEntity>

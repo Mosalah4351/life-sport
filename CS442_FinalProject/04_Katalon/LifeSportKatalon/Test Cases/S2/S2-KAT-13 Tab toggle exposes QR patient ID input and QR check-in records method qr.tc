@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-13 - Tab toggle exposes QR patient ID input and QR check-in records method qr</description>
+   <name>S2-KAT-13 Tab toggle exposes QR patient ID input and QR check-in records method qr</name>
+   <tag>CS442</tag>
+   <comment>S2-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ba6f1782-22f4-57ca-af48-baa7b118ca46</testCaseGuid>
+</TestCaseEntity>

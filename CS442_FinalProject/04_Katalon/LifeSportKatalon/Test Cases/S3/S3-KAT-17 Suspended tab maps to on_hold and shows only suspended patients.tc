@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S3-KAT-17 - Suspended tab maps to on_hold and shows only suspended patients</description>
+   <name>S3-KAT-17 Suspended tab maps to on_hold and shows only suspended patients</name>
+   <tag>CS442</tag>
+   <comment>S3-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>47cef529-ba90-54ea-b73d-b0d037eb7393</testCaseGuid>
+</TestCaseEntity>

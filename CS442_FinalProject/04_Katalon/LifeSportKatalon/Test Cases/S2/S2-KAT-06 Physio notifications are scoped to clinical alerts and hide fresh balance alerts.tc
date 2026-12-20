@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-06 - Physio notifications are scoped to clinical alerts and hide fresh balance alerts</description>
+   <name>S2-KAT-06 Physio notifications are scoped to clinical alerts and hide fresh balance alerts</name>
+   <tag>CS442</tag>
+   <comment>S2-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0a7400db-25ca-5ea6-9e51-3722c3c9e84d</testCaseGuid>
+</TestCaseEntity>

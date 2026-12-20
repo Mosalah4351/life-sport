@@ -1,0 +1,156 @@
+[0.020s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "groovy.lang.GroovyClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-20 02:32:17.674 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\mosal\AppData\Local\Temp\codo\katalon\Katalon_Studio_Windows_64-11.8.0\configuration\org.eclipse.osgi\174\0\.cp\resources\logback\logback-execution.xml
+2026-12-20 02:32:17.678 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: D:\construction quality project\cs442\submission\04_Katalon\LifeSportKatalon\Include\config\log.properties
+2026-12-20 02:32:18.559 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/S4/S4-M2 Doctor Visit Notes & Acknowledgment Gate
+2026-12-20 02:32:18.712 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Mohamed Salah Mohamed Saied
+2026-12-20 02:32:18.714 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = LifeSportKatalon
+2026-12-20 02:32:18.715 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = mosal - host.docker.internal
+2026-12-20 02:32:18.716 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-20 02:32:18.718 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.11
+2026-12-20 02:32:18.721 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.8.0
+2026-12-20 02:32:18.970 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:32:18.971 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-11 Admin adds a full doctor visit note via UI; card shows Unread badge, details and Instructions, API forces unacknowledged
+2026-12-20 02:32:19.454 DEBUG  Instructions, API forces unacknowledged - 1: S4Cases.run("S4-KAT-11")
+2026-12-20 02:32:20.175 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:32:20.211 WARN  c.k.k.core.webui.driver.DriverFactory    - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+2026-12-20 02:32:20.288 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:32:22.828 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 36c7f1f5fb89898038586255a9a5f74e
+2026-12-20 02:32:22.831 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:32:22.834 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:32:22.835 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:32:22.841 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:32:22.979 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Admin adds a full doctor visit note; disabled today date, Unread card, Instructions line and API acknowledged=false are verified.
+2026-12-20 02:32:35.118 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-11 Admin adds a full doctor visit note via UI; card shows Unread badge, details and Instructions, API forces unacknowledged
+2026-12-20 02:32:35.126 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:32:35.126 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-12 Empty doctor type or empty notes body is blocked silently client-side without requests
+2026-12-20 02:32:35.163 DEBUG ed silently client-side without requests - 1: S4Cases.run("S4-KAT-12")
+2026-12-20 02:32:35.168 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:32:35.175 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:32:36.792 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 81f2bf04372b1c80f2a213bd7be7d706
+2026-12-20 02:32:36.794 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:32:36.795 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:32:36.797 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:32:36.799 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:32:36.910 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Submitting the doctor visit form without doctor type or without notes body is blocked silently client-side.
+2026-12-20 02:32:45.197 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.xpath: //h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//div[contains(@class,'space-y-4')]/div'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:32:48.215 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.xpath: //h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//*[@role='alert']'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:32:53.490 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.xpath: //h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//div[contains(@class,'space-y-4')]/div'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:32:54.213 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-12 Empty doctor type or empty notes body is blocked silently client-side without requests
+2026-12-20 02:32:54.228 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:32:54.228 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-13 Doctor visit form Cancel works and a minimal note without instructions renders without an Instructions line
+2026-12-20 02:32:54.263 DEBUG ons renders without an Instructions line - 1: S4Cases.run("S4-KAT-13")
+2026-12-20 02:32:54.265 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:32:54.268 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:32:55.737 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 6c00b7ff946e4b2880e6b3db93fefe69
+2026-12-20 02:32:55.738 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:32:55.739 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:32:55.740 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:32:55.741 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:32:55.855 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Doctor visit form Cancel hides the form; a minimal note without instructions renders with Unread badge and no Instructions line.
+2026-12-20 02:33:05.615 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-13 Doctor visit form Cancel works and a minimal note without instructions renders without an Instructions line
+2026-12-20 02:33:05.619 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:33:05.619 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-14 Unread doctor note opens blocking Clinical Requirements modal; Acknowledge enables Proceed which only closes the dialog
+2026-12-20 02:33:05.655 DEBUG les Proceed which only closes the dialog - 1: S4Cases.run("S4-KAT-14")
+2026-12-20 02:33:05.658 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:33:05.666 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:33:07.034 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = f6a4c36f868d7e340a12bbc48074d243
+2026-12-20 02:33:07.037 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:33:07.038 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:33:07.039 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:33:07.040 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:33:07.154 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Unread doctor note blocks check-in with Clinical Requirements modal; Acknowledge clears the gate but Proceed only closes the dialog.
+2026-12-20 02:33:18.813 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:33:31.899 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:33:33.265 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-14 Unread doctor note opens blocking Clinical Requirements modal; Acknowledge enables Proceed which only closes the dialog
+2026-12-20 02:33:33.271 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:33:33.271 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-15 Reselecting the same patient after acknowledgment completes check-in and View Profile navigates to the profile
+2026-12-20 02:33:33.311 DEBUG nd View Profile navigates to the profile - 1: S4Cases.run("S4-KAT-15")
+2026-12-20 02:33:33.314 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:33:33.317 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:33:34.726 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = bd84989d9cf06203c31c4a8dc78c4174
+2026-12-20 02:33:34.727 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:33:34.728 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:33:34.729 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:33:34.730 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:33:34.827 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - After acknowledge/proceed, re-selecting the same patient completes check-in with balance 2; View Profile navigates to the patient profile.
+2026-12-20 02:33:45.993 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:33:57.134 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:34:03.810 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:34:16.201 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:34:18.277 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-15 Reselecting the same patient after acknowledgment completes check-in and View Profile navigates to the profile
+2026-12-20 02:34:18.283 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:34:18.283 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-16 Next Check-in resets state and a second patient with an unread note gets the blocking modal again
+2026-12-20 02:34:18.312 DEBUG nread note gets the blocking modal again - 1: S4Cases.run("S4-KAT-16")
+2026-12-20 02:34:18.318 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:34:18.321 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:34:19.621 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = fc135102351acf6656d4e411d11fe98f
+2026-12-20 02:34:19.622 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:34:19.623 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:34:19.624 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:34:19.625 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:34:19.725 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Next Check-in dismisses the confirmation and resets state; a second patient with an unread note gets the blocking modal again.
+2026-12-20 02:34:30.929 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:34:42.256 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:34:48.664 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:34:59.339 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:35:06.065 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:35:14.117 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-16 Next Check-in resets state and a second patient with an unread note gets the blocking modal again
+2026-12-20 02:35:14.120 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:35:14.120 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-17 Defect - receptionist check-in with an unread doctor note is silently blocked with no dialog, card or balance change
+2026-12-20 02:35:14.159 DEBUG d with no dialog, card or balance change - 1: S4Cases.run("S4-KAT-17")
+2026-12-20 02:35:14.161 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:35:14.165 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:35:15.437 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = c18b686b82f562a20205adcac43bf24e
+2026-12-20 02:35:15.437 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:35:15.439 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:35:15.439 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:35:15.440 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:35:15.520 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Defect: receptionist check-in with an unread doctor note is silently blocked by the API (unread_doctor_notes) but the UI shows no dialog, card or message.
+2026-12-20 02:35:26.949 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:35:35.138 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:35:37.005 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-17 Defect - receptionist check-in with an unread doctor note is silently blocked with no dialog, card or balance change
+2026-12-20 02:35:37.010 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:35:37.010 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-18 Zero balance takes precedence over unread note and shows Check-in Blocked dialog with Close
+2026-12-20 02:35:37.042 DEBUG shows Check-in Blocked dialog with Close - 1: S4Cases.run("S4-KAT-18")
+2026-12-20 02:35:37.044 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:35:37.050 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:35:38.298 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a80ec5834b61435ec75f497b6194b393
+2026-12-20 02:35:38.299 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:35:38.300 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:35:38.301 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:35:38.301 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:35:38.370 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Zero balance plus unread note shows Check-in Blocked / Insufficient balance (zero balance precedence) and Close dismisses it.
+2026-12-20 02:35:49.324 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:35:59.586 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:36:00.831 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-18 Zero balance takes precedence over unread note and shows Check-in Blocked dialog with Close
+2026-12-20 02:36:00.834 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:36:00.834 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-19 Successful check-in with acknowledged note, clinical note and treatment opens informational modal without Action Required
+2026-12-20 02:36:00.862 DEBUG ormational modal without Action Required - 1: S4Cases.run("S4-KAT-19")
+2026-12-20 02:36:00.864 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:36:00.867 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:36:02.175 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 200953ef0c7ae4965fef3cf86d3dd2cf
+2026-12-20 02:36:02.176 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:36:02.177 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:36:02.178 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:36:02.178 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:36:02.259 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Check-in with only acknowledged doctor note, clinical note and treatment succeeds and opens an informational Clinical Requirements modal with Proceed enabled.
+2026-12-20 02:36:13.314 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:36:26.832 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:36:29.322 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-19 Successful check-in with acknowledged note, clinical note and treatment opens informational modal without Action Required
+2026-12-20 02:36:29.326 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:36:29.326 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-20 Quirk - manual search no-match shows raw common.no_results key; clean patient checks in without any clinical modal
+2026-12-20 02:36:29.359 DEBUG ent checks in without any clinical modal - 1: S4Cases.run("S4-KAT-20")
+2026-12-20 02:36:29.361 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:36:29.364 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:36:30.644 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 26ff2f0364bc0831025b15320e1b00bc
+2026-12-20 02:36:30.644 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:36:30.646 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:36:30.646 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:36:30.647 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:36:30.721 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Quirk: manual search no-match shows raw common.no_results; a clean patient then checks in successfully without any clinical modal.
+2026-12-20 02:36:42.550 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:36:49.252 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:36:59.489 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-20 Quirk - manual search no-match shows raw common.no_results key; clean patient checks in without any clinical modal
+2026-12-20 02:36:59.529 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-20 02:36:59.529 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/S4/S4-M2 Doctor Visit Notes & Acknowledgment Gate
+2026-12-20 02:36:59.529 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

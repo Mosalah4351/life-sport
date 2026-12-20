@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S3-KAT-12 - Name search is case-insensitive substring</description>
+   <name>S3-KAT-12 Name search is case-insensitive substring</name>
+   <tag>CS442</tag>
+   <comment>S3-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>271f3c07-0988-5182-bc13-8f8bf9e20ab4</testCaseGuid>
+</TestCaseEntity>

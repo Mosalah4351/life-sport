@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-16 - Duplicate check-in within 5 seconds returns success duplicate without decrement; after 5.2s it decrements</description>
+   <name>S2-KAT-16 Duplicate check-in within 5 seconds returns success duplicate without decrement; after 5.2s it decrements</name>
+   <tag>CS442</tag>
+   <comment>S2-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>28edb6e9-465e-528f-9603-557773bcaaf3</testCaseGuid>
+</TestCaseEntity>

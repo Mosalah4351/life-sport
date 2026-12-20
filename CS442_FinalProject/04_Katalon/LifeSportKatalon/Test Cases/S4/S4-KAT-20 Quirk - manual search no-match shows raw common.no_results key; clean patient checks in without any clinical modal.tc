@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-20 - Quirk: manual search no-match shows raw common.no_results key; clean patient checks in without any clinical modal</description>
+   <name>S4-KAT-20 Quirk - manual search no-match shows raw common.no_results key; clean patient checks in without any clinical modal</name>
+   <tag>CS442</tag>
+   <comment>S4-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cfc36b8f-4e08-5f6b-892a-482d32f0c177</testCaseGuid>
+</TestCaseEntity>

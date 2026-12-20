@@ -1,0 +1,136 @@
+[0.032s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "groovy.lang.GroovyClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-20 02:10:23.982 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\mosal\AppData\Local\Temp\codo\katalon\Katalon_Studio_Windows_64-11.8.0\configuration\org.eclipse.osgi\174\0\.cp\resources\logback\logback-execution.xml
+2026-12-20 02:10:23.995 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: D:\construction quality project\cs442\submission\04_Katalon\LifeSportKatalon\Include\config\log.properties
+2026-12-20 02:10:25.153 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/S1/S1-M1 Login & Account Lockout
+2026-12-20 02:10:25.336 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Mohamed Salah Mohamed Saied
+2026-12-20 02:10:25.338 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = LifeSportKatalon
+2026-12-20 02:10:25.339 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = mosal - host.docker.internal
+2026-12-20 02:10:25.344 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-20 02:10:25.346 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.11
+2026-12-20 02:10:25.349 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.8.0
+2026-12-20 02:10:25.661 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:10:25.664 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-01 Admin login lands on Operations Center with stored session
+2026-12-20 02:10:26.317 DEBUG on Operations Center with stored session - 1: S1Cases.run("S1-KAT-01")
+2026-12-20 02:10:27.183 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:10:27.213 WARN  c.k.k.core.webui.driver.DriverFactory    - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+2026-12-20 02:10:27.307 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:10:31.559 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 885b136f81cbf87e8c35cb7e7790f5db
+2026-12-20 02:10:31.561 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:10:31.562 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:10:31.564 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:10:31.577 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:10:32.083 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Admin logs in via /login; token and role-based landing are verified.
+2026-12-20 02:10:41.149 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-01 Admin login lands on Operations Center with stored session
+2026-12-20 02:10:41.156 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:10:41.156 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-02 Receptionist login lands on Check In page
+2026-12-20 02:10:41.207 DEBUG eceptionist login lands on Check In page - 1: S1Cases.run("S1-KAT-02")
+2026-12-20 02:10:41.215 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:10:41.222 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:10:43.177 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 622eb1f6a1c719c16ad12f8dc63ec9d2
+2026-12-20 02:10:43.179 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:10:43.180 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:10:43.181 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:10:43.185 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:10:43.314 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Receptionist logs in and lands on the Check In page.
+2026-12-20 02:10:53.009 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-02 Receptionist login lands on Check In page
+2026-12-20 02:10:53.016 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:10:53.017 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-03 Physio login lands on Clinical Management and has no Check-in nav
+2026-12-20 02:10:53.065 DEBUG nical Management and has no Check-in nav - 1: S1Cases.run("S1-KAT-03")
+2026-12-20 02:10:53.072 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:10:53.077 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:10:54.861 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 9d8dbaabc653fc3bf9a7c249786be4b3
+2026-12-20 02:10:54.862 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:10:54.863 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:10:54.872 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:10:54.875 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:10:54.997 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Physiotherapist logs in and lands on Clinical Management.
+2026-12-20 02:11:03.618 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.xpath: //nav//button[normalize-space()='Check-in']'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:11:04.434 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-03 Physio login lands on Clinical Management and has no Check-in nav
+2026-12-20 02:11:04.436 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:11:04.437 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-04 Patient login lands on read-only portal without alert bell
+2026-12-20 02:11:04.482 DEBUG s on read-only portal without alert bell - 1: S1Cases.run("S1-KAT-04")
+2026-12-20 02:11:04.485 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:11:04.489 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:11:06.149 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 250b8d012f463bff82621b28d9921ce1
+2026-12-20 02:11:06.151 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:11:06.152 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:11:06.152 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:11:06.154 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:11:06.260 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Patient logs in and lands on the read-only portal without an alert bell.
+2026-12-20 02:11:14.761 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: button[aria-label="Notifications"]'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:11:15.513 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-04 Patient login lands on read-only portal without alert bell
+2026-12-20 02:11:15.521 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:11:15.521 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-05 Login submit enablement and password visibility toggle
+2026-12-20 02:11:15.571 DEBUG nablement and password visibility toggle - 1: S1Cases.run("S1-KAT-05")
+2026-12-20 02:11:15.575 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:11:15.579 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:11:17.101 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = f3bf87c7faf179f75b80d4315b893d61
+2026-12-20 02:11:17.102 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:11:17.102 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:11:17.103 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:11:17.105 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:11:17.211 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Submit button enablement and password visibility toggle on the login form.
+2026-12-20 02:11:24.753 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-05 Login submit enablement and password visibility toggle
+2026-12-20 02:11:24.758 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:11:24.758 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-06 Wrong password and unregistered phone show the generic error
+2026-12-20 02:11:24.799 DEBUG nregistered phone show the generic error - 1: S1Cases.run("S1-KAT-06")
+2026-12-20 02:11:24.804 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:11:24.812 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:11:26.289 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = c93b10829f14250089af0053373f7397
+2026-12-20 02:11:26.292 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:11:26.293 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:11:26.294 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:11:26.295 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:11:26.384 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Wrong password for a disposable account and an unregistered valid phone both show the generic error.
+2026-12-20 02:11:35.237 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-06 Wrong password and unregistered phone show the generic error
+2026-12-20 02:11:35.242 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:11:35.242 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-07 Invalid phone formats are rejected with generic error
+2026-12-20 02:11:35.288 DEBUG  formats are rejected with generic error - 1: S1Cases.run("S1-KAT-07")
+2026-12-20 02:11:35.292 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:11:35.297 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:11:36.893 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 290c6f3ffbba33a0e768f60d5877489f
+2026-12-20 02:11:36.901 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:11:36.901 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:11:36.916 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:11:36.919 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:11:37.036 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Invalid phone formats are rejected with the generic login error.
+2026-12-20 02:11:48.500 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-07 Invalid phone formats are rejected with generic error
+2026-12-20 02:11:48.511 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:11:48.511 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-08 Five wrong passwords lock a disposable account
+2026-12-20 02:11:48.556 DEBUG rong passwords lock a disposable account - 1: S1Cases.run("S1-KAT-08")
+2026-12-20 02:11:48.559 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:11:48.564 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:11:50.047 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 425c9e570c0ad7a40da0788f75d5df48
+2026-12-20 02:11:50.048 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:11:50.050 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:11:50.055 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:11:50.058 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:11:50.139 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Five wrong passwords lock a disposable account; the next correct password is refused with the lock message.
+2026-12-20 02:12:10.653 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-08 Five wrong passwords lock a disposable account
+2026-12-20 02:12:10.664 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:12:10.664 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-09 Deactivated account is refused with inactive message
+2026-12-20 02:12:10.706 DEBUG account is refused with inactive message - 1: S1Cases.run("S1-KAT-09")
+2026-12-20 02:12:10.708 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:12:10.712 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:12:12.280 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 4377638861cd492763fb924b8bbdb7a3
+2026-12-20 02:12:12.281 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:12:12.284 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:12:12.285 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:12:12.287 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:12:12.391 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - A deactivated disposable staff account is refused with the inactive-account message.
+2026-12-20 02:12:18.234 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-09 Deactivated account is refused with inactive message
+2026-12-20 02:12:18.238 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:12:18.238 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/S1-KAT-10 Arabic RTL default switches live to English
+2026-12-20 02:12:18.289 DEBUG bic RTL default switches live to English - 1: S1Cases.run("S1-KAT-10")
+2026-12-20 02:12:18.292 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:12:18.298 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:12:19.765 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = e16f7eacd85f9a5aca7d16b19dbaeadb
+2026-12-20 02:12:19.766 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:12:19.766 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:12:19.767 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:12:19.768 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:12:19.865 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Arabic RTL default and live switch to English on the login page.
+2026-12-20 02:12:25.843 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/S1-KAT-10 Arabic RTL default switches live to English
+2026-12-20 02:12:25.890 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-20 02:12:25.890 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/S1/S1-M1 Login & Account Lockout
+2026-12-20 02:12:25.890 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

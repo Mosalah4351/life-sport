@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-05 - Popover caps at 5 rows and bell badge caps at 9+ when more than 9 alerts are active</description>
+   <name>S2-KAT-05 Popover caps at 5 rows and bell badge caps at 9+ when more than 9 alerts are active</name>
+   <tag>CS442</tag>
+   <comment>S2-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e642cbd8-6069-535d-84df-a94051c9283c</testCaseGuid>
+</TestCaseEntity>

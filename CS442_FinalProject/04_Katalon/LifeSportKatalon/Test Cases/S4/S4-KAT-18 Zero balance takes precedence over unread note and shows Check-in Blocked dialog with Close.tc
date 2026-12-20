@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-18 - Zero balance takes precedence over unread note and shows Check-in Blocked dialog with Close</description>
+   <name>S4-KAT-18 Zero balance takes precedence over unread note and shows Check-in Blocked dialog with Close</name>
+   <tag>CS442</tag>
+   <comment>S4-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>260c6174-9709-585c-a624-3678c1e42906</testCaseGuid>
+</TestCaseEntity>

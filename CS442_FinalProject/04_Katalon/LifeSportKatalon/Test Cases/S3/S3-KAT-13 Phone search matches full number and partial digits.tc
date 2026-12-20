@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S3-KAT-13 - Phone search matches full number and partial digits</description>
+   <name>S3-KAT-13 Phone search matches full number and partial digits</name>
+   <tag>CS442</tag>
+   <comment>S3-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>acc3a66c-f799-59f7-9ab2-61a04d0817fb</testCaseGuid>
+</TestCaseEntity>

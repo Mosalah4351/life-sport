@@ -1,0 +1,1048 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="S1-M2 Password Change &amp; Session Security" time="277.274" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="S1-M2 Password Change &amp; Session Security" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0" time="277.274" timestamp="2026-12-20T00:15:14.479Z" hostname="mosal - host.docker.internal" id="Test Suites/S1/S1-M2 Password Change &amp; Session Security" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_021506\\S1\\S1-M2 Password Change &amp; Session Security\\20261220_021506"/>
+         <property name="logFiles" value="D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_021506\\S1\\S1-M2 Password Change &amp; Session Security\\20261220_021506\\console0.log, D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_021506\\S1\\S1-M2 Password Change &amp; Session Security\\20261220_021506\\execution0.log"/>
+         <property name="attachments" value="C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-11.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-12.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-13.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-14.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-15.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-16.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-17.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-18.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-19.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-20.png"/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="mosal - host.docker.internal"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.8.0"/>
+         <property name="browser" value="Chrome 159.0.8154.59"/>
+         <property name="userFullName" value="Mohamed Salah Mohamed Saied"/>
+         <property name="hostAddress" value="192.168.1.11"/>
+         <property name="sessionId" value="4b1db46d3c9b04c28ac8d121fbec3190"/>
+         <property name="projectName" value="LifeSportKatalon"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/S1/S1-KAT-11 Change Password modal validates empty fields and resets after X" time="39.598" classname="Test Cases/S1/S1-KAT-11 Change Password modal validates empty fields and resets after X" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:15:14 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-11 Change Password modal validates empty fields and resets after X: Test Cases/S1/S1-KAT-11 Change Password modal validates empty fields and resets after X
+
+20-12-2026T02:15:15 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-11"): Browser is closed
+
+20-12-2026T02:15:16 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:15:16 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:15:16 - [MESSAGE][WARNING] - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+
+20-12-2026T02:15:16 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:15:20 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:15:20 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:15:20 - [MESSAGE][INFO] - Change Password modal opens from the user menu; empty submit is rejected and closing with X resets the form.
+
+20-12-2026T02:15:22 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:15:22 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI3MWUxOWJjNGMyZmU5ZGIwNDdmOGYiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTAyMTI3NTAwMSIsImlhdCI6MTc5NzcyNTcyMSwiZXhwIjoxNzk3NzU0NTIxfQ.DoYFydJ3IBoJ7toJmlLFBEnF-g_QAowkHF-yYHSgdjM"); localStorage.setItem('user', "{\"id\":\"6b271e19bc4c2fe9db047f8f\",\"name\":\"01021275001\",\"phone\":\"01021275001\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:15:23 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:15:23 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:15:24 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:15:25 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:15:25 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"User menu\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"User menu\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:15:27 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:15:27 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Change Password']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Change Password']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:15:28 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:15:28 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:15:29 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:15:29 - [MESSAGE][PASSED] - Text of object '' is: 'Change Password'
+
+20-12-2026T02:15:30 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:15:31 - [MESSAGE][PASSED] - Attribute 'type' of object '' is: 'password'
+
+20-12-2026T02:15:32 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:15:35 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:15:37 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:15:37 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:15:38 - [MESSAGE][PASSED] - Text of object '' is: 'All fields are required'
+
+20-12-2026T02:15:39 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:15:42 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:15:43 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: dialog[open]' is not present after '15' second(s)
+
+20-12-2026T02:15:43 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"User menu\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"User menu\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:15:44 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:15:44 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Change Password']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Change Password']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:15:45 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:15:46 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:15:46 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:15:47 - [MESSAGE][PASSED] - Attribute 'value' of object '' is: ''
+
+20-12-2026T02:15:48 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:15:49 - [MESSAGE][PASSED] - Attribute 'value' of object '' is: ''
+
+20-12-2026T02:15:52 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: dialog[open] p.text-red-500'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:15:52 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:15:53 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-11.png]]
+
+20-12-2026T02:15:54 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-12 New password under 6 characters is rejected client-side" time="28.765" classname="Test Cases/S1/S1-KAT-12 New password under 6 characters is rejected client-side" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:15:54 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-12 New password under 6 characters is rejected client-side: Test Cases/S1/S1-KAT-12 New password under 6 characters is rejected client-side
+
+20-12-2026T02:15:54 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-12"): Browser is closed
+
+20-12-2026T02:15:54 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:15:54 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:15:54 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:15:56 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:15:56 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:15:56 - [MESSAGE][INFO] - New password below 6 characters is rejected client-side.
+
+20-12-2026T02:15:58 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:15:58 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI3MWUzY2JjNGMyZmU5ZGIwNDdmYTEiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTA1NjU3MzAwMiIsImlhdCI6MTc5NzcyNTc1NiwiZXhwIjoxNzk3NzU0NTU2fQ.-3S2AR5-A1kgeoQa4xi3t_33dGMgiHjhEONMrMbQQjc"); localStorage.setItem('user', "{\"id\":\"6b271e3cbc4c2fe9db047fa1\",\"name\":\"01056573002\",\"phone\":\"01056573002\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:15:58 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:15:59 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:15:59 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:16:00 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:16:00 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"User menu\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"User menu\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:16:01 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:16:01 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Change Password']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Change Password']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:16:02 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:16:03 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:16:04 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:16:05 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:16:06 - [MESSAGE][PASSED] - Keys 'Staff@1234' sent to object: ''
+
+20-12-2026T02:16:07 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:16:08 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:16:10 - [MESSAGE][PASSED] - Keys 'Ab1@1' sent to object: ''
+
+20-12-2026T02:16:11 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:16:12 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:16:13 - [MESSAGE][PASSED] - Keys 'Ab1@1' sent to object: ''
+
+20-12-2026T02:16:14 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:16:16 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:16:17 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:16:17 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:16:18 - [MESSAGE][PASSED] - Text of object '' is: 'New password must be at least 6 characters'
+
+20-12-2026T02:16:21 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: dialog[open] .bg-emerald-50'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:16:21 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:16:22 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-12.png]]
+
+20-12-2026T02:16:23 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-13 Six-character new password fails server minimum of 8" time="29.589" classname="Test Cases/S1/S1-KAT-13 Six-character new password fails server minimum of 8" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:16:23 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-13 Six-character new password fails server minimum of 8: Test Cases/S1/S1-KAT-13 Six-character new password fails server minimum of 8
+
+20-12-2026T02:16:23 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-13"): Browser is closed
+
+20-12-2026T02:16:23 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:16:23 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:16:23 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:16:24 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:16:25 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:16:25 - [MESSAGE][INFO] - Six-character new password passes the client check but fails the server minimum of 8 characters.
+
+20-12-2026T02:16:27 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:16:27 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI3MWU1OWJjNGMyZmU5ZGIwNDdmYjMiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTA4NTA1OTAwMyIsImlhdCI6MTc5NzcyNTc4NSwiZXhwIjoxNzk3NzU0NTg1fQ.gbM41bICLP3hdW3J9QkGazsoOpxUPCgbBwBG4yGUaw0"); localStorage.setItem('user', "{\"id\":\"6b271e59bc4c2fe9db047fb3\",\"name\":\"01085059003\",\"phone\":\"01085059003\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:16:27 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:16:27 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:16:28 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:16:29 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:16:29 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"User menu\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"User menu\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:16:30 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:16:30 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Change Password']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Change Password']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:16:31 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:16:31 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:16:32 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:16:33 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:16:35 - [MESSAGE][PASSED] - Keys 'Staff@1234' sent to object: ''
+
+20-12-2026T02:16:35 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:16:36 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:16:38 - [MESSAGE][PASSED] - Keys 'Abc@12' sent to object: ''
+
+20-12-2026T02:16:39 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:16:39 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:16:41 - [MESSAGE][PASSED] - Keys 'Abc@12' sent to object: ''
+
+20-12-2026T02:16:43 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:16:45 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:16:46 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:16:47 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:16:47 - [MESSAGE][PASSED] - Text of object '' is: 'User validation failed: password: Path `password` (`Abc@12`) is shorter than the minimum allowed length (8).'
+
+20-12-2026T02:16:50 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: dialog[open] .bg-emerald-50'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:16:50 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:16:51 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-13.png]]
+
+20-12-2026T02:16:52 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-14 Mismatched confirmation blocks password change" time="32.14" classname="Test Cases/S1/S1-KAT-14 Mismatched confirmation blocks password change" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:16:52 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-14 Mismatched confirmation blocks password change: Test Cases/S1/S1-KAT-14 Mismatched confirmation blocks password change
+
+20-12-2026T02:16:52 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-14"): Browser is closed
+
+20-12-2026T02:16:52 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:16:52 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:16:52 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:16:54 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:16:54 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:16:54 - [MESSAGE][INFO] - Mismatched confirmation blocks password change.
+
+20-12-2026T02:16:56 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:16:56 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI3MWU3NmJjNGMyZmU5ZGIwNDdmYzciLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTAxNDkwMDAwNCIsImlhdCI6MTc5NzcyNTgxNSwiZXhwIjoxNzk3NzU0NjE1fQ.H09gaYM0F5Chw3jKihQzvhl8PbsoOWocYFJIMTpFOaE"); localStorage.setItem('user', "{\"id\":\"6b271e76bc4c2fe9db047fc7\",\"name\":\"01014900004\",\"phone\":\"01014900004\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:16:57 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:16:57 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:16:58 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:16:59 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:16:59 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"User menu\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"User menu\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:17:00 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:17:00 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Change Password']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Change Password']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:17:01 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:17:02 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:17:03 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:17:04 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:17:07 - [MESSAGE][PASSED] - Keys 'Staff@1234' sent to object: ''
+
+20-12-2026T02:17:07 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:17:08 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:17:11 - [MESSAGE][PASSED] - Keys 'Newpass@123' sent to object: ''
+
+20-12-2026T02:17:12 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:17:13 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:17:14 - [MESSAGE][PASSED] - Keys 'Newpass@124' sent to object: ''
+
+20-12-2026T02:17:16 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:17:18 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:17:18 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:17:19 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:17:20 - [MESSAGE][PASSED] - Text of object '' is: 'Passwords do not match'
+
+20-12-2026T02:17:23 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: dialog[open] .bg-emerald-50'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:17:23 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:17:24 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-14.png]]
+
+20-12-2026T02:17:24 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-15 Wrong current password surfaces server error" time="28.376" classname="Test Cases/S1/S1-KAT-15 Wrong current password surfaces server error" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:17:24 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-15 Wrong current password surfaces server error: Test Cases/S1/S1-KAT-15 Wrong current password surfaces server error
+
+20-12-2026T02:17:25 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-15"): Browser is closed
+
+20-12-2026T02:17:25 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:17:25 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:17:25 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:17:27 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:17:27 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:17:27 - [MESSAGE][INFO] - Wrong current password surfaces the server error and closing the modal keeps the session.
+
+20-12-2026T02:17:29 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:17:29 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI3MWU5N2JjNGMyZmU5ZGIwNDdmZDkiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTA0NzE2MDAwNSIsImlhdCI6MTc5NzcyNTg0NywiZXhwIjoxNzk3NzU0NjQ3fQ.jnYDmMTV0g7xrwZ-mxZhAFlWajX2fr0uC9_qDIgvHAY"); localStorage.setItem('user', "{\"id\":\"6b271e97bc4c2fe9db047fd9\",\"name\":\"01047160005\",\"phone\":\"01047160005\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:17:29 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:17:29 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:17:30 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:17:31 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:17:31 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"User menu\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"User menu\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:17:32 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:17:32 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Change Password']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Change Password']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:17:33 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:17:34 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:17:34 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:17:35 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:17:37 - [MESSAGE][PASSED] - Keys 'WrongPass@1' sent to object: ''
+
+20-12-2026T02:17:38 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:17:39 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:17:40 - [MESSAGE][PASSED] - Keys 'Newpass@123' sent to object: ''
+
+20-12-2026T02:17:41 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:17:42 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:17:43 - [MESSAGE][PASSED] - Keys 'Newpass@123' sent to object: ''
+
+20-12-2026T02:17:44 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:17:46 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:17:47 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:17:47 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:17:48 - [MESSAGE][PASSED] - Text of object '' is: 'Current password is incorrect'
+
+20-12-2026T02:17:49 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:17:51 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:17:51 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: dialog[open]' is not present after '15' second(s)
+
+20-12-2026T02:17:51 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:17:52 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-15.png]]
+
+20-12-2026T02:17:53 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-16 Valid password change round-trips old fail and new login" time="36.265" classname="Test Cases/S1/S1-KAT-16 Valid password change round-trips old fail and new login" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:17:53 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-16 Valid password change round-trips old fail and new login: Test Cases/S1/S1-KAT-16 Valid password change round-trips old fail and new login
+
+20-12-2026T02:17:53 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-16"): Browser is closed
+
+20-12-2026T02:17:53 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:17:53 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:17:53 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:17:55 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:17:55 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:17:55 - [MESSAGE][INFO] - Valid password change succeeds; after logout the old password fails and the new password logs in.
+
+20-12-2026T02:17:56 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:17:56 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI3MWViM2JjNGMyZmU5ZGIwNDdmZWQiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTA3NTM1NzAwNiIsImlhdCI6MTc5NzcyNTg3NSwiZXhwIjoxNzk3NzU0Njc1fQ.9z7I7lapsXUF23KMreJVpIxGj4nQAWY2MK1BpKZFbt4"); localStorage.setItem('user', "{\"id\":\"6b271eb3bc4c2fe9db047fed\",\"name\":\"01075357006\",\"phone\":\"01075357006\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:17:57 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:17:57 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:17:57 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:17:58 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:17:59 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"User menu\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"User menu\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:17:59 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:00 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Change Password']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Change Password']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:18:00 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:01 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:02 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:03 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:04 - [MESSAGE][PASSED] - Keys 'Staff@1234' sent to object: ''
+
+20-12-2026T02:18:05 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:06 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:08 - [MESSAGE][PASSED] - Keys 'Zz@12345' sent to object: ''
+
+20-12-2026T02:18:08 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:09 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:11 - [MESSAGE][PASSED] - Keys 'Zz@12345' sent to object: ''
+
+20-12-2026T02:18:12 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:18:13 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:18:14 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:15 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:18:15 - [MESSAGE][PASSED] - Text of object '' is: 'Password changed successfully. You will be signed out of other sessions.'
+
+20-12-2026T02:18:16 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:18 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:18:18 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: dialog[open]' is not present after '15' second(s)
+
+20-12-2026T02:18:18 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"User menu\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"User menu\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:18:19 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:19 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Logout']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Logout']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:18:19 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:20 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:18:20 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.setItem('i18nextLng', "en"); localStorage.removeItem('accessToken'); localStorage.removeItem('user'); return true;' successfully
+
+20-12-2026T02:18:20 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:18:20 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:20 - [MESSAGE][PASSED] - Execute JavaScript 'return document.documentElement.dir' successfully
+
+20-12-2026T02:18:21 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:21 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:21 - [MESSAGE][PASSED] - Keys '01075357006' sent to object: ''
+
+20-12-2026T02:18:22 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:22 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:22 - [MESSAGE][PASSED] - Keys 'Staff@1234' sent to object: ''
+
+20-12-2026T02:18:23 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:18:23 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:18:23 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:18:23 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:18:23 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:23 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:18:23 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:18:23 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:18:23 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:23 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:18:24 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:18:24 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:18:24 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:24 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:18:24 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:24 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:24 - [MESSAGE][PASSED] - Keys '01075357006' sent to object: ''
+
+20-12-2026T02:18:25 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:25 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:25 - [MESSAGE][PASSED] - Keys 'Zz@12345' sent to object: ''
+
+20-12-2026T02:18:26 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:18:26 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:18:26 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:18:26 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:18:26 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:26 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:18:26 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:18:26 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:18:27 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:27 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:27 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:18:28 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-16.png]]
+
+20-12-2026T02:18:29 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-17 Logout clears session and protected route redirects to login" time="10.752" classname="Test Cases/S1/S1-KAT-17 Logout clears session and protected route redirects to login" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:18:29 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-17 Logout clears session and protected route redirects to login: Test Cases/S1/S1-KAT-17 Logout clears session and protected route redirects to login
+
+20-12-2026T02:18:29 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-17"): Browser is closed
+
+20-12-2026T02:18:29 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:18:29 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:18:29 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:18:31 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:18:31 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:18:31 - [MESSAGE][INFO] - Logout clears local session and a protected route redirects back to login.
+
+20-12-2026T02:18:32 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:18:32 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.setItem('i18nextLng', "en"); localStorage.removeItem('accessToken'); localStorage.removeItem('user'); return true;' successfully
+
+20-12-2026T02:18:33 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:18:33 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:33 - [MESSAGE][PASSED] - Execute JavaScript 'return document.documentElement.dir' successfully
+
+20-12-2026T02:18:33 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:34 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:34 - [MESSAGE][PASSED] - Keys '01000000003' sent to object: ''
+
+20-12-2026T02:18:34 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:34 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:35 - [MESSAGE][PASSED] - Keys 'Recept@12345' sent to object: ''
+
+20-12-2026T02:18:35 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:18:35 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:18:35 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:18:36 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:18:36 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:36 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:18:36 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:18:36 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:18:36 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:36 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:37 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:18:37 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:37 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"User menu\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"User menu\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:18:38 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:38 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Logout']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Logout']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:18:38 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:38 - [MESSAGE][PASSED] - Execute JavaScript 'return localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:18:38 - [MESSAGE][PASSED] - Execute JavaScript 'return localStorage.getItem('user')' successfully
+
+20-12-2026T02:18:39 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard' successfully
+
+20-12-2026T02:18:39 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:39 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:39 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-17.png]]
+
+20-12-2026T02:18:40 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-18 Patient changes password from portal key icon" time="21.1" classname="Test Cases/S1/S1-KAT-18 Patient changes password from portal key icon" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:18:40 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-18 Patient changes password from portal key icon: Test Cases/S1/S1-KAT-18 Patient changes password from portal key icon
+
+20-12-2026T02:18:40 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-18"): Browser is closed
+
+20-12-2026T02:18:40 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:18:40 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:18:40 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:18:41 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:18:42 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:18:42 - [MESSAGE][INFO] - Patient changes password from the portal key icon and logs in with the new password.
+
+20-12-2026T02:18:43 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:18:43 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.setItem('i18nextLng', "en"); localStorage.removeItem('accessToken'); localStorage.removeItem('user'); return true;' successfully
+
+20-12-2026T02:18:43 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:18:44 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:44 - [MESSAGE][PASSED] - Execute JavaScript 'return document.documentElement.dir' successfully
+
+20-12-2026T02:18:44 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:44 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:45 - [MESSAGE][PASSED] - Keys '01522047007' sent to object: ''
+
+20-12-2026T02:18:45 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:45 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:45 - [MESSAGE][PASSED] - Keys 'Patient@123' sent to object: ''
+
+20-12-2026T02:18:46 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:18:46 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:18:46 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:18:46 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:18:46 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:46 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:18:46 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:18:46 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:18:47 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:47 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:47 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:18:47 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[title=\"Change Password\"]"); if(!el){throw new Error('Element not found: '+"button[title=\"Change Password\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:18:47 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:47 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:48 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:48 - [MESSAGE][PASSED] - Keys 'Patient@123' sent to object: ''
+
+20-12-2026T02:18:48 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:48 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:49 - [MESSAGE][PASSED] - Keys 'PatNew@9876' sent to object: ''
+
+20-12-2026T02:18:49 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:49 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:49 - [MESSAGE][PASSED] - Keys 'PatNew@9876' sent to object: ''
+
+20-12-2026T02:18:50 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:18:50 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:18:51 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:51 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:18:51 - [MESSAGE][PASSED] - Text of object '' is: 'Password changed successfully. You will be signed out of other sessions.'
+
+20-12-2026T02:18:51 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:52 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:18:52 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: dialog[open]' is not present after '15' second(s)
+
+20-12-2026T02:18:52 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"User menu\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"User menu\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:18:53 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:53 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Logout']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Logout']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:18:53 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:53 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:53 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:18:53 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.setItem('i18nextLng', "en"); localStorage.removeItem('accessToken'); localStorage.removeItem('user'); return true;' successfully
+
+20-12-2026T02:18:54 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:18:54 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:54 - [MESSAGE][PASSED] - Execute JavaScript 'return document.documentElement.dir' successfully
+
+20-12-2026T02:18:54 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:55 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:55 - [MESSAGE][PASSED] - Keys '01522047007' sent to object: ''
+
+20-12-2026T02:18:55 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:55 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:56 - [MESSAGE][PASSED] - Keys 'Patient@123' sent to object: ''
+
+20-12-2026T02:18:56 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:18:56 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:18:56 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:18:57 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:18:57 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:57 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:18:57 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:18:57 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:18:57 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:57 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:18:57 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:18:57 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:18:57 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:18:57 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:18:57 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:58 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:58 - [MESSAGE][PASSED] - Keys '01522047007' sent to object: ''
+
+20-12-2026T02:18:58 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:18:58 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:18:59 - [MESSAGE][PASSED] - Keys 'PatNew@9876' sent to object: ''
+
+20-12-2026T02:18:59 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:18:59 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:18:59 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:19:00 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:19:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:19:00 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:19:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:19:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:19:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:19:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:19:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:19:00 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:19:01 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-18.png]]
+
+20-12-2026T02:19:01 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-19 Reusing the current password is accepted" time="23.542" classname="Test Cases/S1/S1-KAT-19 Reusing the current password is accepted" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:19:01 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-19 Reusing the current password is accepted: Test Cases/S1/S1-KAT-19 Reusing the current password is accepted
+
+20-12-2026T02:19:01 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-19"): Browser is closed
+
+20-12-2026T02:19:01 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:19:01 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:19:01 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:19:03 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:19:03 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:19:03 - [MESSAGE][INFO] - Reusing the current password is accepted (no password-history rule).
+
+20-12-2026T02:19:04 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:19:04 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI3MWVmN2JjNGMyZmU5ZGIwNDgwNDIiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTA0MzE2MDAwOCIsImlhdCI6MTc5NzcyNTk0MywiZXhwIjoxNzk3NzU0NzQzfQ.akTo_MmUU60OWMEMqmcjUivLSbaOygf0SukxPnOsUTc"); localStorage.setItem('user', "{\"id\":\"6b271ef7bc4c2fe9db048042\",\"name\":\"01043160008\",\"phone\":\"01043160008\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:19:05 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:19:05 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:19:05 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:19:06 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:19:06 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"User menu\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"User menu\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:19:07 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:19:07 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Change Password']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Change Password']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:19:08 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:19:09 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:19:10 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:19:11 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:19:12 - [MESSAGE][PASSED] - Keys 'Staff@1234' sent to object: ''
+
+20-12-2026T02:19:13 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:19:14 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:19:16 - [MESSAGE][PASSED] - Keys 'Staff@1234' sent to object: ''
+
+20-12-2026T02:19:16 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:19:17 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:19:19 - [MESSAGE][PASSED] - Keys 'Staff@1234' sent to object: ''
+
+20-12-2026T02:19:19 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:19:21 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:19:22 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:19:22 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:19:23 - [MESSAGE][PASSED] - Text of object '' is: 'Password changed successfully. You will be signed out of other sessions.'
+
+20-12-2026T02:19:24 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-19.png]]
+
+20-12-2026T02:19:25 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-20 After password change session stays active and new API login works" time="26.692" classname="Test Cases/S1/S1-KAT-20 After password change session stays active and new API login works" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:19:25 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-20 After password change session stays active and new API login works: Test Cases/S1/S1-KAT-20 After password change session stays active and new API login works
+
+20-12-2026T02:19:25 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-20"): Browser is closed
+
+20-12-2026T02:19:25 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:19:25 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:19:25 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:19:26 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:19:26 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:19:26 - [MESSAGE][INFO] - After a successful change the user stays signed in and the new password works for a fresh API login.
+
+20-12-2026T02:19:28 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:19:28 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI3MWYwZWJjNGMyZmU5ZGIwNDgwNTgiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTA2NjgzMDAwOSIsImlhdCI6MTc5NzcyNTk2NywiZXhwIjoxNzk3NzU0NzY3fQ.j166xMRI-i2pVGMsqvK5s_Gy_-4HZnaSdeCQk_zAyp8"); localStorage.setItem('user', "{\"id\":\"6b271f0ebc4c2fe9db048058\",\"name\":\"01066830009\",\"phone\":\"01066830009\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:19:28 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:19:28 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:19:29 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:19:30 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:19:30 - [MESSAGE][PASSED] - Execute JavaScript 'return localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:19:30 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"User menu\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"User menu\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:19:31 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:19:31 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Change Password']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Change Password']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:19:32 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:19:32 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:19:33 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:19:34 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:19:36 - [MESSAGE][PASSED] - Keys 'Staff@1234' sent to object: ''
+
+20-12-2026T02:19:36 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:19:37 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:19:39 - [MESSAGE][PASSED] - Keys 'Newpass@123' sent to object: ''
+
+20-12-2026T02:19:39 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:19:40 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:19:42 - [MESSAGE][PASSED] - Keys 'Newpass@123' sent to object: ''
+
+20-12-2026T02:19:43 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:19:44 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:19:45 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:19:46 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:19:46 - [MESSAGE][PASSED] - Text of object '' is: 'Password changed successfully. You will be signed out of other sessions.'
+
+20-12-2026T02:19:47 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:19:49 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:19:49 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: dialog[open]' is not present after '15' second(s)
+
+20-12-2026T02:19:49 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:19:49 - [MESSAGE][PASSED] - Execute JavaScript 'return localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:19:50 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-20.png]]
+
+20-12-2026T02:19:51 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[20-12-2026T02:15:14 - [TEST_SUITE][PASSED] - S1-M2 Password Change & Session Security: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

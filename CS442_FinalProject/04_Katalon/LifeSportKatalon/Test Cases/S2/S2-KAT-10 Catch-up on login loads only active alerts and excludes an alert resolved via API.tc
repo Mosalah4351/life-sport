@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-10 - Catch-up on login loads only active alerts and excludes an alert resolved via API</description>
+   <name>S2-KAT-10 Catch-up on login loads only active alerts and excludes an alert resolved via API</name>
+   <tag>CS442</tag>
+   <comment>S2-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>86a7836c-6909-5dc4-ad6a-fb1f6c152350</testCaseGuid>
+</TestCaseEntity>

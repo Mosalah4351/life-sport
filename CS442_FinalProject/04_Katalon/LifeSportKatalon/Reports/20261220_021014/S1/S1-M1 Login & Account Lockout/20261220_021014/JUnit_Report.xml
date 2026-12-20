@@ -1,0 +1,1056 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="S1-M1 Login &amp; Account Lockout" time="120.542" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="S1-M1 Login &amp; Account Lockout" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0" time="120.542" timestamp="2026-12-20T00:10:25.301Z" hostname="mosal - host.docker.internal" id="Test Suites/S1/S1-M1 Login &amp; Account Lockout" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_021014\\S1\\S1-M1 Login &amp; Account Lockout\\20261220_021014"/>
+         <property name="logFiles" value="D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_021014\\S1\\S1-M1 Login &amp; Account Lockout\\20261220_021014\\console0.log, D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_021014\\S1\\S1-M1 Login &amp; Account Lockout\\20261220_021014\\execution0.log"/>
+         <property name="attachments" value="C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-01.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-02.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-03.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-04.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-05.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-06.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-07.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-08.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-09.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-10.png"/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="mosal - host.docker.internal"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.8.0"/>
+         <property name="browser" value="Chrome 159.0.8154.59"/>
+         <property name="userFullName" value="Mohamed Salah Mohamed Saied"/>
+         <property name="hostAddress" value="192.168.1.11"/>
+         <property name="sessionId" value="e16f7eacd85f9a5aca7d16b19dbaeadb"/>
+         <property name="projectName" value="LifeSportKatalon"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/S1/S1-KAT-01 Admin login lands on Operations Center with stored session" time="15.484" classname="Test Cases/S1/S1-KAT-01 Admin login lands on Operations Center with stored session" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:10:25 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-01 Admin login lands on Operations Center with stored session: Test Cases/S1/S1-KAT-01 Admin login lands on Operations Center with stored session
+
+20-12-2026T02:10:26 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-01"): Browser is closed
+
+20-12-2026T02:10:27 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:10:27 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:10:27 - [MESSAGE][WARNING] - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+
+20-12-2026T02:10:27 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:10:31 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:10:31 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:10:32 - [MESSAGE][INFO] - Admin logs in via /login; token and role-based landing are verified.
+
+20-12-2026T02:10:33 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:10:34 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.setItem('i18nextLng', "en"); localStorage.removeItem('accessToken'); localStorage.removeItem('user'); return true;' successfully
+
+20-12-2026T02:10:34 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:10:35 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:10:35 - [MESSAGE][PASSED] - Execute JavaScript 'return document.documentElement.dir' successfully
+
+20-12-2026T02:10:35 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:10:35 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:10:36 - [MESSAGE][PASSED] - Keys '01000000001' sent to object: ''
+
+20-12-2026T02:10:36 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:10:36 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:10:37 - [MESSAGE][PASSED] - Keys 'Admin@12345' sent to object: ''
+
+20-12-2026T02:10:37 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:10:37 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:10:37 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:10:38 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:10:38 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:10:38 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:10:38 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:10:38 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:10:38 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:10:38 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:10:38 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:10:38 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:10:38 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:10:38 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:10:38 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:10:38 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:10:39 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:10:39 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:10:39 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:10:39 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:10:39 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:10:39 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:10:39 - [MESSAGE][PASSED] - Execute JavaScript 'return localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:10:39 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.parse(localStorage.getItem('user')).role' successfully
+
+20-12-2026T02:10:40 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:10:40 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-01.png]]
+
+20-12-2026T02:10:41 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-02 Receptionist login lands on Check In page" time="11.853" classname="Test Cases/S1/S1-KAT-02 Receptionist login lands on Check In page" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:10:41 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-02 Receptionist login lands on Check In page: Test Cases/S1/S1-KAT-02 Receptionist login lands on Check In page
+
+20-12-2026T02:10:41 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-02"): Browser is closed
+
+20-12-2026T02:10:41 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:10:41 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:10:41 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:10:43 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:10:43 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:10:43 - [MESSAGE][INFO] - Receptionist logs in and lands on the Check In page.
+
+20-12-2026T02:10:44 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:10:44 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.setItem('i18nextLng', "en"); localStorage.removeItem('accessToken'); localStorage.removeItem('user'); return true;' successfully
+
+20-12-2026T02:10:44 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:10:45 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:10:45 - [MESSAGE][PASSED] - Execute JavaScript 'return document.documentElement.dir' successfully
+
+20-12-2026T02:10:45 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:10:45 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:10:46 - [MESSAGE][PASSED] - Keys '01000000003' sent to object: ''
+
+20-12-2026T02:10:46 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:10:46 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:10:47 - [MESSAGE][PASSED] - Keys 'Recept@12345' sent to object: ''
+
+20-12-2026T02:10:47 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:10:47 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:10:47 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:10:48 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:10:48 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:10:48 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:10:48 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:10:48 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:10:48 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:10:48 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:10:48 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:10:48 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:10:49 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:10:51 - [MESSAGE][PASSED] - Text of object '' is: 'Check In'
+
+20-12-2026T02:10:52 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-02.png]]
+
+20-12-2026T02:10:53 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-03 Physio login lands on Clinical Management and has no Check-in nav" time="11.416" classname="Test Cases/S1/S1-KAT-03 Physio login lands on Clinical Management and has no Check-in nav" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:10:53 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-03 Physio login lands on Clinical Management and has no Check-in nav: Test Cases/S1/S1-KAT-03 Physio login lands on Clinical Management and has no Check-in nav
+
+20-12-2026T02:10:53 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-03"): Browser is closed
+
+20-12-2026T02:10:53 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:10:53 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:10:53 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:10:54 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:10:54 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:10:55 - [MESSAGE][INFO] - Physiotherapist logs in and lands on Clinical Management.
+
+20-12-2026T02:10:56 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:10:56 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.setItem('i18nextLng', "en"); localStorage.removeItem('accessToken'); localStorage.removeItem('user'); return true;' successfully
+
+20-12-2026T02:10:56 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:10:57 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:10:57 - [MESSAGE][PASSED] - Execute JavaScript 'return document.documentElement.dir' successfully
+
+20-12-2026T02:10:57 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:10:57 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:10:58 - [MESSAGE][PASSED] - Keys '01000000002' sent to object: ''
+
+20-12-2026T02:10:58 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:10:58 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:10:59 - [MESSAGE][PASSED] - Keys 'Physio@12345' sent to object: ''
+
+20-12-2026T02:10:59 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:10:59 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:10:59 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:11:00 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:11:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:00 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:11:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:11:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:00 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:11:03 - [MESSAGE][INFO] - Unable to find the element located by 'By.xpath: //nav//button[normalize-space()='Check-in']'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:11:03 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:11:03 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-03.png]]
+
+20-12-2026T02:11:04 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-04 Patient login lands on read-only portal without alert bell" time="11.077" classname="Test Cases/S1/S1-KAT-04 Patient login lands on read-only portal without alert bell" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:11:04 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-04 Patient login lands on read-only portal without alert bell: Test Cases/S1/S1-KAT-04 Patient login lands on read-only portal without alert bell
+
+20-12-2026T02:11:04 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-04"): Browser is closed
+
+20-12-2026T02:11:04 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:11:04 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:11:04 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:11:06 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:11:06 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:11:06 - [MESSAGE][INFO] - Patient logs in and lands on the read-only portal without an alert bell.
+
+20-12-2026T02:11:07 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:11:07 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.setItem('i18nextLng', "en"); localStorage.removeItem('accessToken'); localStorage.removeItem('user'); return true;' successfully
+
+20-12-2026T02:11:08 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:11:08 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:08 - [MESSAGE][PASSED] - Execute JavaScript 'return document.documentElement.dir' successfully
+
+20-12-2026T02:11:08 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:08 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:09 - [MESSAGE][PASSED] - Keys '01112345678' sent to object: ''
+
+20-12-2026T02:11:09 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:09 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:10 - [MESSAGE][PASSED] - Keys 'Patient@123' sent to object: ''
+
+20-12-2026T02:11:10 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:11:10 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:11:10 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:11:11 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:11:11 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:11 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:11:11 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:11:11 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:11 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:11 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:11 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:11 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:11:11 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:11:11 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:11:14 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: button[aria-label="Notifications"]'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:11:14 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:11:15 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-04.png]]
+
+20-12-2026T02:11:15 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-05 Login submit enablement and password visibility toggle" time="9.232" classname="Test Cases/S1/S1-KAT-05 Login submit enablement and password visibility toggle" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:11:15 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-05 Login submit enablement and password visibility toggle: Test Cases/S1/S1-KAT-05 Login submit enablement and password visibility toggle
+
+20-12-2026T02:11:15 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-05"): Browser is closed
+
+20-12-2026T02:11:15 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:11:15 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:11:15 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:11:17 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:11:17 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:11:17 - [MESSAGE][INFO] - Submit button enablement and password visibility toggle on the login form.
+
+20-12-2026T02:11:18 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:11:18 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.setItem('i18nextLng', "en"); localStorage.removeItem('accessToken'); localStorage.removeItem('user'); return true;' successfully
+
+20-12-2026T02:11:18 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:11:18 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:19 - [MESSAGE][PASSED] - Execute JavaScript 'return document.documentElement.dir' successfully
+
+20-12-2026T02:11:19 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:11:19 - [MESSAGE][PASSED] - Attribute 'disabled' of object '' is: 'true'
+
+20-12-2026T02:11:19 - [MESSAGE][PASSED] - Execute JavaScript 'return document.querySelector('#login-submit').disabled' successfully
+
+20-12-2026T02:11:19 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:20 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:20 - [MESSAGE][PASSED] - Keys '01000000003' sent to object: ''
+
+20-12-2026T02:11:20 - [MESSAGE][PASSED] - Execute JavaScript 'return document.querySelector('#login-submit').disabled' successfully
+
+20-12-2026T02:11:20 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:20 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:21 - [MESSAGE][PASSED] - Keys 'Recept@12345' sent to object: ''
+
+20-12-2026T02:11:21 - [MESSAGE][PASSED] - Execute JavaScript 'return document.querySelector('#login-submit').disabled' successfully
+
+20-12-2026T02:11:21 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:11:22 - [MESSAGE][PASSED] - Attribute 'type' of object '' is: 'password'
+
+20-12-2026T02:11:22 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//input[@id='login-password']/following-sibling::button",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//input[@id='login-password']/following-sibling::button");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:11:22 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:11:22 - [MESSAGE][PASSED] - Attribute 'type' of object '' is: 'text'
+
+20-12-2026T02:11:23 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:11:23 - [MESSAGE][PASSED] - Attribute 'value' of object '' is: 'Recept@12345'
+
+20-12-2026T02:11:23 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//input[@id='login-password']/following-sibling::button",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//input[@id='login-password']/following-sibling::button");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:11:23 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:11:24 - [MESSAGE][PASSED] - Attribute 'type' of object '' is: 'password'
+
+20-12-2026T02:11:24 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-05.png]]
+
+20-12-2026T02:11:24 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-06 Wrong password and unregistered phone show the generic error" time="10.479" classname="Test Cases/S1/S1-KAT-06 Wrong password and unregistered phone show the generic error" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:11:24 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-06 Wrong password and unregistered phone show the generic error: Test Cases/S1/S1-KAT-06 Wrong password and unregistered phone show the generic error
+
+20-12-2026T02:11:24 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-06"): Browser is closed
+
+20-12-2026T02:11:24 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:11:24 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:11:24 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:11:26 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:11:26 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:11:26 - [MESSAGE][INFO] - Wrong password for a disposable account and an unregistered valid phone both show the generic error.
+
+20-12-2026T02:11:27 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:11:27 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.setItem('i18nextLng', "en"); localStorage.removeItem('accessToken'); localStorage.removeItem('user'); return true;' successfully
+
+20-12-2026T02:11:28 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:11:28 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:28 - [MESSAGE][PASSED] - Execute JavaScript 'return document.documentElement.dir' successfully
+
+20-12-2026T02:11:28 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:29 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:29 - [MESSAGE][PASSED] - Keys '01086824001' sent to object: ''
+
+20-12-2026T02:11:29 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:30 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:30 - [MESSAGE][PASSED] - Keys 'WrongPass@1' sent to object: ''
+
+20-12-2026T02:11:30 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:11:30 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:11:30 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:11:31 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:11:31 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:31 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:11:31 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:11:31 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:31 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:31 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:11:31 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:11:31 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:31 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:31 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:32 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:32 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:32 - [MESSAGE][PASSED] - Keys '01099999999' sent to object: ''
+
+20-12-2026T02:11:32 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:33 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:33 - [MESSAGE][PASSED] - Keys 'Staff@1234' sent to object: ''
+
+20-12-2026T02:11:33 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:11:33 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:11:33 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:11:34 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:11:34 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:34 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:11:34 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:11:34 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:34 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:34 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:34 - [MESSAGE][PASSED] - Execute JavaScript 'return localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:11:34 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-06.png]]
+
+20-12-2026T02:11:35 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-07 Invalid phone formats are rejected with generic error" time="13.258" classname="Test Cases/S1/S1-KAT-07 Invalid phone formats are rejected with generic error" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:11:35 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-07 Invalid phone formats are rejected with generic error: Test Cases/S1/S1-KAT-07 Invalid phone formats are rejected with generic error
+
+20-12-2026T02:11:35 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-07"): Browser is closed
+
+20-12-2026T02:11:35 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:11:35 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:11:35 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:11:36 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:11:37 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:11:37 - [MESSAGE][INFO] - Invalid phone formats are rejected with the generic login error.
+
+20-12-2026T02:11:38 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:11:38 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.setItem('i18nextLng', "en"); localStorage.removeItem('accessToken'); localStorage.removeItem('user'); return true;' successfully
+
+20-12-2026T02:11:38 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:11:39 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:39 - [MESSAGE][PASSED] - Execute JavaScript 'return document.documentElement.dir' successfully
+
+20-12-2026T02:11:39 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:39 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:39 - [MESSAGE][PASSED] - Keys '01312345678' sent to object: ''
+
+20-12-2026T02:11:40 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:40 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:40 - [MESSAGE][PASSED] - Keys 'Staff@1234' sent to object: ''
+
+20-12-2026T02:11:41 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:11:41 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:11:41 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:11:41 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:11:41 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:41 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:11:41 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:11:41 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:41 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:41 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:42 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:42 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:42 - [MESSAGE][PASSED] - Keys '0101234567' sent to object: ''
+
+20-12-2026T02:11:42 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:43 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:43 - [MESSAGE][PASSED] - Keys 'Staff@1234' sent to object: ''
+
+20-12-2026T02:11:43 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:11:43 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:11:44 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:11:44 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:11:44 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:44 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:11:44 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:11:44 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:44 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:44 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:44 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:45 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:45 - [MESSAGE][PASSED] - Keys '010123456789' sent to object: ''
+
+20-12-2026T02:11:45 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:46 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:46 - [MESSAGE][PASSED] - Keys 'Staff@1234' sent to object: ''
+
+20-12-2026T02:11:46 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:11:46 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:11:46 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:11:47 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:11:47 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:47 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:11:47 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:11:47 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:47 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:47 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:47 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-07.png]]
+
+20-12-2026T02:11:48 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-08 Five wrong passwords lock a disposable account" time="22.142" classname="Test Cases/S1/S1-KAT-08 Five wrong passwords lock a disposable account" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:11:48 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-08 Five wrong passwords lock a disposable account: Test Cases/S1/S1-KAT-08 Five wrong passwords lock a disposable account
+
+20-12-2026T02:11:48 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-08"): Browser is closed
+
+20-12-2026T02:11:48 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:11:48 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:11:48 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:11:50 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:11:50 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:11:50 - [MESSAGE][INFO] - Five wrong passwords lock a disposable account; the next correct password is refused with the lock message.
+
+20-12-2026T02:11:51 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:11:51 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.setItem('i18nextLng', "en"); localStorage.removeItem('accessToken'); localStorage.removeItem('user'); return true;' successfully
+
+20-12-2026T02:11:51 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:11:52 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:52 - [MESSAGE][PASSED] - Execute JavaScript 'return document.documentElement.dir' successfully
+
+20-12-2026T02:11:52 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:52 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:52 - [MESSAGE][PASSED] - Keys '01010141002' sent to object: ''
+
+20-12-2026T02:11:53 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:53 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:53 - [MESSAGE][PASSED] - Keys 'BadPass@1' sent to object: ''
+
+20-12-2026T02:11:54 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:11:54 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:11:54 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:11:54 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:11:54 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:54 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:11:54 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:11:54 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:55 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:55 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:11:55 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:11:55 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:55 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:55 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:55 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:55 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:56 - [MESSAGE][PASSED] - Keys '01010141002' sent to object: ''
+
+20-12-2026T02:11:56 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:56 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:56 - [MESSAGE][PASSED] - Keys 'BadPass@2' sent to object: ''
+
+20-12-2026T02:11:57 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:11:57 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:11:57 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:11:57 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:11:57 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:57 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:11:57 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:11:57 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:58 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:58 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:11:58 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:11:58 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:58 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:11:58 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:11:58 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:58 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:59 - [MESSAGE][PASSED] - Keys '01010141002' sent to object: ''
+
+20-12-2026T02:11:59 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:11:59 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:11:59 - [MESSAGE][PASSED] - Keys 'BadPass@3' sent to object: ''
+
+20-12-2026T02:12:00 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:12:00 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:12:00 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:12:00 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:12:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:12:00 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:12:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:12:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:12:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:12:00 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:12:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:12:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:12:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:12:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:12:01 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:12:01 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:12:01 - [MESSAGE][PASSED] - Keys '01010141002' sent to object: ''
+
+20-12-2026T02:12:02 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:12:02 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:12:02 - [MESSAGE][PASSED] - Keys 'BadPass@4' sent to object: ''
+
+20-12-2026T02:12:03 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:12:03 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:12:03 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:12:03 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:12:03 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:12:03 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:12:03 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:12:03 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:12:03 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:12:03 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:12:03 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:12:03 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:12:03 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:12:03 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:12:04 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:12:04 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:12:04 - [MESSAGE][PASSED] - Keys '01010141002' sent to object: ''
+
+20-12-2026T02:12:05 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:12:05 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:12:05 - [MESSAGE][PASSED] - Keys 'BadPass@5' sent to object: ''
+
+20-12-2026T02:12:06 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:12:06 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:12:06 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:12:06 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:12:06 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:12:06 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:12:06 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:12:06 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:12:06 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:12:06 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:12:06 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:12:06 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:12:06 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:12:06 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:12:07 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:12:07 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:12:07 - [MESSAGE][PASSED] - Keys '01010141002' sent to object: ''
+
+20-12-2026T02:12:08 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:12:08 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:12:08 - [MESSAGE][PASSED] - Keys 'Staff@1234' sent to object: ''
+
+20-12-2026T02:12:08 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:12:09 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:12:09 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:12:09 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:12:09 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:12:09 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:12:09 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:12:09 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:12:09 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:12:09 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:12:09 - [MESSAGE][PASSED] - Execute JavaScript 'return localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:12:10 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-08.png]]
+
+20-12-2026T02:12:10 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-09 Deactivated account is refused with inactive message" time="7.57" classname="Test Cases/S1/S1-KAT-09 Deactivated account is refused with inactive message" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:12:10 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-09 Deactivated account is refused with inactive message: Test Cases/S1/S1-KAT-09 Deactivated account is refused with inactive message
+
+20-12-2026T02:12:10 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-09"): Browser is closed
+
+20-12-2026T02:12:10 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:12:10 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:12:10 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:12:12 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:12:12 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:12:12 - [MESSAGE][INFO] - A deactivated disposable staff account is refused with the inactive-account message.
+
+20-12-2026T02:12:13 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:12:13 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.setItem('i18nextLng', "en"); localStorage.removeItem('accessToken'); localStorage.removeItem('user'); return true;' successfully
+
+20-12-2026T02:12:14 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:12:14 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:12:14 - [MESSAGE][PASSED] - Execute JavaScript 'return document.documentElement.dir' successfully
+
+20-12-2026T02:12:14 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:12:15 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:12:15 - [MESSAGE][PASSED] - Keys '01032393003' sent to object: ''
+
+20-12-2026T02:12:15 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:12:15 - [MESSAGE][PASSED] - Text of object '' is cleared
+
+20-12-2026T02:12:16 - [MESSAGE][PASSED] - Keys 'Staff@1234' sent to object: ''
+
+20-12-2026T02:12:16 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:12:16 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var b=document.querySelector('#login-submit'); window.__katSubmit={disabled:false}; if(!b) return true; var o=new MutationObserver(function(){ if(b.disabled) window.__katSubmit.disabled=true; }); o.observe(b,{attributes:true, attributeFilter:['disabled']}); return true;})()' successfully
+
+20-12-2026T02:12:16 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:12:17 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:12:17 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:12:17 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:12:17 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:12:17 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:12:17 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:12:17 - [MESSAGE][PASSED] - Execute JavaScript 'return window.__katSubmit && window.__katSubmit.disabled ? '1' : '0'' successfully
+
+20-12-2026T02:12:17 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector('#login-submit'); return !b ? 'gone' : (b.disabled ? '1' : '0');})()' successfully
+
+20-12-2026T02:12:17 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:12:17 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:12:17 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var e=document.querySelector('[role=\"alert\"]'); return e ? e.innerText.trim() : '';})()' successfully
+
+20-12-2026T02:12:17 - [MESSAGE][PASSED] - Execute JavaScript 'return localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:12:17 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-09.png]]
+
+20-12-2026T02:12:18 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S1/S1-KAT-10 Arabic RTL default switches live to English" time="7.605" classname="Test Cases/S1/S1-KAT-10 Arabic RTL default switches live to English" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:12:18 - [TEST_CASE][PASSED] - Test Cases/S1/S1-KAT-10 Arabic RTL default switches live to English: Test Cases/S1/S1-KAT-10 Arabic RTL default switches live to English
+
+20-12-2026T02:12:18 - [TEST_STEP][PASSED] - S1Cases.run("S1-KAT-10"): Browser is closed
+
+20-12-2026T02:12:18 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:12:18 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:12:18 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:12:19 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:12:19 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:12:19 - [MESSAGE][INFO] - Arabic RTL default and live switch to English on the login page.
+
+20-12-2026T02:12:21 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:12:21 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.setItem('i18nextLng', "ar"); localStorage.removeItem('accessToken'); localStorage.removeItem('user'); return true;' successfully
+
+20-12-2026T02:12:21 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:12:21 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:12:21 - [MESSAGE][PASSED] - Execute JavaScript 'return document.documentElement.dir' successfully
+
+20-12-2026T02:12:21 - [MESSAGE][PASSED] - Execute JavaScript 'return document.documentElement.dir' successfully
+
+20-12-2026T02:12:22 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:12:22 - [MESSAGE][PASSED] - Text of object '' is: 'مرحباً بعودتك'
+
+20-12-2026T02:12:22 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:12:22 - [MESSAGE][PASSED] - Text of object '' is: 'دخول لوحة التحكم'
+
+20-12-2026T02:12:23 - [MESSAGE][PASSED] - Object '' is clickable
+
+20-12-2026T02:12:23 - [MESSAGE][PASSED] - Object: '' is clicked on
+
+20-12-2026T02:12:23 - [MESSAGE][PASSED] - Execute JavaScript 'return document.documentElement.lang' successfully
+
+20-12-2026T02:12:23 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:12:24 - [MESSAGE][PASSED] - Text of object '' is: 'Welcome back'
+
+20-12-2026T02:12:24 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:12:24 - [MESSAGE][PASSED] - Text of object '' is: 'Sign in to Dashboard'
+
+20-12-2026T02:12:24 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S1\S1-KAT-10.png]]
+
+20-12-2026T02:12:25 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[20-12-2026T02:10:25 - [TEST_SUITE][PASSED] - S1-M1 Login & Account Lockout: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

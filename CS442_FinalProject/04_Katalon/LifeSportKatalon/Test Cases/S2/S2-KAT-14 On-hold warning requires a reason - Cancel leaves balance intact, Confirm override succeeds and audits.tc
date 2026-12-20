@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-14 - On-hold warning requires a reason: Cancel leaves balance intact, Confirm override succeeds and audits</description>
+   <name>S2-KAT-14 On-hold warning requires a reason - Cancel leaves balance intact, Confirm override succeeds and audits</name>
+   <tag>CS442</tag>
+   <comment>S2-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>18cd26cc-c51d-5a31-9794-f252d96ee3b5</testCaseGuid>
+</TestCaseEntity>

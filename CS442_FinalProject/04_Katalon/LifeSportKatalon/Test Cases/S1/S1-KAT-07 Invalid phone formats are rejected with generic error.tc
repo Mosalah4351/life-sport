@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S1-KAT-07 - Invalid phone formats are rejected with generic error</description>
+   <name>S1-KAT-07 Invalid phone formats are rejected with generic error</name>
+   <tag>CS442</tag>
+   <comment>S1-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>afe1408f-5c49-55e7-837c-203785767df0</testCaseGuid>
+</TestCaseEntity>

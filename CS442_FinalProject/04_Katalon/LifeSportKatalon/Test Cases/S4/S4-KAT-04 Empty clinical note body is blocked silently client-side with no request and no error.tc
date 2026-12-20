@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-04 - Empty clinical note body is blocked silently client-side with no request and no error</description>
+   <name>S4-KAT-04 Empty clinical note body is blocked silently client-side with no request and no error</name>
+   <tag>CS442</tag>
+   <comment>S4-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1b6e777f-235d-5307-941a-1673184e5f57</testCaseGuid>
+</TestCaseEntity>

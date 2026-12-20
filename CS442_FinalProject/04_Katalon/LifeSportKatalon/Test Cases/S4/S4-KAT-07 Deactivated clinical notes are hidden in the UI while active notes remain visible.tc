@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-07 - Deactivated clinical notes are hidden in the UI while active notes remain visible</description>
+   <name>S4-KAT-07 Deactivated clinical notes are hidden in the UI while active notes remain visible</name>
+   <tag>CS442</tag>
+   <comment>S4-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c36b8383-af61-52aa-b19f-be86524cae3b</testCaseGuid>
+</TestCaseEntity>

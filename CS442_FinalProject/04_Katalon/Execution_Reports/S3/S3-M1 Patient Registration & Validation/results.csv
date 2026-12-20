@@ -1,0 +1,32 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+S3-M1 Patient Registration & Validation,Chrome 159.0.8154.59,S3-M1 Patient Registration & Validation - 10 Katalon WebUI cases,,20-12-2026 02:26:06,20-12-2026 02:28:40,2m - 33.940s,PASSED
+,,,,,,,
+"Test Cases/S3/S3-KAT-01 Registration page renders profile, billing and schedule sections with company -self-pay toggle",Chrome 159.0.8154.59,"S3-KAT-01 - Registration page renders profile, billing and schedule sections with company/self-pay toggle",CS442,20-12-2026 02:26:06,20-12-2026 02:26:26,19.949s,PASSED
+"S3Cases.run(""S3-KAT-01"")",Chrome 159.0.8154.59,,,20-12-2026 02:26:07,20-12-2026 02:26:26,19.241s,PASSED
+,,,,,,,
+Test Cases/S3/S3-KAT-02 Empty submit shows Required -Invalid phone -Min 8 characters -Required errors and stays on page,Chrome 159.0.8154.59,S3-KAT-02 - Empty submit shows Required/Invalid phone/Min 8 characters/Required errors and stays on page,CS442,20-12-2026 02:26:26,20-12-2026 02:26:37,10.951s,PASSED
+"S3Cases.run(""S3-KAT-02"")",Chrome 159.0.8154.59,,,20-12-2026 02:26:26,20-12-2026 02:26:37,10.904s,PASSED
+,,,,,,,
+"Test Cases/S3/S3-KAT-03 UI phone regex rejects short, wrong-prefix, +20 international and spaced formats",Chrome 159.0.8154.59,"S3-KAT-03 - UI phone regex rejects short, wrong-prefix, +20 international and spaced formats",CS442,20-12-2026 02:26:37,20-12-2026 02:27:02,24.482s,PASSED
+"S3Cases.run(""S3-KAT-03"")",Chrome 159.0.8154.59,,,20-12-2026 02:26:37,20-12-2026 02:27:02,24.435s,PASSED
+,,,,,,,
+"Test Cases/S3/S3-KAT-04 Password BVA - 7 characters rejected with Min 8 characters, 8 characters accepted",Chrome 159.0.8154.59,"S3-KAT-04 - Password BVA: 7 characters rejected with Min 8 characters, 8 characters accepted",CS442,20-12-2026 02:27:02,20-12-2026 02:27:16,14.738s,PASSED
+"S3Cases.run(""S3-KAT-04"")",Chrome 159.0.8154.59,,,20-12-2026 02:27:02,20-12-2026 02:27:16,14.672s,PASSED
+,,,,,,,
+"Test Cases/S3/S3-KAT-05 Full registration navigates to profile with 300px QR, default active status and persisted fields",Chrome 159.0.8154.59,"S3-KAT-05 - Full registration navigates to profile with 300px QR, default active status and persisted fields",CS442,20-12-2026 02:27:16,20-12-2026 02:27:35,18.960s,PASSED
+"S3Cases.run(""S3-KAT-05"")",Chrome 159.0.8154.59,,,20-12-2026 02:27:16,20-12-2026 02:27:35,18.902s,PASSED
+,,,,,,,
+Test Cases/S3/S3-KAT-06 Minimal required-only registration succeeds with server defaults,Chrome 159.0.8154.59,S3-KAT-06 - Minimal required-only registration succeeds with server defaults,CS442,20-12-2026 02:27:35,20-12-2026 02:27:47,11.258s,PASSED
+"S3Cases.run(""S3-KAT-06"")",Chrome 159.0.8154.59,,,20-12-2026 02:27:35,20-12-2026 02:27:47,11.221s,PASSED
+,,,,,,,
+Test Cases/S3/S3-KAT-07 Day pills toggle correctly and minimum session limits 1 -1 -1 are accepted,Chrome 159.0.8154.59,S3-KAT-07 - Day pills toggle correctly and minimum session limits 1/1/1 are accepted,CS442,20-12-2026 02:27:47,20-12-2026 02:28:04,16.990s,PASSED
+"S3Cases.run(""S3-KAT-07"")",Chrome 159.0.8154.59,,,20-12-2026 02:27:47,20-12-2026 02:28:04,16.937s,PASSED
+,,,,,,,
+Test Cases/S3/S3-KAT-08 Native HTML5 min validation blocks negative self-pay and zero -negative limits before any API call,Chrome 159.0.8154.59,S3-KAT-08 - Native HTML5 min validation blocks negative self-pay and zero/negative limits before any API call,CS442,20-12-2026 02:28:04,20-12-2026 02:28:21,16.941s,PASSED
+"S3Cases.run(""S3-KAT-08"")",Chrome 159.0.8154.59,,,20-12-2026 02:28:04,20-12-2026 02:28:21,16.911s,PASSED
+,,,,,,,
+Test Cases/S3/S3-KAT-09 Duplicate phone shows amber warning and Cancel dismisses it without creating a patient,Chrome 159.0.8154.59,S3-KAT-09 - Duplicate phone shows amber warning and Cancel dismisses it without creating a patient,CS442,20-12-2026 02:28:21,20-12-2026 02:28:30,9.941s,PASSED
+"S3Cases.run(""S3-KAT-09"")",Chrome 159.0.8154.59,,,20-12-2026 02:28:21,20-12-2026 02:28:30,9.898s,PASSED
+,,,,,,,
+Test Cases/S3/S3-KAT-10 Confirmed duplicate Continue currently fails with E11000 duplicate key error (defect),Chrome 159.0.8154.59,S3-KAT-10 - Confirmed duplicate Continue currently fails with E11000 duplicate key error (defect),CS442,20-12-2026 02:28:30,20-12-2026 02:28:40,9.227s,PASSED
+"S3Cases.run(""S3-KAT-10"")",Chrome 159.0.8154.59,,,20-12-2026 02:28:31,20-12-2026 02:28:40,9.190s,PASSED

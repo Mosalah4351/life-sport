@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-18 - Unread doctor note blocks admin check-in until acknowledged, then Proceed and re-check-in succeed</description>
+   <name>S2-KAT-18 Unread doctor note blocks admin check-in until acknowledged, then Proceed and re-check-in succeed</name>
+   <tag>CS442</tag>
+   <comment>S2-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f3a6d61b-af62-5109-b619-ef410806903a</testCaseGuid>
+</TestCaseEntity>

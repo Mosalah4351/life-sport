@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-05 - Quirk: whitespace-only clinical note body is accepted and saved as spaces</description>
+   <name>S4-KAT-05 Quirk - whitespace-only clinical note body is accepted and saved as spaces</name>
+   <tag>CS442</tag>
+   <comment>S4-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0f4689d1-2f71-5583-88ae-b6329c76c075</testCaseGuid>
+</TestCaseEntity>

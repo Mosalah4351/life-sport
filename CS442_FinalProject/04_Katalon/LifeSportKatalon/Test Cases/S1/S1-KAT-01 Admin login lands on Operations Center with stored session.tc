@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S1-KAT-01 - Admin login lands on Operations Center with stored session</description>
+   <name>S1-KAT-01 Admin login lands on Operations Center with stored session</name>
+   <tag>CS442</tag>
+   <comment>S1-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>91560462-f989-59c8-9f3c-bd469a8bc0a8</testCaseGuid>
+</TestCaseEntity>

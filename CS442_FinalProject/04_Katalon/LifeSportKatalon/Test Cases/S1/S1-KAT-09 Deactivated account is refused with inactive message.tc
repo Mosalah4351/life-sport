@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S1-KAT-09 - Deactivated account is refused with inactive message</description>
+   <name>S1-KAT-09 Deactivated account is refused with inactive message</name>
+   <tag>CS442</tag>
+   <comment>S1-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f73b8fa9-edce-5b7f-a4a7-c29dc7678d6b</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,138 @@
+[0.021s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "groovy.lang.GroovyClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-20 02:22:10.957 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\mosal\AppData\Local\Temp\codo\katalon\Katalon_Studio_Windows_64-11.8.0\configuration\org.eclipse.osgi\174\0\.cp\resources\logback\logback-execution.xml
+2026-12-20 02:22:10.965 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: D:\construction quality project\cs442\submission\04_Katalon\LifeSportKatalon\Include\config\log.properties
+2026-12-20 02:22:12.058 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/S2/S2-M2 Manual Check-In, Limits & Overrides
+2026-12-20 02:22:12.273 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Mohamed Salah Mohamed Saied
+2026-12-20 02:22:12.275 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = LifeSportKatalon
+2026-12-20 02:22:12.281 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = mosal - host.docker.internal
+2026-12-20 02:22:12.283 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-20 02:22:12.284 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.11
+2026-12-20 02:22:12.286 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.8.0
+2026-12-20 02:22:12.558 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:22:12.558 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-11 Manual search selects a fresh patient, checks in with confirmation card and decrements 3→2
+2026-12-20 02:22:13.214 DEBUG ith confirmation card and decrements 3→2 - 1: S2Cases.run("S2-KAT-11")
+2026-12-20 02:22:14.191 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:22:14.223 WARN  c.k.k.core.webui.driver.DriverFactory    - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+2026-12-20 02:22:14.305 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:22:17.900 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 019d745d767f769888250a2250a18a37
+2026-12-20 02:22:17.903 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:22:17.904 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:22:17.908 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:22:17.919 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:22:18.150 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Receptionist manual search checks in a fresh patient, confirmation card shows balance 2, and profile records manual method, price 275 and balance 2.
+2026-12-20 02:22:29.743 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-11 Manual search selects a fresh patient, checks in with confirmation card and decrements 3→2
+2026-12-20 02:22:29.753 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:22:29.753 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-12 Zero balance patient is blocked with Insufficient balance dialog and unknown search shows no results
+2026-12-20 02:22:29.800 DEBUG alog and unknown search shows no results - 1: S2Cases.run("S2-KAT-12")
+2026-12-20 02:22:29.805 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:22:29.811 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:22:31.685 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 07ccd61c95245113b78adc573d575d53
+2026-12-20 02:22:31.686 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:22:31.687 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:22:31.688 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:22:31.691 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:22:31.821 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Unknown manual search query shows no-results text; a zero-balance patient is blocked with Check-in Blocked / Insufficient balance and no attendance is created.
+2026-12-20 02:22:43.271 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.xpath: //h3[normalize-space()='KAT CI Zero 51834-2']'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:22:44.770 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-12 Zero balance patient is blocked with Insufficient balance dialog and unknown search shows no results
+2026-12-20 02:22:44.775 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:22:44.776 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-13 Tab toggle exposes QR patient ID input and QR check-in records method qr
+2026-12-20 02:22:44.820 DEBUG  input and QR check-in records method qr - 1: S2Cases.run("S2-KAT-13")
+2026-12-20 02:22:44.825 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:22:44.829 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:22:46.606 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 081821309e401023f830c2f4a3de36a3
+2026-12-20 02:22:46.607 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:22:46.608 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:22:46.609 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:22:46.610 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:22:46.726 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Tabs toggle between QR Scanner and Manual Search; entering a patient ID in the QR tab records a qr check-in with self-pay price 240.
+2026-12-20 02:22:57.144 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.xpath: //input[@placeholder='Patient ID (e.g. PT-2024-0841)']'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:23:01.906 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-13 Tab toggle exposes QR patient ID input and QR check-in records method qr
+2026-12-20 02:23:01.911 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:23:01.911 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-14 On-hold warning requires a reason - Cancel leaves balance intact, Confirm override succeeds and audits
+2026-12-20 02:23:01.955 DEBUG ct, Confirm override succeeds and audits - 1: S2Cases.run("S2-KAT-14")
+2026-12-20 02:23:01.958 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:23:01.962 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:23:03.803 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 094ae740ffc062cfd33beb4ce4e0f9da
+2026-12-20 02:23:03.804 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:23:03.805 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:23:03.810 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:23:03.811 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:23:03.960 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - On-hold warning dialog requires a reason: Cancel leaves balance intact; re-selecting and confirming with a reason succeeds and audits with on_hold condition.
+2026-12-20 02:23:21.589 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-14 On-hold warning requires a reason - Cancel leaves balance intact, Confirm override succeeds and audits
+2026-12-20 02:23:21.595 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:23:21.595 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-15 Daily, weekly and monthly limit warnings all render and override audit records all conditions
+2026-12-20 02:23:21.657 DEBUG nd override audit records all conditions - 1: S2Cases.run("S2-KAT-15")
+2026-12-20 02:23:21.661 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:23:21.668 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:23:23.379 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = b54d9b8ed0882a528c3c3b8a642657ab
+2026-12-20 02:23:23.380 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:23:23.386 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:23:23.388 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:23:23.389 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:23:23.496 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - After a seeded attendance and the 5s guard, daily/weekly/monthly limit warnings all render; override succeeds and audit records all three conditions.
+2026-12-20 02:23:35.247 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-15 Daily, weekly and monthly limit warnings all render and override audit records all conditions
+2026-12-20 02:23:35.252 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:23:35.252 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-16 Duplicate check-in within 5 seconds returns success duplicate without decrement; after 5.2s it decrements
+2026-12-20 02:23:35.294 DEBUG t.S.2s it decrements                     - 1: S2Cases.run("S2-KAT-16")
+2026-12-20 02:23:35.297 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:23:35.301 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:23:36.742 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = b0e53d52b6d13e45df92f91f45d8f8dc
+2026-12-20 02:23:36.744 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:23:36.745 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:23:36.747 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:23:36.749 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:23:36.829 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - UI check-in inside the 5s window of a fresh attendance returns duplicate success without decrement; after 5.3s the next UI check-in creates a new attendance and decrements.
+2026-12-20 02:23:51.848 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-16 Duplicate check-in within 5 seconds returns success duplicate without decrement; after 5.2s it decrements
+2026-12-20 02:23:51.852 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:23:51.853 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-17 Admin check-in opens Clinical Requirements modal with clinical note and proceeds to session
+2026-12-20 02:23:51.901 DEBUG th clinical note and proceeds to session - 1: S2Cases.run("S2-KAT-17")
+2026-12-20 02:23:51.904 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:23:51.910 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:23:53.364 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 39062a956a8fbe192f96e9a55c1e5423
+2026-12-20 02:23:53.365 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:23:53.365 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:23:53.366 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:23:53.367 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:23:53.485 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Admin check-in for a patient with a clinical note opens the Clinical Requirements modal; Proceed closes it and the confirmation card shows.
+2026-12-20 02:24:04.818 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-17 Admin check-in opens Clinical Requirements modal with clinical note and proceeds to session
+2026-12-20 02:24:04.824 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:24:04.824 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-18 Unread doctor note blocks admin check-in until acknowledged, then Proceed and re-check-in succeed
+2026-12-20 02:24:04.863 DEBUG ed, then Proceed and re-check-in succeed - 1: S2Cases.run("S2-KAT-18")
+2026-12-20 02:24:04.867 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:24:04.871 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:24:06.231 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 5560a3d9442f68b0361aa23159bc3939
+2026-12-20 02:24:06.234 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:24:06.234 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:24:06.235 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:24:06.235 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:24:06.300 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Unread doctor note blocks admin check-in and disables Proceed; Acknowledge enables Proceed, and re-selecting the patient then checks in successfully without reopening the modal before Next Check-in.
+2026-12-20 02:24:20.043 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:24:21.678 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-18 Unread doctor note blocks admin check-in until acknowledged, then Proceed and re-check-in succeed
+2026-12-20 02:24:21.683 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:24:21.683 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-19 Invalid and unknown patient IDs entered in QR ID field show Error modal and Retry resets the page
+2026-12-20 02:24:21.717 DEBUG ow Error modal and Retry resets the page - 1: S2Cases.run("S2-KAT-19")
+2026-12-20 02:24:21.720 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:24:21.723 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:24:23.280 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 27ea740856d10d2e8102ef8de3e8e369
+2026-12-20 02:24:23.283 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:24:23.284 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:24:23.285 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:24:23.286 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:24:23.376 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Malformed and unknown patient IDs entered in the QR ID field show the Error modal; Retry closes it and resets the page to idle.
+2026-12-20 02:24:35.617 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-19 Invalid and unknown patient IDs entered in QR ID field show Error modal and Retry resets the page
+2026-12-20 02:24:35.626 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:24:35.627 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-20 Check-in below the daily limit after guard window succeeds without warning dialog
+2026-12-20 02:24:35.666 DEBUG d window succeeds without warning dialog - 1: S2Cases.run("S2-KAT-20")
+2026-12-20 02:24:35.672 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:24:35.678 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:24:37.249 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 178900d766b6e938fae2057b454a0a64
+2026-12-20 02:24:37.256 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:24:37.257 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:24:37.258 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:24:37.259 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:24:37.364 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Below the daily limit after the 5s guard window, a UI check-in succeeds directly with no warning dialog and decrements balance 2 -> 1.
+2026-12-20 02:24:49.749 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:24:51.487 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-20 Check-in below the daily limit after guard window succeeds without warning dialog
+2026-12-20 02:24:51.531 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-20 02:24:51.531 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/S2/S2-M2 Manual Check-In, Limits & Overrides
+2026-12-20 02:24:51.531 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

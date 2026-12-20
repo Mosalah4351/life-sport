@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-20 - Check-in below the daily limit after guard window succeeds without warning dialog</description>
+   <name>S2-KAT-20 Check-in below the daily limit after guard window succeeds without warning dialog</name>
+   <tag>CS442</tag>
+   <comment>S2-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a565b355-4b96-54fc-9e6a-b1045c3dbea0</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-15 - Daily, weekly and monthly limit warnings all render and override audit records all conditions</description>
+   <name>S2-KAT-15 Daily, weekly and monthly limit warnings all render and override audit records all conditions</name>
+   <tag>CS442</tag>
+   <comment>S2-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>998409d2-14e7-5285-8d60-c1b81c6484f6</testCaseGuid>
+</TestCaseEntity>

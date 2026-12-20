@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S3-KAT-07 - Day pills toggle correctly and minimum session limits 1/1/1 are accepted</description>
+   <name>S3-KAT-07 Day pills toggle correctly and minimum session limits 1 -1 -1 are accepted</name>
+   <tag>CS442</tag>
+   <comment>S3-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1bfa9768-216c-5f4b-ba3d-6ab27850e695</testCaseGuid>
+</TestCaseEntity>

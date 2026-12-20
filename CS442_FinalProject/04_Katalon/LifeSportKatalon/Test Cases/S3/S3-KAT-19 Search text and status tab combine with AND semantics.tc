@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S3-KAT-19 - Search text and status tab combine with AND semantics</description>
+   <name>S3-KAT-19 Search text and status tab combine with AND semantics</name>
+   <tag>CS442</tag>
+   <comment>S3-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cadd3247-8bb9-525f-bace-8460aba5d9f4</testCaseGuid>
+</TestCaseEntity>

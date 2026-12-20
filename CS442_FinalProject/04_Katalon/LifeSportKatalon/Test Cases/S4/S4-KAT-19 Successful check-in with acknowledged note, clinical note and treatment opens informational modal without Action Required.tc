@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-19 - Successful check-in with acknowledged note, clinical note and treatment opens informational modal without Action Required</description>
+   <name>S4-KAT-19 Successful check-in with acknowledged note, clinical note and treatment opens informational modal without Action Required</name>
+   <tag>CS442</tag>
+   <comment>S4-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>57d7c476-e656-51f0-ab3c-de902db815a0</testCaseGuid>
+</TestCaseEntity>

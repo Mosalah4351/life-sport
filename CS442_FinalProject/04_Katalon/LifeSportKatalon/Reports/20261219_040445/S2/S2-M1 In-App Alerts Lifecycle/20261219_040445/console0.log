@@ -1,0 +1,136 @@
+[0.035s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "groovy.lang.GroovyClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-19 04:04:54.964 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\mosal\AppData\Local\Temp\codo\katalon\Katalon_Studio_Windows_64-11.8.0\configuration\org.eclipse.osgi\174\0\.cp\resources\logback\logback-execution.xml
+2026-12-19 04:04:54.968 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: D:\construction quality project\cs442\submission\04_Katalon\LifeSportKatalon\Include\config\log.properties
+2026-12-19 04:04:56.737 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/S2/S2-M1 In-App Alerts Lifecycle
+2026-12-19 04:04:57.031 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Mohamed Salah Mohamed Saied
+2026-12-19 04:04:57.033 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = LifeSportKatalon
+2026-12-19 04:04:57.041 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = mosal - host.docker.internal
+2026-12-19 04:04:57.043 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-19 04:04:57.046 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.11
+2026-12-19 04:04:57.048 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.8.0
+2026-12-19 04:04:57.501 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:04:57.501 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-01 Admin bell shows active alert badge, opens Notifications popover and clears badge on click
+2026-12-19 04:04:58.270 DEBUG ations popover and clears badge on click - 1: S2Cases.run("S2-KAT-01")
+2026-12-19 04:04:59.230 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:04:59.265 WARN  c.k.k.core.webui.driver.DriverFactory    - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+2026-12-19 04:04:59.352 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:05:04.835 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = e90ef51c18489389088c3a3f7d0cffe8
+2026-12-19 04:05:04.840 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:05:04.849 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:05:04.860 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:05:04.882 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:05:05.365 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Admin bell badge matches active alerts, popover opens with Notifications and lists a fresh alert with Dismiss; bell click clears badge.
+2026-12-19 04:05:11.604 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-01 Admin bell shows active alert badge, opens Notifications popover and clears badge on click
+2026-12-19 04:05:11.612 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:05:11.613 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-02 Dismiss on a fresh low_balance alert removes the row and stores resolutionAction dismissed
+2026-12-19 04:05:11.669 DEBUG ow and stores resolutionAction dismissed - 1: S2Cases.run("S2-KAT-02")
+2026-12-19 04:05:11.674 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:05:11.682 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:05:13.705 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = c676452e0af1bb5598519ec9f83d2e26
+2026-12-19 04:05:13.709 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:05:13.715 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:05:13.717 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:05:13.719 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:05:13.874 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Dismiss on a fresh low_balance alert removes the popover row and toast and stores resolutionAction dismissed.
+2026-12-19 04:05:19.032 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-02 Dismiss on a fresh low_balance alert removes the row and stores resolutionAction dismissed
+2026-12-19 04:05:19.039 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:05:19.039 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-03 Toast Acknowledge removes the toast and keeps an acknowledged row in the popover without actions
+2026-12-19 04:05:19.087 DEBUG edged row in the popover without actions - 1: S2Cases.run("S2-KAT-03")
+2026-12-19 04:05:19.096 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:05:19.101 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:05:20.753 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 7b48d7275a18bf076d922f17f423373a
+2026-12-19 04:05:20.764 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:05:20.766 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:05:20.770 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:05:20.779 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:05:20.905 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Toast Acknowledge on a fresh low_balance alert removes the toast, keeps an actionless acknowledged row in the popover and marks it acknowledged.
+2026-12-19 04:05:26.662 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-03 Toast Acknowledge removes the toast and keeps an acknowledged row in the popover without actions
+2026-12-19 04:05:26.666 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:05:26.667 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-04 Fresh zero_balance alert shows critical refill message and can be dismissed from the popover
+2026-12-19 04:05:26.726 DEBUG ge and can be dismissed from the popover - 1: S2Cases.run("S2-KAT-04")
+2026-12-19 04:05:26.732 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:05:26.740 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:05:28.607 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = b5fb6003e5574228822c1efbbb662eeb
+2026-12-19 04:05:28.609 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:05:28.610 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:05:28.611 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:05:28.612 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:05:28.713 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Fresh zero_balance alert shows its refill message and toast, and Dismiss resolves it from the popover.
+2026-12-19 04:05:33.550 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-04 Fresh zero_balance alert shows critical refill message and can be dismissed from the popover
+2026-12-19 04:05:33.556 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:05:33.557 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-05 Popover caps at 5 rows and bell badge caps at 9+ when more than 9 alerts are active
+2026-12-19 04:05:33.623 DEBUG at 9+ when more than 9 alerts are active - 1: S2Cases.run("S2-KAT-05")
+2026-12-19 04:05:33.631 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:05:33.639 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:05:35.255 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = bc907b4721127590a26dba8975ee15e4
+2026-12-19 04:05:35.257 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:05:35.258 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:05:35.259 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:05:35.261 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:05:35.364 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Popover caps at 5 rows and bell badge caps at 9+ when more than 9 alerts are active (10 fresh low_balance fixtures).
+2026-12-19 04:05:41.926 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-05 Popover caps at 5 rows and bell badge caps at 9+ when more than 9 alerts are active
+2026-12-19 04:05:41.934 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:05:41.934 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-06 Physio notifications are scoped to clinical alerts and hide fresh balance alerts
+2026-12-19 04:05:42.006 DEBUG cal alerts and hide fresh balance alerts - 1: S2Cases.run("S2-KAT-06")
+2026-12-19 04:05:42.016 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:05:42.029 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:05:43.863 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = aa655d62901224a15fe4d3fa1115db9b
+2026-12-19 04:05:43.864 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:05:43.865 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:05:43.866 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:05:43.868 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:05:44.016 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Physio notifications are scoped to clinical alerts: a fresh low_balance alert stays hidden and rows match the physio API payload.
+2026-12-19 04:05:55.283 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-06 Physio notifications are scoped to clinical alerts and hide fresh balance alerts
+2026-12-19 04:05:55.290 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:05:55.290 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-07 Patient portal has no notification bell or popover
+2026-12-19 04:05:55.352 DEBUG rtal has no notification bell or popover - 1: S2Cases.run("S2-KAT-07")
+2026-12-19 04:05:55.356 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:05:55.368 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:05:57.254 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 0d034e4128d702d23a97823da528e982
+2026-12-19 04:05:57.257 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:05:57.258 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:05:57.259 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:05:57.260 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:05:57.412 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Patient portal shows the balance card and has no notification bell or popover.
+2026-12-19 04:06:03.869 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: button[aria-label="Notifications"]'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-19 04:06:07.083 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: div.w-80'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-19 04:06:07.781 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-07 Patient portal has no notification bell or popover
+2026-12-19 04:06:07.784 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:06:07.784 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-08 Receptionist catches up a newly created alert on page reload (no live socket push room)
+2026-12-19 04:06:07.824 DEBUG n page reload (no live socket push room) - 1: S2Cases.run("S2-KAT-08")
+2026-12-19 04:06:07.828 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:06:07.833 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:06:09.715 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 714664b313d70ec9e4d3de9702ea2d64
+2026-12-19 04:06:09.716 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:06:09.717 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:06:09.723 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:06:09.724 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:06:09.822 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Receptionist catches up an alert created after login only after a page reload (no live room push), then badge/popover/toast reflect it.
+2026-12-19 04:06:20.634 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-08 Receptionist catches up a newly created alert on page reload (no live socket push room)
+2026-12-19 04:06:20.641 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:06:20.641 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-09 Absence alert offers Contacted (not Dismiss) and resolves as contacted from the popover
+2026-12-19 04:06:20.676 DEBUG d resolves as contacted from the popover - 1: S2Cases.run("S2-KAT-09")
+2026-12-19 04:06:20.681 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:06:20.685 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:06:22.623 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = c523a5fa5b280548fc6fe2a2c996cc3b
+2026-12-19 04:06:22.625 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:06:22.629 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:06:22.630 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:06:22.632 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:06:22.785 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Receptionist popover orders two fresh balance alerts newest-first and dismissing the older row leaves the newer alert active with its Dismiss action.
+2026-12-19 04:06:30.914 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-09 Absence alert offers Contacted (not Dismiss) and resolves as contacted from the popover
+2026-12-19 04:06:30.927 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:06:30.927 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S2/S2-KAT-10 Catch-up on login loads only active alerts and excludes an alert resolved via API
+2026-12-19 04:06:31.013 DEBUG s and excludes an alert resolved via API - 1: S2Cases.run("S2-KAT-10")
+2026-12-19 04:06:31.024 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:06:31.030 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:06:33.064 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 05b80ef16cf366b8b124b7a7c4ec3568
+2026-12-19 04:06:33.065 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:06:33.073 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:06:33.075 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:06:33.076 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:06:33.244 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Catch-up on login loads only active alerts: an alert resolved via API before login is excluded from popover and toasts.
+2026-12-19 04:06:37.688 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S2/S2-KAT-10 Catch-up on login loads only active alerts and excludes an alert resolved via API
+2026-12-19 04:06:37.758 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-19 04:06:37.758 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/S2/S2-M1 In-App Alerts Lifecycle
+2026-12-19 04:06:37.758 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

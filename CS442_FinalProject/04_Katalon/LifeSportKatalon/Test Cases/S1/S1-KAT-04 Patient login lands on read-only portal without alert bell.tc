@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S1-KAT-04 - Patient login lands on read-only portal without alert bell</description>
+   <name>S1-KAT-04 Patient login lands on read-only portal without alert bell</name>
+   <tag>CS442</tag>
+   <comment>S1-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>de3bbac4-27ef-5ce5-bc65-430264551ec6</testCaseGuid>
+</TestCaseEntity>

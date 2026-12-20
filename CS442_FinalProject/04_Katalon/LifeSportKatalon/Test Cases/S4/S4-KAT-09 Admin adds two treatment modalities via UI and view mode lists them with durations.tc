@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-09 - Admin adds two treatment modalities via UI and view mode lists them with durations</description>
+   <name>S4-KAT-09 Admin adds two treatment modalities via UI and view mode lists them with durations</name>
+   <tag>CS442</tag>
+   <comment>S4-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>eefcdf16-08ea-519f-9c6c-9ea6d594930f</testCaseGuid>
+</TestCaseEntity>

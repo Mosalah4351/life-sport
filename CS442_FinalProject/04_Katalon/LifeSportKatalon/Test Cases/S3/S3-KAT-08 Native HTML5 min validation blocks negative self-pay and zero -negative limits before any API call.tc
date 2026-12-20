@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S3-KAT-08 - Native HTML5 min validation blocks negative self-pay and zero/negative limits before any API call</description>
+   <name>S3-KAT-08 Native HTML5 min validation blocks negative self-pay and zero -negative limits before any API call</name>
+   <tag>CS442</tag>
+   <comment>S3-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5a4aa9cc-5235-5e91-ab3d-714f6754ba65</testCaseGuid>
+</TestCaseEntity>

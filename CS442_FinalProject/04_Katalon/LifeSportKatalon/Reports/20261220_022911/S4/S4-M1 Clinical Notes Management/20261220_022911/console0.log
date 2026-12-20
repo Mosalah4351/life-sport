@@ -1,0 +1,139 @@
+[0.025s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "groovy.lang.GroovyClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-20 02:29:17.278 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\mosal\AppData\Local\Temp\codo\katalon\Katalon_Studio_Windows_64-11.8.0\configuration\org.eclipse.osgi\174\0\.cp\resources\logback\logback-execution.xml
+2026-12-20 02:29:17.282 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: D:\construction quality project\cs442\submission\04_Katalon\LifeSportKatalon\Include\config\log.properties
+2026-12-20 02:29:18.213 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/S4/S4-M1 Clinical Notes Management
+2026-12-20 02:29:18.388 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Mohamed Salah Mohamed Saied
+2026-12-20 02:29:18.392 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = LifeSportKatalon
+2026-12-20 02:29:18.396 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = mosal - host.docker.internal
+2026-12-20 02:29:18.396 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-20 02:29:18.398 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.11
+2026-12-20 02:29:18.399 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.8.0
+2026-12-20 02:29:18.639 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:29:18.639 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-01 Admin patient profile shows Clinical Notes empty state and Add -Cancel form toggle
+2026-12-20 02:29:19.118 DEBUG  empty state and Add -Cancel form toggle - 1: S4Cases.run("S4-KAT-01")
+2026-12-20 02:29:19.835 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:29:19.869 WARN  c.k.k.core.webui.driver.DriverFactory    - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+2026-12-20 02:29:19.932 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:29:23.029 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 55b68aca4c99ecae66996e40b36d3de3
+2026-12-20 02:29:23.032 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:29:23.034 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:29:23.035 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:29:23.051 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:29:23.384 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Admin opens a fresh patient profile; Clinical Notes empty state and Add/Cancel toggle are verified.
+2026-12-20 02:29:31.034 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.xpath: //h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//div[contains(@class,'space-y-3')]/div'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:29:34.553 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.xpath: //h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[contains(normalize-space(),'Deactivate')]'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:29:39.760 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.xpath: //h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//div[contains(@class,'space-y-3')]/div'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:29:40.643 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-01 Admin patient profile shows Clinical Notes empty state and Add -Cancel form toggle
+2026-12-20 02:29:40.648 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:29:40.648 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-02 Physio adds a default-severity clinical note and it renders with an Information badge
+2026-12-20 02:29:40.690 DEBUG and it renders with an Information badge - 1: S4Cases.run("S4-KAT-02")
+2026-12-20 02:29:40.694 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:29:40.699 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:29:42.527 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 1ddd032e78e9deaa83c37158e2a34a6f
+2026-12-20 02:29:42.528 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:29:42.529 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:29:42.529 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:29:42.530 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:29:42.614 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Physiotherapist adds a clinical note with default severity; Information badge and API persistence are verified.
+2026-12-20 02:29:50.667 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-02 Physio adds a default-severity clinical note and it renders with an Information badge
+2026-12-20 02:29:50.670 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:29:50.671 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-03 Admin adds warning and critical notes and both render with their severity badges
+2026-12-20 02:29:50.707 DEBUG d both render with their severity badges - 1: S4Cases.run("S4-KAT-03")
+2026-12-20 02:29:50.710 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:29:50.718 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:29:52.241 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 9c83fd46274c04fcf92734c24513ab96
+2026-12-20 02:29:52.249 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:29:52.251 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:29:52.253 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:29:52.255 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:29:52.394 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Admin adds warning then critical clinical notes; badges, bodies and API severity sorting are verified.
+2026-12-20 02:30:05.275 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-03 Admin adds warning and critical notes and both render with their severity badges
+2026-12-20 02:30:05.278 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:30:05.278 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-04 Empty clinical note body is blocked silently client-side with no request and no error
+2026-12-20 02:30:05.310 DEBUG client-side with no request and no error - 1: S4Cases.run("S4-KAT-04")
+2026-12-20 02:30:05.313 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:30:05.321 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:30:06.793 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 79681355f7a84ba873be3bf6b8049e64
+2026-12-20 02:30:06.795 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:30:06.797 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:30:06.798 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:30:06.805 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:30:06.901 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Submitting an empty clinical note is blocked silently client-side with the form left open.
+2026-12-20 02:30:13.524 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.xpath: //h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//div[contains(@class,'space-y-3')]/div'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:30:17.298 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.xpath: //h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//*[@role='alert']'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-20 02:30:18.042 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-04 Empty clinical note body is blocked silently client-side with no request and no error
+2026-12-20 02:30:18.046 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:30:18.046 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-05 Quirk - whitespace-only clinical note body is accepted and saved as spaces
+2026-12-20 02:30:18.084 DEBUG ote body is accepted and saved as spaces - 1: S4Cases.run("S4-KAT-05")
+2026-12-20 02:30:18.090 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:30:18.096 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:30:19.496 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 7b17d16c77303928a1dcef656d8d30ab
+2026-12-20 02:30:19.497 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:30:19.498 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:30:19.499 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:30:19.501 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:30:19.593 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Quirk: whitespace-only clinical note body passes the truthy client check and is saved as spaces.
+2026-12-20 02:30:26.588 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-05 Quirk - whitespace-only clinical note body is accepted and saved as spaces
+2026-12-20 02:30:26.591 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:30:26.591 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-06 Quirk - Cancel retains clinical note draft body and severity when the form is reopened
+2026-12-20 02:30:26.631 DEBUG y and severity when the form is reopened - 1: S4Cases.run("S4-KAT-06")
+2026-12-20 02:30:26.635 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:30:26.639 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:30:27.986 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 9d4a15974a566515298ef1db010aeadf
+2026-12-20 02:30:27.987 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:30:27.988 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:30:27.989 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:30:27.990 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:30:28.077 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Quirk: Cancel hides the note form but reopening it retains the draft body and severity.
+2026-12-20 02:30:35.876 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-06 Quirk - Cancel retains clinical note draft body and severity when the form is reopened
+2026-12-20 02:30:35.879 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:30:35.879 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-07 Deactivated clinical notes are hidden in the UI while active notes remain visible
+2026-12-20 02:30:35.910 DEBUG the UI while active notes remain visible - 1: S4Cases.run("S4-KAT-07")
+2026-12-20 02:30:35.912 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:30:35.915 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:30:37.301 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 8f6b1036c1a5505ce64a6266596cca5f
+2026-12-20 02:30:37.302 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:30:37.302 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:30:37.303 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:30:37.304 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:30:37.401 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - A note deactivated via API is hidden from the Clinical Notes card while the active note stays visible.
+2026-12-20 02:30:44.340 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-07 Deactivated clinical notes are hidden in the UI while active notes remain visible
+2026-12-20 02:30:44.344 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:30:44.344 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-08 Receptionist patient profile hides Clinical Notes, Doctor Visit Notes and Treatment Program cards
+2026-12-20 02:30:44.373 DEBUG  Visit Notes and Treatment Program cards - 1: S4Cases.run("S4-KAT-08")
+2026-12-20 02:30:44.376 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:30:44.379 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:30:45.758 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 597544e9fb1aeb416be8434da2cffad6
+2026-12-20 02:30:45.759 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:30:45.761 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:30:45.761 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:30:45.762 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:30:45.853 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Receptionist opens a patient profile and sees no clinical management cards or add buttons.
+2026-12-20 02:30:49.693 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-08 Receptionist patient profile hides Clinical Notes, Doctor Visit Notes and Treatment Program cards
+2026-12-20 02:30:49.700 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:30:49.700 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-09 Admin adds two treatment modalities via UI and view mode lists them with durations
+2026-12-20 02:30:49.733 DEBUG  and view mode lists them with durations - 1: S4Cases.run("S4-KAT-09")
+2026-12-20 02:30:49.736 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:30:49.739 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:30:51.171 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 7ce5b415a85f97822520af9be9ff45bb
+2026-12-20 02:30:51.173 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:30:51.174 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:30:51.175 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:30:51.178 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:30:51.269 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Admin adds MAGN 20 min and TENS 15 min treatment rows in edit mode; view mode and API persist both.
+2026-12-20 02:31:02.372 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-09 Admin adds two treatment modalities via UI and view mode lists them with durations
+2026-12-20 02:31:02.375 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 02:31:02.375 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S4/S4-KAT-10 Invalid treatment modality or zero duration is rejected silently; a valid edit then saves
+2026-12-20 02:31:02.405 DEBUG jected silently; a valid edit then saves - 1: S4Cases.run("S4-KAT-10")
+2026-12-20 02:31:02.408 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 02:31:02.411 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 02:31:03.730 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 7d2d63f19006c894f6a8e14fa594f1ef
+2026-12-20 02:31:03.730 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-20 02:31:03.731 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 02:31:03.732 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 02:31:03.734 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 02:31:03.824 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Invalid modality Infrared and duration 0 each fail with silent PUT 400 while the edit form stays open; corrected duration saves.
+2026-12-20 02:31:15.662 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S4/S4-KAT-10 Invalid treatment modality or zero duration is rejected silently; a valid edit then saves
+2026-12-20 02:31:15.704 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-20 02:31:15.704 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/S4/S4-M1 Clinical Notes Management
+2026-12-20 02:31:15.704 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

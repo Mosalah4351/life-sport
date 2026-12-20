@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="S2-M1 In-App Alerts Lifecycle" time="100.72" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="S2-M1 In-App Alerts Lifecycle" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0" time="100.72" timestamp="2026-12-19T02:04:56.968Z" hostname="mosal - host.docker.internal" id="Test Suites/S2/S2-M1 In-App Alerts Lifecycle" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261219_040445\\S2\\S2-M1 In-App Alerts Lifecycle\\20261219_040445"/>
+         <property name="logFiles" value="D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261219_040445\\S2\\S2-M1 In-App Alerts Lifecycle\\20261219_040445\\console0.log, D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261219_040445\\S2\\S2-M1 In-App Alerts Lifecycle\\20261219_040445\\execution0.log"/>
+         <property name="attachments" value="C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-01.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-02.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-03.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-04.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-05.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-06.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-07.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-08.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-09.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-10.png"/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="mosal - host.docker.internal"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.8.0"/>
+         <property name="browser" value="Chrome 159.0.8154.59"/>
+         <property name="userFullName" value="Mohamed Salah Mohamed Saied"/>
+         <property name="hostAddress" value="192.168.1.11"/>
+         <property name="sessionId" value="05b80ef16cf366b8b124b7a7c4ec3568"/>
+         <property name="projectName" value="LifeSportKatalon"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/S2/S2-KAT-01 Admin bell shows active alert badge, opens Notifications popover and clears badge on click" time="14.102" classname="Test Cases/S2/S2-KAT-01 Admin bell shows active alert badge, opens Notifications popover and clears badge on click" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:04:57 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-01 Admin bell shows active alert badge, opens Notifications popover and clears badge on click: Test Cases/S2/S2-KAT-01 Admin bell shows active alert badge, opens Notifications popover and clears badge on click
+
+19-12-2026T04:04:58 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-01"): Browser is closed
+
+19-12-2026T04:04:59 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:04:59 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:04:59 - [MESSAGE][WARNING] - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+
+19-12-2026T04:04:59 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:05:05 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:05:05 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:05:05 - [MESSAGE][INFO] - Admin bell badge matches active alerts, popover opens with Notifications and lists a fresh alert with Dismiss; bell click clears badge.
+
+19-12-2026T04:05:07 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:05:07 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NjQ1OTA1LCJleHAiOjE3OTc2NzQ3MDV9.oh45CLV_E2c3JCqpb2x_48p7MbEy3QONAW19gJh72nk"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:05:08 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard' successfully
+
+19-12-2026T04:05:08 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:05:08 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:05:09 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:05:09 - [MESSAGE][PASSED] - Execute JavaScript 'return document.querySelector("button[aria-label=Notifications]") ? "true" : "false"' successfully
+
+19-12-2026T04:05:09 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector("button[aria-label=Notifications]"); if(!b) return "__NO_BELL__"; var d=b.querySelector(":scope > div"); return d ? d.textContent.trim() : "";})()' successfully
+
+19-12-2026T04:05:09 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"Notifications\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"Notifications\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+19-12-2026T04:05:10 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:05:10 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=document.querySelector("div.w-80 h3"); return h ? h.innerText.trim() : "";})()' successfully
+
+19-12-2026T04:05:10 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:05:10 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var rows=Array.from(document.querySelectorAll('div.w-80 div.divide-y > div')); var row=rows.find(function(d){return (d.innerText||'').includes("KAT Alert 5462-1");}); if(!row) return 'norow'; var btns=Array.from(row.querySelectorAll('button')).map(function(b){return b.textContent.trim();}); return btns.indexOf("Dismiss") >= 0 ? 'yes' : 'no';})()' successfully
+
+19-12-2026T04:05:10 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var rows=Array.from(document.querySelectorAll('div.w-80 div.divide-y > div')); var row=rows.find(function(d){return (d.innerText||'').includes("KAT Alert 5462-1");}); if(!row) return 'norow'; var btns=Array.from(row.querySelectorAll('button')).map(function(b){return b.textContent.trim();}); return btns.indexOf("Contacted") >= 0 ? 'yes' : 'no';})()' successfully
+
+19-12-2026T04:05:10 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector("button[aria-label=Notifications]"); if(!b) return "__NO_BELL__"; var d=b.querySelector(":scope > div"); return d ? d.textContent.trim() : "";})()' successfully
+
+19-12-2026T04:05:10 - [MESSAGE][PASSED] - Execute JavaScript 'return document.querySelector("button[aria-label=Notifications]") ? "true" : "false"' successfully
+
+19-12-2026T04:05:11 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-01.png]]
+
+19-12-2026T04:05:11 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-02 Dismiss on a fresh low_balance alert removes the row and stores resolutionAction dismissed" time="7.417" classname="Test Cases/S2/S2-KAT-02 Dismiss on a fresh low_balance alert removes the row and stores resolutionAction dismissed" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:05:11 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-02 Dismiss on a fresh low_balance alert removes the row and stores resolutionAction dismissed: Test Cases/S2/S2-KAT-02 Dismiss on a fresh low_balance alert removes the row and stores resolutionAction dismissed
+
+19-12-2026T04:05:11 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-02"): Browser is closed
+
+19-12-2026T04:05:11 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:05:11 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:05:11 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:05:13 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:05:13 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:05:13 - [MESSAGE][INFO] - Dismiss on a fresh low_balance alert removes the popover row and toast and stores resolutionAction dismissed.
+
+19-12-2026T04:05:15 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:05:15 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NjQ1OTA1LCJleHAiOjE3OTc2NzQ3MDV9.oh45CLV_E2c3JCqpb2x_48p7MbEy3QONAW19gJh72nk"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:05:16 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard' successfully
+
+19-12-2026T04:05:16 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:05:16 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:05:17 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:05:17 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"Notifications\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"Notifications\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+19-12-2026T04:05:17 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:05:17 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=document.querySelector("div.w-80 h3"); return h ? h.innerText.trim() : "";})()' successfully
+
+19-12-2026T04:05:17 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var rows=Array.from(document.querySelectorAll('div.w-80 div.divide-y > div')); var row=rows.find(function(d){return (d.innerText||'').includes("KAT Alert Dismiss 13898-2");}); if(!row) return 'norow'; var btns=Array.from(row.querySelectorAll('button')).map(function(b){return b.textContent.trim();}); return btns.indexOf("Dismiss") >= 0 ? 'yes' : 'no';})()' successfully
+
+19-12-2026T04:05:17 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var rows=Array.from(document.querySelectorAll('div.w-80 div.divide-y > div')); var row=rows.find(function(d){return (d.innerText||'').includes("KAT Alert Dismiss 13898-2");}); if(!row) return 'norow'; var btns=Array.from(row.querySelectorAll('button')).map(function(b){return b.textContent.trim();}); return btns.indexOf("Contacted") >= 0 ? 'yes' : 'no';})()' successfully
+
+19-12-2026T04:05:17 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var rows=Array.from(document.querySelectorAll('div.w-80 div.divide-y > div')); var row=rows.find(function(d){return (d.innerText||'').includes("KAT Alert Dismiss 13898-2");}); if(!row) return 'norow'; var btn=Array.from(row.querySelectorAll('button')).find(function(b){return b.textContent.trim()==="Dismiss";}); if(!btn) return 'nobtn'; btn.click(); return 'ok';})()' successfully
+
+19-12-2026T04:05:17 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:05:18 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:05:18 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div[aria-live=assertive] div.pointer-events-auto")).map(function(e){return (e.textContent||"").trim();}))' successfully
+
+19-12-2026T04:05:18 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-02.png]]
+
+19-12-2026T04:05:19 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-03 Toast Acknowledge removes the toast and keeps an acknowledged row in the popover without actions" time="7.624" classname="Test Cases/S2/S2-KAT-03 Toast Acknowledge removes the toast and keeps an acknowledged row in the popover without actions" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:05:19 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-03 Toast Acknowledge removes the toast and keeps an acknowledged row in the popover without actions: Test Cases/S2/S2-KAT-03 Toast Acknowledge removes the toast and keeps an acknowledged row in the popover without actions
+
+19-12-2026T04:05:19 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-03"): Browser is closed
+
+19-12-2026T04:05:19 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:05:19 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:05:19 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:05:20 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:05:20 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:05:20 - [MESSAGE][INFO] - Toast Acknowledge on a fresh low_balance alert removes the toast, keeps an actionless acknowledged row in the popover and marks it acknowledged.
+
+19-12-2026T04:05:22 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:05:22 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NjQ1OTA1LCJleHAiOjE3OTc2NzQ3MDV9.oh45CLV_E2c3JCqpb2x_48p7MbEy3QONAW19gJh72nk"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:05:23 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard' successfully
+
+19-12-2026T04:05:23 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:05:23 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:05:24 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:05:24 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div[aria-live=assertive] div.pointer-events-auto")).map(function(e){return (e.textContent||"").trim();}))' successfully
+
+19-12-2026T04:05:24 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div[aria-live=assertive] div.pointer-events-auto")).map(function(e){return (e.textContent||"").trim();}))' successfully
+
+19-12-2026T04:05:24 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var toasts=Array.from(document.querySelectorAll('div[aria-live=assertive] div.pointer-events-auto')); for(var i=0;i<toasts.length;i++){var t=toasts[i]; if((t.textContent||'').includes("KAT Alert Ack 20951-3")){var btn=Array.from(t.querySelectorAll('button')).find(function(b){return b.textContent.trim()==='Acknowledge';}); if(btn){btn.click(); return 'ok';}}} return 'none';})()' successfully
+
+19-12-2026T04:05:24 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div[aria-live=assertive] div.pointer-events-auto")).map(function(e){return (e.textContent||"").trim();}))' successfully
+
+19-12-2026T04:05:25 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div[aria-live=assertive] div.pointer-events-auto")).map(function(e){return (e.textContent||"").trim();}))' successfully
+
+19-12-2026T04:05:25 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div[aria-live=assertive] div.pointer-events-auto")).map(function(e){return (e.textContent||"").trim();}))' successfully
+
+19-12-2026T04:05:25 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"Notifications\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"Notifications\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+19-12-2026T04:05:25 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:05:25 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=document.querySelector("div.w-80 h3"); return h ? h.innerText.trim() : "";})()' successfully
+
+19-12-2026T04:05:25 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:05:25 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var rows=Array.from(document.querySelectorAll('div.w-80 div.divide-y > div')); var row=rows.find(function(d){return (d.innerText||'').includes("KAT Alert Ack 20951-3");}); if(!row) return 'norow'; var btns=Array.from(row.querySelectorAll('button')).map(function(b){return b.textContent.trim();}); return btns.indexOf("Dismiss") >= 0 ? 'yes' : 'no';})()' successfully
+
+19-12-2026T04:05:25 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var rows=Array.from(document.querySelectorAll('div.w-80 div.divide-y > div')); var row=rows.find(function(d){return (d.innerText||'').includes("KAT Alert Ack 20951-3");}); if(!row) return 'norow'; var btns=Array.from(row.querySelectorAll('button')).map(function(b){return b.textContent.trim();}); return btns.indexOf("Contacted") >= 0 ? 'yes' : 'no';})()' successfully
+
+19-12-2026T04:05:26 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-03.png]]
+
+19-12-2026T04:05:26 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-04 Fresh zero_balance alert shows critical refill message and can be dismissed from the popover" time="6.883" classname="Test Cases/S2/S2-KAT-04 Fresh zero_balance alert shows critical refill message and can be dismissed from the popover" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:05:26 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-04 Fresh zero_balance alert shows critical refill message and can be dismissed from the popover: Test Cases/S2/S2-KAT-04 Fresh zero_balance alert shows critical refill message and can be dismissed from the popover
+
+19-12-2026T04:05:26 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-04"): Browser is closed
+
+19-12-2026T04:05:26 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:05:26 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:05:26 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:05:28 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:05:28 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:05:28 - [MESSAGE][INFO] - Fresh zero_balance alert shows its refill message and toast, and Dismiss resolves it from the popover.
+
+19-12-2026T04:05:30 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:05:30 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NjQ1OTA1LCJleHAiOjE3OTc2NzQ3MDV9.oh45CLV_E2c3JCqpb2x_48p7MbEy3QONAW19gJh72nk"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:05:30 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard' successfully
+
+19-12-2026T04:05:30 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:05:31 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:05:31 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:05:31 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"Notifications\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"Notifications\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+19-12-2026T04:05:32 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:05:32 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=document.querySelector("div.w-80 h3"); return h ? h.innerText.trim() : "";})()' successfully
+
+19-12-2026T04:05:32 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:05:32 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var rows=Array.from(document.querySelectorAll('div.w-80 div.divide-y > div')); var row=rows.find(function(d){return (d.innerText||'').includes("KAT Alert Zero 28739-4");}); if(!row) return 'norow'; var btns=Array.from(row.querySelectorAll('button')).map(function(b){return b.textContent.trim();}); return btns.indexOf("Dismiss") >= 0 ? 'yes' : 'no';})()' successfully
+
+19-12-2026T04:05:32 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div[aria-live=assertive] div.pointer-events-auto")).map(function(e){return (e.textContent||"").trim();}))' successfully
+
+19-12-2026T04:05:32 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var rows=Array.from(document.querySelectorAll('div.w-80 div.divide-y > div')); var row=rows.find(function(d){return (d.innerText||'').includes("KAT Alert Zero 28739-4");}); if(!row) return 'norow'; var btn=Array.from(row.querySelectorAll('button')).find(function(b){return b.textContent.trim()==="Dismiss";}); if(!btn) return 'nobtn'; btn.click(); return 'ok';})()' successfully
+
+19-12-2026T04:05:32 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:05:32 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:05:33 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-04.png]]
+
+19-12-2026T04:05:33 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-05 Popover caps at 5 rows and bell badge caps at 9+ when more than 9 alerts are active" time="8.37" classname="Test Cases/S2/S2-KAT-05 Popover caps at 5 rows and bell badge caps at 9+ when more than 9 alerts are active" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:05:33 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-05 Popover caps at 5 rows and bell badge caps at 9+ when more than 9 alerts are active: Test Cases/S2/S2-KAT-05 Popover caps at 5 rows and bell badge caps at 9+ when more than 9 alerts are active
+
+19-12-2026T04:05:33 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-05"): Browser is closed
+
+19-12-2026T04:05:33 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:05:33 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:05:33 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:05:35 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:05:35 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:05:35 - [MESSAGE][INFO] - Popover caps at 5 rows and bell badge caps at 9+ when more than 9 alerts are active (10 fresh low_balance fixtures).
+
+19-12-2026T04:05:38 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:05:38 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NjQ1OTA1LCJleHAiOjE3OTc2NzQ3MDV9.oh45CLV_E2c3JCqpb2x_48p7MbEy3QONAW19gJh72nk"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:05:39 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard' successfully
+
+19-12-2026T04:05:39 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:05:39 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:05:40 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:05:40 - [MESSAGE][PASSED] - Execute JavaScript 'return document.querySelector("button[aria-label=Notifications]") ? "true" : "false"' successfully
+
+19-12-2026T04:05:40 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector("button[aria-label=Notifications]"); if(!b) return "__NO_BELL__"; var d=b.querySelector(":scope > div"); return d ? d.textContent.trim() : "";})()' successfully
+
+19-12-2026T04:05:40 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"Notifications\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"Notifications\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+19-12-2026T04:05:41 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:05:41 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=document.querySelector("div.w-80 h3"); return h ? h.innerText.trim() : "";})()' successfully
+
+19-12-2026T04:05:41 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:05:41 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-05.png]]
+
+19-12-2026T04:05:41 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-06 Physio notifications are scoped to clinical alerts and hide fresh balance alerts" time="13.349" classname="Test Cases/S2/S2-KAT-06 Physio notifications are scoped to clinical alerts and hide fresh balance alerts" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:05:41 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-06 Physio notifications are scoped to clinical alerts and hide fresh balance alerts: Test Cases/S2/S2-KAT-06 Physio notifications are scoped to clinical alerts and hide fresh balance alerts
+
+19-12-2026T04:05:42 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-06"): Browser is closed
+
+19-12-2026T04:05:42 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:05:42 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:05:42 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:05:43 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:05:44 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:05:44 - [MESSAGE][INFO] - Physio notifications are scoped to clinical alerts: a fresh low_balance alert stays hidden and rows match the physio API payload.
+
+19-12-2026T04:05:52 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:05:52 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNjI4Y2VlMDI5NzMzZGE5YTUiLCJyb2xlIjoicGh5c2lvIiwicGhvbmUiOiIwMTAwMDAwMDAwMiIsImlhdCI6MTc5NzY0NTk0NCwiZXhwIjoxNzk3Njc0NzQ0fQ.2Gxq_3sW4rXxsmRf_sCidB2x7xooVRgRs3cXPbq2QvY"); localStorage.setItem('user', "{\"id\":\"6b25bfc628cee029733da9a5\",\"name\":\"Dr. Omar Khaled\",\"phone\":\"01000000002\",\"role\":\"physio\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:05:52 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/physio' successfully
+
+19-12-2026T04:05:53 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:05:53 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:05:53 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:05:53 - [MESSAGE][PASSED] - Execute JavaScript 'return document.querySelector("button[aria-label=Notifications]") ? "true" : "false"' successfully
+
+19-12-2026T04:05:53 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector("button[aria-label=Notifications]"); if(!b) return "__NO_BELL__"; var d=b.querySelector(":scope > div"); return d ? d.textContent.trim() : "";})()' successfully
+
+19-12-2026T04:05:53 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"Notifications\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"Notifications\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+19-12-2026T04:05:54 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:05:54 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=document.querySelector("div.w-80 h3"); return h ? h.innerText.trim() : "";})()' successfully
+
+19-12-2026T04:05:54 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:05:54 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-06.png]]
+
+19-12-2026T04:05:55 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-07 Patient portal has no notification bell or popover" time="12.491" classname="Test Cases/S2/S2-KAT-07 Patient portal has no notification bell or popover" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:05:55 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-07 Patient portal has no notification bell or popover: Test Cases/S2/S2-KAT-07 Patient portal has no notification bell or popover
+
+19-12-2026T04:05:55 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-07"): Browser is closed
+
+19-12-2026T04:05:55 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:05:55 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:05:55 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:05:57 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:05:57 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:05:57 - [MESSAGE][INFO] - Patient portal shows the balance card and has no notification bell or popover.
+
+19-12-2026T04:05:58 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:05:59 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNjI4Y2VlMDI5NzMzZGE5YzEiLCJyb2xlIjoicGF0aWVudCIsInBob25lIjoiMDExMTIzNDU2NzgiLCJpYXQiOjE3OTc2NDU5NTcsImV4cCI6MTc5NzY3NDc1N30.u_7Mgk3o96UMahkBhdFhPbMPzUPtrulXGQd2vd16FiM"); localStorage.setItem('user', "{\"id\":\"6b25bfc628cee029733da9c1\",\"name\":\"Ahmed Mohamed Ali\",\"phone\":\"01112345678\",\"role\":\"patient\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:05:59 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/portal' successfully
+
+19-12-2026T04:06:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:06:00 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:06:00 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:06:00 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+19-12-2026T04:06:00 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+19-12-2026T04:06:00 - [MESSAGE][PASSED] - Execute JavaScript 'return document.querySelector("button[aria-label=Notifications]") ? "true" : "false"' successfully
+
+19-12-2026T04:06:03 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: button[aria-label="Notifications"]'. Please recheck the objects properties to make sure the desired element is located. 
+
+19-12-2026T04:06:03 - [MESSAGE][PASSED] - Found web elements by test object 
+
+19-12-2026T04:06:07 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: div.w-80'. Please recheck the objects properties to make sure the desired element is located. 
+
+19-12-2026T04:06:07 - [MESSAGE][PASSED] - Found web elements by test object 
+
+19-12-2026T04:06:07 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-07.png]]
+
+19-12-2026T04:06:07 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-08 Receptionist catches up a newly created alert on page reload (no live socket push room)" time="12.85" classname="Test Cases/S2/S2-KAT-08 Receptionist catches up a newly created alert on page reload (no live socket push room)" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:06:07 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-08 Receptionist catches up a newly created alert on page reload (no live socket push room): Test Cases/S2/S2-KAT-08 Receptionist catches up a newly created alert on page reload (no live socket push room)
+
+19-12-2026T04:06:07 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-08"): Browser is closed
+
+19-12-2026T04:06:07 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:06:07 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:06:07 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:06:09 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:06:09 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:06:09 - [MESSAGE][INFO] - Receptionist catches up an alert created after login only after a page reload (no live room push), then badge/popover/toast reflect it.
+
+19-12-2026T04:06:11 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:06:11 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNjI4Y2VlMDI5NzMzZGE5YWQiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTAwMDAwMDAwMyIsImlhdCI6MTc5NzY0NTk3MCwiZXhwIjoxNzk3Njc0NzcwfQ.IN81ey7Q5jYhnaJE9ipsnkgyQgeS3NFiGMp8AiBsqMs"); localStorage.setItem('user', "{\"id\":\"6b25bfc628cee029733da9ad\",\"name\":\"Nour Hassan\",\"phone\":\"01000000003\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:06:12 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+19-12-2026T04:06:12 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:06:12 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:06:14 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:06:14 - [MESSAGE][PASSED] - Execute JavaScript 'return document.querySelector("button[aria-label=Notifications]") ? "true" : "false"' successfully
+
+19-12-2026T04:06:15 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+19-12-2026T04:06:17 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:06:17 - [MESSAGE][PASSED] - Execute JavaScript 'return document.querySelector("button[aria-label=Notifications]") ? "true" : "false"' successfully
+
+19-12-2026T04:06:17 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector("button[aria-label=Notifications]"); if(!b) return "__NO_BELL__"; var d=b.querySelector(":scope > div"); return d ? d.textContent.trim() : "";})()' successfully
+
+19-12-2026T04:06:17 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"Notifications\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"Notifications\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+19-12-2026T04:06:18 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:06:18 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=document.querySelector("div.w-80 h3"); return h ? h.innerText.trim() : "";})()' successfully
+
+19-12-2026T04:06:18 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:06:18 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div[aria-live=assertive] div.pointer-events-auto")).map(function(e){return (e.textContent||"").trim();}))' successfully
+
+19-12-2026T04:06:19 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-08.png]]
+
+19-12-2026T04:06:20 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-09 Absence alert offers Contacted (not Dismiss) and resolves as contacted from the popover" time="10.273" classname="Test Cases/S2/S2-KAT-09 Absence alert offers Contacted (not Dismiss) and resolves as contacted from the popover" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:06:20 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-09 Absence alert offers Contacted (not Dismiss) and resolves as contacted from the popover: Test Cases/S2/S2-KAT-09 Absence alert offers Contacted (not Dismiss) and resolves as contacted from the popover
+
+19-12-2026T04:06:20 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-09"): Browser is closed
+
+19-12-2026T04:06:20 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:06:20 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:06:20 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:06:22 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:06:22 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:06:22 - [MESSAGE][INFO] - Receptionist popover orders two fresh balance alerts newest-first and dismissing the older row leaves the newer alert active with its Dismiss action.
+
+19-12-2026T04:06:24 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:06:24 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNjI4Y2VlMDI5NzMzZGE5YWQiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTAwMDAwMDAwMyIsImlhdCI6MTc5NzY0NTk3MCwiZXhwIjoxNzk3Njc0NzcwfQ.IN81ey7Q5jYhnaJE9ipsnkgyQgeS3NFiGMp8AiBsqMs"); localStorage.setItem('user', "{\"id\":\"6b25bfc628cee029733da9ad\",\"name\":\"Nour Hassan\",\"phone\":\"01000000003\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:06:25 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+19-12-2026T04:06:25 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:06:25 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:06:26 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:06:27 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"Notifications\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"Notifications\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+19-12-2026T04:06:28 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:06:28 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=document.querySelector("div.w-80 h3"); return h ? h.innerText.trim() : "";})()' successfully
+
+19-12-2026T04:06:28 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:06:28 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:06:28 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:06:28 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var rows=Array.from(document.querySelectorAll('div.w-80 div.divide-y > div')); var row=rows.find(function(d){return (d.innerText||'').includes("KAT Alert Low 82817-17");}); if(!row) return 'norow'; var btns=Array.from(row.querySelectorAll('button')).map(function(b){return b.textContent.trim();}); return btns.indexOf("Dismiss") >= 0 ? 'yes' : 'no';})()' successfully
+
+19-12-2026T04:06:28 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var rows=Array.from(document.querySelectorAll('div.w-80 div.divide-y > div')); var row=rows.find(function(d){return (d.innerText||'').includes("KAT Alert Low 82817-17");}); if(!row) return 'norow'; var btns=Array.from(row.querySelectorAll('button')).map(function(b){return b.textContent.trim();}); return btns.indexOf("Contacted") >= 0 ? 'yes' : 'no';})()' successfully
+
+19-12-2026T04:06:28 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var rows=Array.from(document.querySelectorAll('div.w-80 div.divide-y > div')); var row=rows.find(function(d){return (d.innerText||'').includes("KAT Alert Zero 83154-18");}); if(!row) return 'norow'; var btns=Array.from(row.querySelectorAll('button')).map(function(b){return b.textContent.trim();}); return btns.indexOf("Dismiss") >= 0 ? 'yes' : 'no';})()' successfully
+
+19-12-2026T04:06:28 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var rows=Array.from(document.querySelectorAll('div.w-80 div.divide-y > div')); var row=rows.find(function(d){return (d.innerText||'').includes("KAT Alert Zero 83154-18");}); if(!row) return 'norow'; var btns=Array.from(row.querySelectorAll('button')).map(function(b){return b.textContent.trim();}); return btns.indexOf("Contacted") >= 0 ? 'yes' : 'no';})()' successfully
+
+19-12-2026T04:06:28 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var rows=Array.from(document.querySelectorAll('div.w-80 div.divide-y > div')); var row=rows.find(function(d){return (d.innerText||'').includes("KAT Alert Low 82817-17");}); if(!row) return 'norow'; var btn=Array.from(row.querySelectorAll('button')).find(function(b){return b.textContent.trim()==="Dismiss";}); if(!btn) return 'nobtn'; btn.click(); return 'ok';})()' successfully
+
+19-12-2026T04:06:29 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:06:29 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:06:29 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var rows=Array.from(document.querySelectorAll('div.w-80 div.divide-y > div')); var row=rows.find(function(d){return (d.innerText||'').includes("KAT Alert Zero 83154-18");}); if(!row) return 'norow'; var btns=Array.from(row.querySelectorAll('button')).map(function(b){return b.textContent.trim();}); return btns.indexOf("Dismiss") >= 0 ? 'yes' : 'no';})()' successfully
+
+19-12-2026T04:06:30 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-09.png]]
+
+19-12-2026T04:06:30 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-10 Catch-up on login loads only active alerts and excludes an alert resolved via API" time="6.761" classname="Test Cases/S2/S2-KAT-10 Catch-up on login loads only active alerts and excludes an alert resolved via API" status="PASSED" tag="CS442">
+         <system-out><![CDATA[19-12-2026T04:06:30 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-10 Catch-up on login loads only active alerts and excludes an alert resolved via API: Test Cases/S2/S2-KAT-10 Catch-up on login loads only active alerts and excludes an alert resolved via API
+
+19-12-2026T04:06:31 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-10"): Browser is closed
+
+19-12-2026T04:06:31 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T04:06:31 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+19-12-2026T04:06:31 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T04:06:33 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T04:06:33 - [MESSAGE][PASSED] - Current window maximized
+
+19-12-2026T04:06:33 - [MESSAGE][INFO] - Catch-up on login loads only active alerts: an alert resolved via API before login is excluded from popover and toasts.
+
+19-12-2026T04:06:34 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+19-12-2026T04:06:34 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NjQ1OTA1LCJleHAiOjE3OTc2NzQ3MDV9.oh45CLV_E2c3JCqpb2x_48p7MbEy3QONAW19gJh72nk"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+19-12-2026T04:06:35 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard' successfully
+
+19-12-2026T04:06:35 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+19-12-2026T04:06:35 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+19-12-2026T04:06:36 - [MESSAGE][PASSED] - Object '' is present
+
+19-12-2026T04:06:36 - [MESSAGE][PASSED] - Execute JavaScript 'return document.querySelector("button[aria-label=Notifications]") ? "true" : "false"' successfully
+
+19-12-2026T04:06:36 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var b=document.querySelector("button[aria-label=Notifications]"); if(!b) return "__NO_BELL__"; var d=b.querySelector(":scope > div"); return d ? d.textContent.trim() : "";})()' successfully
+
+19-12-2026T04:06:36 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("button[aria-label=\"Notifications\"]"); if(!el){throw new Error('Element not found: '+"button[aria-label=\"Notifications\"]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+19-12-2026T04:06:36 - [MESSAGE][PASSED] - Object '' is visible
+
+19-12-2026T04:06:36 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=document.querySelector("div.w-80 h3"); return h ? h.innerText.trim() : "";})()' successfully
+
+19-12-2026T04:06:36 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:06:36 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:06:36 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div.w-80 div.divide-y > div")).map(function(e){return (e.innerText||"").trim();}))' successfully
+
+19-12-2026T04:06:36 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div[aria-live=assertive] div.pointer-events-auto")).map(function(e){return (e.textContent||"").trim();}))' successfully
+
+19-12-2026T04:06:36 - [MESSAGE][PASSED] - Execute JavaScript 'return JSON.stringify(Array.from(document.querySelectorAll("div[aria-live=assertive] div.pointer-events-auto")).map(function(e){return (e.textContent||"").trim();}))' successfully
+
+19-12-2026T04:06:37 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-10.png]]
+
+19-12-2026T04:06:37 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[19-12-2026T04:04:56 - [TEST_SUITE][PASSED] - S2-M1 In-App Alerts Lifecycle: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

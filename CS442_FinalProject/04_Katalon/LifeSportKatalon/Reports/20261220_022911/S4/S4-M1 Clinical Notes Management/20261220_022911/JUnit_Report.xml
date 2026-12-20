@@ -1,0 +1,914 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="S4-M1 Clinical Notes Management" time="117.306" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="S4-M1 Clinical Notes Management" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0" time="117.306" timestamp="2026-12-20T00:29:18.356Z" hostname="mosal - host.docker.internal" id="Test Suites/S4/S4-M1 Clinical Notes Management" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_022911\\S4\\S4-M1 Clinical Notes Management\\20261220_022911"/>
+         <property name="logFiles" value="D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_022911\\S4\\S4-M1 Clinical Notes Management\\20261220_022911\\console0.log, D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_022911\\S4\\S4-M1 Clinical Notes Management\\20261220_022911\\execution0.log"/>
+         <property name="attachments" value="C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-01.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-02.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-03.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-04.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-05.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-06.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-07.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-08.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-09.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-10.png"/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="mosal - host.docker.internal"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.8.0"/>
+         <property name="browser" value="Chrome 159.0.8154.59"/>
+         <property name="userFullName" value="Mohamed Salah Mohamed Saied"/>
+         <property name="hostAddress" value="192.168.1.11"/>
+         <property name="sessionId" value="7d2d63f19006c894f6a8e14fa594f1ef"/>
+         <property name="projectName" value="LifeSportKatalon"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/S4/S4-KAT-01 Admin patient profile shows Clinical Notes empty state and Add -Cancel form toggle" time="22.003" classname="Test Cases/S4/S4-KAT-01 Admin patient profile shows Clinical Notes empty state and Add -Cancel form toggle" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:29:18 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-01 Admin patient profile shows Clinical Notes empty state and Add -Cancel form toggle: Test Cases/S4/S4-KAT-01 Admin patient profile shows Clinical Notes empty state and Add -Cancel form toggle
+
+20-12-2026T02:29:19 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-01"): Browser is closed
+
+20-12-2026T02:29:19 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:29:19 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:29:19 - [MESSAGE][WARNING] - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+
+20-12-2026T02:29:19 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:29:23 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:29:23 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:29:23 - [MESSAGE][INFO] - Admin opens a fresh patient profile; Clinical Notes empty state and Add/Cancel toggle are verified.
+
+20-12-2026T02:29:25 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:29:25 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2NTYzLCJleHAiOjE3OTc3NTUzNjN9.DagEItD8Nhht6D7aNWOLTwbsG-KSk_jPV1QE4468TaA"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:29:25 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/6b2721641199f8a8e003bebe' successfully
+
+20-12-2026T02:29:25 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:29:26 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:29:26 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:29:26 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:29:26 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:27 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:27 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:27 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:27 - [MESSAGE][PASSED] - Text of object '' is: 'Clinical Notes'
+
+20-12-2026T02:29:31 - [MESSAGE][INFO] - Unable to find the element located by 'By.xpath: //h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//div[contains(@class,'space-y-3')]/div'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:29:31 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:29:31 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:31 - [MESSAGE][PASSED] - Text of object '' is: 'Clinical Notes
+Add Clinical Note
+No notes for this session'
+
+20-12-2026T02:29:34 - [MESSAGE][INFO] - Unable to find the element located by 'By.xpath: //h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[contains(normalize-space(),'Deactivate')]'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:29:34 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:29:34 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Clinical Note']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Clinical Note']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:29:35 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:35 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:35 - [MESSAGE][PASSED] - Text of object '' is: 'Cancel'
+
+20-12-2026T02:29:35 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:35 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (el.value == null ? '' : String(el.value));})()' successfully
+
+20-12-2026T02:29:36 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:36 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//select",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (el.value == null ? '' : String(el.value));})()' successfully
+
+20-12-2026T02:29:36 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Cancel']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Cancel']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:29:36 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.xpath: //h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form' is not present after '15' second(s)
+
+20-12-2026T02:29:36 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:39 - [MESSAGE][INFO] - Unable to find the element located by 'By.xpath: //h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//div[contains(@class,'space-y-3')]/div'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:29:39 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:29:40 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-01.png]]
+
+20-12-2026T02:29:40 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-02 Physio adds a default-severity clinical note and it renders with an Information badge" time="10.019" classname="Test Cases/S4/S4-KAT-02 Physio adds a default-severity clinical note and it renders with an Information badge" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:29:40 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-02 Physio adds a default-severity clinical note and it renders with an Information badge: Test Cases/S4/S4-KAT-02 Physio adds a default-severity clinical note and it renders with an Information badge
+
+20-12-2026T02:29:40 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-02"): Browser is closed
+
+20-12-2026T02:29:40 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:29:40 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:29:40 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:29:42 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:29:42 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:29:42 - [MESSAGE][INFO] - Physiotherapist adds a clinical note with default severity; Information badge and API persistence are verified.
+
+20-12-2026T02:29:43 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:29:43 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNjI4Y2VlMDI5NzMzZGE5YTUiLCJyb2xlIjoicGh5c2lvIiwicGhvbmUiOiIwMTAwMDAwMDAwMiIsImlhdCI6MTc5NzcyNjU4MiwiZXhwIjoxNzk3NzU1MzgyfQ.rrCNFoW594eTnywY8wpcjy5H31pK8AIob1evfXI_O3w"); localStorage.setItem('user', "{\"id\":\"6b25bfc628cee029733da9a5\",\"name\":\"Dr. Omar Khaled\",\"phone\":\"01000000002\",\"role\":\"physio\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:29:44 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/6b2721761199f8a8e003bed1' successfully
+
+20-12-2026T02:29:44 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:29:44 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:29:44 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:29:45 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:29:45 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:45 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:45 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:45 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Clinical Note']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Clinical Note']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:29:46 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:46 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:46 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//select",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (el.value == null ? '' : String(el.value));})()' successfully
+
+20-12-2026T02:29:46 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:46 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:29:47 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:29:47 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:29:47 - [MESSAGE][PASSED] - Keys 'Patient reports mild lower back stiffness' sent to object: ''
+
+20-12-2026T02:29:47 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:29:48 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.xpath: //h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form' is not present after '15' second(s)
+
+20-12-2026T02:29:48 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:29:48 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:29:49 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:49 - [MESSAGE][PASSED] - Text of object '' is: 'Information'
+
+20-12-2026T02:29:49 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:49 - [MESSAGE][PASSED] - Text of object '' is: 'Patient reports mild lower back stiffness'
+
+20-12-2026T02:29:50 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-02.png]]
+
+20-12-2026T02:29:50 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-03 Admin adds warning and critical notes and both render with their severity badges" time="14.604" classname="Test Cases/S4/S4-KAT-03 Admin adds warning and critical notes and both render with their severity badges" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:29:50 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-03 Admin adds warning and critical notes and both render with their severity badges: Test Cases/S4/S4-KAT-03 Admin adds warning and critical notes and both render with their severity badges
+
+20-12-2026T02:29:50 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-03"): Browser is closed
+
+20-12-2026T02:29:50 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:29:50 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:29:50 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:29:52 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:29:52 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:29:52 - [MESSAGE][INFO] - Admin adds warning then critical clinical notes; badges, bodies and API severity sorting are verified.
+
+20-12-2026T02:29:53 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:29:53 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2NTYzLCJleHAiOjE3OTc3NTUzNjN9.DagEItD8Nhht6D7aNWOLTwbsG-KSk_jPV1QE4468TaA"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:29:54 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/6b2721801199f8a8e003bef5' successfully
+
+20-12-2026T02:29:54 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:29:54 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:29:54 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:29:54 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:29:54 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:55 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:55 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:55 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Clinical Note']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Clinical Note']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:29:55 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:56 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:56 - [MESSAGE][PASSED] - All options with value 'warning' are selected in object '' 
+
+20-12-2026T02:29:56 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:56 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:29:57 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:29:57 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:29:58 - [MESSAGE][PASSED] - Keys 'Avoid heavy lifting this week' sent to object: ''
+
+20-12-2026T02:29:58 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:29:58 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.xpath: //h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form' is not present after '15' second(s)
+
+20-12-2026T02:29:58 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:29:59 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:29:59 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Clinical Note']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Clinical Note']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:29:59 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:29:59 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:00 - [MESSAGE][PASSED] - All options with value 'critical' are selected in object '' 
+
+20-12-2026T02:30:00 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:00 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:00 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:30:01 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:30:01 - [MESSAGE][PASSED] - Keys 'Stop immediately if dizziness occurs' sent to object: ''
+
+20-12-2026T02:30:01 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:02 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.xpath: //h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form' is not present after '15' second(s)
+
+20-12-2026T02:30:02 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:30:02 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:30:02 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:03 - [MESSAGE][PASSED] - Text of object '' is: 'Warning'
+
+20-12-2026T02:30:03 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:03 - [MESSAGE][PASSED] - Text of object '' is: 'Warning
+12/20/2026
+Avoid heavy lifting this week'
+
+20-12-2026T02:30:03 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:04 - [MESSAGE][PASSED] - Text of object '' is: 'Critical'
+
+20-12-2026T02:30:04 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:04 - [MESSAGE][PASSED] - Text of object '' is: 'Critical
+12/20/2026
+Stop immediately if dizziness occurs'
+
+20-12-2026T02:30:04 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-03.png]]
+
+20-12-2026T02:30:05 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-04 Empty clinical note body is blocked silently client-side with no request and no error" time="12.765" classname="Test Cases/S4/S4-KAT-04 Empty clinical note body is blocked silently client-side with no request and no error" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:30:05 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-04 Empty clinical note body is blocked silently client-side with no request and no error: Test Cases/S4/S4-KAT-04 Empty clinical note body is blocked silently client-side with no request and no error
+
+20-12-2026T02:30:05 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-04"): Browser is closed
+
+20-12-2026T02:30:05 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:30:05 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:30:05 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:30:06 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:30:06 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:30:06 - [MESSAGE][INFO] - Submitting an empty clinical note is blocked silently client-side with the form left open.
+
+20-12-2026T02:30:08 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:30:08 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2NTYzLCJleHAiOjE3OTc3NTUzNjN9.DagEItD8Nhht6D7aNWOLTwbsG-KSk_jPV1QE4468TaA"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:30:08 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/6b27218f1199f8a8e003bf1e' successfully
+
+20-12-2026T02:30:08 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:30:08 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:30:09 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:30:09 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:30:09 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:09 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:09 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:10 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Clinical Note']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Clinical Note']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:10 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:10 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/notes'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:30:10 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:13 - [MESSAGE][INFO] - Unable to find the element located by 'By.xpath: //h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//div[contains(@class,'space-y-3')]/div'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:30:13 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:30:13 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:13 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/notes'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:30:14 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:14 - [MESSAGE][PASSED] - Text of object '' is: 'Clinical Notes
+Cancel
+SEVERITY
+Information
+Warning
+Critical
+NOTES
+Save
+No notes for this session'
+
+20-12-2026T02:30:17 - [MESSAGE][INFO] - Unable to find the element located by 'By.xpath: //h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//*[@role='alert']'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:30:17 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:30:17 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-04.png]]
+
+20-12-2026T02:30:18 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-05 Quirk - whitespace-only clinical note body is accepted and saved as spaces" time="8.542" classname="Test Cases/S4/S4-KAT-05 Quirk - whitespace-only clinical note body is accepted and saved as spaces" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:30:18 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-05 Quirk - whitespace-only clinical note body is accepted and saved as spaces: Test Cases/S4/S4-KAT-05 Quirk - whitespace-only clinical note body is accepted and saved as spaces
+
+20-12-2026T02:30:18 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-05"): Browser is closed
+
+20-12-2026T02:30:18 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:30:18 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:30:18 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:30:19 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:30:19 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:30:19 - [MESSAGE][INFO] - Quirk: whitespace-only clinical note body passes the truthy client check and is saved as spaces.
+
+20-12-2026T02:30:20 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:30:20 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2NTYzLCJleHAiOjE3OTc3NTUzNjN9.DagEItD8Nhht6D7aNWOLTwbsG-KSk_jPV1QE4468TaA"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:30:21 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/6b27219b1199f8a8e003bf33' successfully
+
+20-12-2026T02:30:21 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:30:21 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:30:21 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:30:21 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:30:22 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:22 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:22 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:22 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Clinical Note']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Clinical Note']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:23 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:23 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/notes'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:30:23 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:23 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:23 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:30:23 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:30:24 - [MESSAGE][PASSED] - Keys '   ' sent to object: ''
+
+20-12-2026T02:30:24 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:24 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/notes'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:30:24 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/notes'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:30:24 - [MESSAGE][PASSED] - Execute JavaScript 'var list=performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/notes'));}catch(err){return false;}}); if(!list.length) return 0; var st=list[list.length-1].responseStatus; return (st === undefined || st === null) ? -1 : st;' successfully
+
+20-12-2026T02:30:24 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.xpath: //h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form' is not present after '15' second(s)
+
+20-12-2026T02:30:24 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:30:25 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:30:25 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:25 - [MESSAGE][PASSED] - Text of object '' is: 'Information'
+
+20-12-2026T02:30:26 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-05.png]]
+
+20-12-2026T02:30:26 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-06 Quirk - Cancel retains clinical note draft body and severity when the form is reopened" time="9.285" classname="Test Cases/S4/S4-KAT-06 Quirk - Cancel retains clinical note draft body and severity when the form is reopened" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:30:26 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-06 Quirk - Cancel retains clinical note draft body and severity when the form is reopened: Test Cases/S4/S4-KAT-06 Quirk - Cancel retains clinical note draft body and severity when the form is reopened
+
+20-12-2026T02:30:26 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-06"): Browser is closed
+
+20-12-2026T02:30:26 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:30:26 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:30:26 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:30:28 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:30:28 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:30:28 - [MESSAGE][INFO] - Quirk: Cancel hides the note form but reopening it retains the draft body and severity.
+
+20-12-2026T02:30:29 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:30:29 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2NTYzLCJleHAiOjE3OTc3NTUzNjN9.DagEItD8Nhht6D7aNWOLTwbsG-KSk_jPV1QE4468TaA"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:30:29 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/6b2721a41199f8a8e003bf51' successfully
+
+20-12-2026T02:30:29 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:30:30 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:30:30 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:30:30 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:30:30 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:31 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:31 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:31 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Clinical Note']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Clinical Note']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:31 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:31 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:32 - [MESSAGE][PASSED] - All options with value 'critical' are selected in object '' 
+
+20-12-2026T02:30:32 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:32 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:33 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:30:33 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:30:33 - [MESSAGE][PASSED] - Keys 'Draft that should persist' sent to object: ''
+
+20-12-2026T02:30:33 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Cancel']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Cancel']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:34 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.xpath: //h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form' is not present after '15' second(s)
+
+20-12-2026T02:30:34 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Clinical Note']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Clinical Note']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:34 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:34 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:34 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (el.value == null ? '' : String(el.value));})()' successfully
+
+20-12-2026T02:30:35 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:35 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//select",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (el.value == null ? '' : String(el.value));})()' successfully
+
+20-12-2026T02:30:35 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-06.png]]
+
+20-12-2026T02:30:35 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-07 Deactivated clinical notes are hidden in the UI while active notes remain visible" time="8.461" classname="Test Cases/S4/S4-KAT-07 Deactivated clinical notes are hidden in the UI while active notes remain visible" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:30:35 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-07 Deactivated clinical notes are hidden in the UI while active notes remain visible: Test Cases/S4/S4-KAT-07 Deactivated clinical notes are hidden in the UI while active notes remain visible
+
+20-12-2026T02:30:35 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-07"): Browser is closed
+
+20-12-2026T02:30:35 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:30:35 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:30:35 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:30:37 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:30:37 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:30:37 - [MESSAGE][INFO] - A note deactivated via API is hidden from the Clinical Notes card while the active note stays visible.
+
+20-12-2026T02:30:38 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:30:38 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2NTYzLCJleHAiOjE3OTc3NTUzNjN9.DagEItD8Nhht6D7aNWOLTwbsG-KSk_jPV1QE4468TaA"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:30:39 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/6b2721ad1199f8a8e003bf66' successfully
+
+20-12-2026T02:30:39 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:30:39 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:30:39 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:30:39 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:30:40 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:40 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:40 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:40 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:30:40 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:30:41 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:41 - [MESSAGE][PASSED] - Text of object '' is: 'Warning
+12/20/2026
+Active warning note stays visible'
+
+20-12-2026T02:30:41 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:41 - [MESSAGE][PASSED] - Text of object '' is: 'Warning'
+
+20-12-2026T02:30:42 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-07.png]]
+
+20-12-2026T02:30:44 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-08 Receptionist patient profile hides Clinical Notes, Doctor Visit Notes and Treatment Program cards" time="5.349" classname="Test Cases/S4/S4-KAT-08 Receptionist patient profile hides Clinical Notes, Doctor Visit Notes and Treatment Program cards" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:30:44 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-08 Receptionist patient profile hides Clinical Notes, Doctor Visit Notes and Treatment Program cards: Test Cases/S4/S4-KAT-08 Receptionist patient profile hides Clinical Notes, Doctor Visit Notes and Treatment Program cards
+
+20-12-2026T02:30:44 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-08"): Browser is closed
+
+20-12-2026T02:30:44 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:30:44 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:30:44 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:30:45 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:30:45 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:30:45 - [MESSAGE][INFO] - Receptionist opens a patient profile and sees no clinical management cards or add buttons.
+
+20-12-2026T02:30:47 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:30:47 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNjI4Y2VlMDI5NzMzZGE5YWQiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTAwMDAwMDAwMyIsImlhdCI6MTc5NzcyNjY0NiwiZXhwIjoxNzk3NzU1NDQ2fQ.sP5ENZkbjTThAchXj4Oe0Ob1oYHUxoUky4Tovf7v4xo"); localStorage.setItem('user', "{\"id\":\"6b25bfc628cee029733da9ad\",\"name\":\"Nour Hassan\",\"phone\":\"01000000003\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:30:47 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/6b2721b51199f8a8e003bf8f' successfully
+
+20-12-2026T02:30:47 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:30:47 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:30:48 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:30:48 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:30:48 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:48 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:30:48 - [MESSAGE][PASSED] - Text of object '' is: 'KAT S4 Receptionist View 45855-8'
+
+20-12-2026T02:30:48 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.evaluate("//h2[normalize-space()='Clinical Notes']/ancestor::div[contains(@class,'bg-white')][1]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue' successfully
+
+20-12-2026T02:30:48 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.evaluate("//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue' successfully
+
+20-12-2026T02:30:48 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.evaluate("//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue' successfully
+
+20-12-2026T02:30:48 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.evaluate("//button[normalize-space()='Add Clinical Note']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue' successfully
+
+20-12-2026T02:30:48 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.evaluate("//button[normalize-space()='Add Doctor Visit']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue' successfully
+
+20-12-2026T02:30:49 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-08.png]]
+
+20-12-2026T02:30:49 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-09 Admin adds two treatment modalities via UI and view mode lists them with durations" time="12.672" classname="Test Cases/S4/S4-KAT-09 Admin adds two treatment modalities via UI and view mode lists them with durations" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:30:49 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-09 Admin adds two treatment modalities via UI and view mode lists them with durations: Test Cases/S4/S4-KAT-09 Admin adds two treatment modalities via UI and view mode lists them with durations
+
+20-12-2026T02:30:49 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-09"): Browser is closed
+
+20-12-2026T02:30:49 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:30:49 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:30:49 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:30:51 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:30:51 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:30:51 - [MESSAGE][INFO] - Admin adds MAGN 20 min and TENS 15 min treatment rows in edit mode; view mode and API persist both.
+
+20-12-2026T02:30:52 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:30:52 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2NTYzLCJleHAiOjE3OTc3NTUzNjN9.DagEItD8Nhht6D7aNWOLTwbsG-KSk_jPV1QE4468TaA"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:30:52 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/6b2721bb1199f8a8e003bfaa' successfully
+
+20-12-2026T02:30:53 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:30:53 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:30:53 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:30:53 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:30:53 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:54 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:54 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:54 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:54 - [MESSAGE][PASSED] - Text of object '' is: 'Treatment Program
+Edit
+Modality Duration (min)
+No active treatment program'
+
+20-12-2026T02:30:54 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Edit']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Edit']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:55 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:55 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='+ Add Modality']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='+ Add Modality']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:55 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:56 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:56 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='text'])[1]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='text'])[1]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:56 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:30:56 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:30:56 - [MESSAGE][PASSED] - Keys 'MAGN' sent to object: ''
+
+20-12-2026T02:30:57 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:57 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='number'])[1]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='number'])[1]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:57 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:30:57 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:30:57 - [MESSAGE][PASSED] - Keys '20' sent to object: ''
+
+20-12-2026T02:30:57 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='+ Add Modality']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='+ Add Modality']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:58 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:58 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:58 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='text'])[2]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='text'])[2]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:58 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:30:59 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:30:59 - [MESSAGE][PASSED] - Keys 'TENS' sent to object: ''
+
+20-12-2026T02:30:59 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:30:59 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='number'])[2]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (el.value == null ? '' : String(el.value));})()' successfully
+
+20-12-2026T02:30:59 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/treatment'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:30:59 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Save']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Save']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:30:59 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/treatment'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:31:00 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/treatment'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:31:00 - [MESSAGE][PASSED] - Execute JavaScript 'var list=performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/treatment'));}catch(err){return false;}}); if(!list.length) return 0; var st=list[list.length-1].responseStatus; return (st === undefined || st === null) ? -1 : st;' successfully
+
+20-12-2026T02:31:00 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:31:00 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.xpath: //h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='+ Add Modality']' is not present after '15' second(s)
+
+20-12-2026T02:31:00 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:31:00 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:31:01 - [MESSAGE][PASSED] - Text of object '' is: 'MAGN 20 min'
+
+20-12-2026T02:31:01 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:31:01 - [MESSAGE][PASSED] - Text of object '' is: 'TENS 15 min'
+
+20-12-2026T02:31:02 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-09.png]]
+
+20-12-2026T02:31:02 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-10 Invalid treatment modality or zero duration is rejected silently; a valid edit then saves" time="13.287" classname="Test Cases/S4/S4-KAT-10 Invalid treatment modality or zero duration is rejected silently; a valid edit then saves" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:31:02 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-10 Invalid treatment modality or zero duration is rejected silently; a valid edit then saves: Test Cases/S4/S4-KAT-10 Invalid treatment modality or zero duration is rejected silently; a valid edit then saves
+
+20-12-2026T02:31:02 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-10"): Browser is closed
+
+20-12-2026T02:31:02 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:31:02 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:31:02 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:31:03 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:31:03 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:31:03 - [MESSAGE][INFO] - Invalid modality Infrared and duration 0 each fail with silent PUT 400 while the edit form stays open; corrected duration saves.
+
+20-12-2026T02:31:04 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:31:04 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2NTYzLCJleHAiOjE3OTc3NTUzNjN9.DagEItD8Nhht6D7aNWOLTwbsG-KSk_jPV1QE4468TaA"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:31:05 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/6b2721c71199f8a8e003bfcc' successfully
+
+20-12-2026T02:31:05 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:31:05 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:31:06 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:31:06 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:31:06 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:31:06 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:31:06 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:31:07 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:31:07 - [MESSAGE][PASSED] - Text of object '' is: 'Treatment Program
+Edit
+Modality Duration (min)
+MAGN 20 min'
+
+20-12-2026T02:31:07 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Edit']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Edit']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:31:07 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:31:08 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:31:08 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='text'])[1]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (el.value == null ? '' : String(el.value));})()' successfully
+
+20-12-2026T02:31:08 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:31:08 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='text'])[1]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='text'])[1]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:31:08 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:31:08 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:31:09 - [MESSAGE][PASSED] - Keys 'Infrared' sent to object: ''
+
+20-12-2026T02:31:09 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/treatment'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:31:09 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Save']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Save']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:31:09 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/treatment'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:31:09 - [MESSAGE][PASSED] - Execute JavaScript 'var list=performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/treatment'));}catch(err){return false;}}); if(!list.length) return 0; var st=list[list.length-1].responseStatus; return (st === undefined || st === null) ? -1 : st;' successfully
+
+20-12-2026T02:31:09 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Save']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (!el.disabled);})()' successfully
+
+20-12-2026T02:31:09 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:31:09 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='text'])[1]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (el.value == null ? '' : String(el.value));})()' successfully
+
+20-12-2026T02:31:10 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:31:10 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='text'])[1]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='text'])[1]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:31:10 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:31:10 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:31:10 - [MESSAGE][PASSED] - Keys 'TENS' sent to object: ''
+
+20-12-2026T02:31:11 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:31:11 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='number'])[1]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='number'])[1]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:31:11 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:31:11 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:31:11 - [MESSAGE][PASSED] - Keys '0' sent to object: ''
+
+20-12-2026T02:31:11 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/treatment'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:31:11 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Save']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Save']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:31:11 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/treatment'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:31:12 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/treatment'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:31:12 - [MESSAGE][PASSED] - Execute JavaScript 'var list=performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/treatment'));}catch(err){return false;}}); if(!list.length) return 0; var st=list[list.length-1].responseStatus; return (st === undefined || st === null) ? -1 : st;' successfully
+
+20-12-2026T02:31:12 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Save']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (!el.disabled);})()' successfully
+
+20-12-2026T02:31:12 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:31:12 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='text'])[1]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (el.value == null ? '' : String(el.value));})()' successfully
+
+20-12-2026T02:31:12 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:31:12 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='number'])[1]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"(//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//input[@type='number'])[1]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:31:12 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:31:13 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:31:13 - [MESSAGE][PASSED] - Keys '15' sent to object: ''
+
+20-12-2026T02:31:13 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/treatment'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:31:13 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Save']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Save']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:31:13 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/treatment'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:31:13 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/treatment'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:31:13 - [MESSAGE][PASSED] - Execute JavaScript 'var list=performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/treatment'));}catch(err){return false;}}); if(!list.length) return 0; var st=list[list.length-1].responseStatus; return (st === undefined || st === null) ? -1 : st;' successfully
+
+20-12-2026T02:31:14 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:31:14 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.xpath: //h2[normalize-space()='Treatment Program']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='+ Add Modality']' is not present after '15' second(s)
+
+20-12-2026T02:31:14 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:31:14 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:31:14 - [MESSAGE][PASSED] - Text of object '' is: 'TENS 15 min'
+
+20-12-2026T02:31:15 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-10.png]]
+
+20-12-2026T02:31:15 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[20-12-2026T02:29:18 - [TEST_SUITE][PASSED] - S4-M1 Clinical Notes Management: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

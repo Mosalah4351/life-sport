@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-02 - Dismiss on a fresh low_balance alert removes the row and stores resolutionAction dismissed</description>
+   <name>S2-KAT-02 Dismiss on a fresh low_balance alert removes the row and stores resolutionAction dismissed</name>
+   <tag>CS442</tag>
+   <comment>S2-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>76cbee5f-9500-50db-b703-a71ad53ee5b7</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,814 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="S2-M2 Manual Check-In, Limits &amp; Overrides" time="159.251" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="S2-M2 Manual Check-In, Limits &amp; Overrides" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0" time="159.251" timestamp="2026-12-20T00:22:12.237Z" hostname="mosal - host.docker.internal" id="Test Suites/S2/S2-M2 Manual Check-In, Limits &amp; Overrides" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_022203\\S2\\S2-M2 Manual Check-In, Limits &amp; Overrides\\20261220_022203"/>
+         <property name="logFiles" value="D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_022203\\S2\\S2-M2 Manual Check-In, Limits &amp; Overrides\\20261220_022203\\console0.log, D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_022203\\S2\\S2-M2 Manual Check-In, Limits &amp; Overrides\\20261220_022203\\execution0.log"/>
+         <property name="attachments" value="C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-11.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-12.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-13.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-14.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-15.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-16.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-17.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-18.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-19.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-20.png"/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="mosal - host.docker.internal"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.8.0"/>
+         <property name="browser" value="Chrome 159.0.8154.59"/>
+         <property name="userFullName" value="Mohamed Salah Mohamed Saied"/>
+         <property name="hostAddress" value="192.168.1.11"/>
+         <property name="sessionId" value="178900d766b6e938fae2057b454a0a64"/>
+         <property name="projectName" value="LifeSportKatalon"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/S2/S2-KAT-11 Manual search selects a fresh patient, checks in with confirmation card and decrements 3→2" time="17.185" classname="Test Cases/S2/S2-KAT-11 Manual search selects a fresh patient, checks in with confirmation card and decrements 3→2" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:22:12 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-11 Manual search selects a fresh patient, checks in with confirmation card and decrements 3→2: Test Cases/S2/S2-KAT-11 Manual search selects a fresh patient, checks in with confirmation card and decrements 3→2
+
+20-12-2026T02:22:13 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-11"): Browser is closed
+
+20-12-2026T02:22:14 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:22:14 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:22:14 - [MESSAGE][WARNING] - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+
+20-12-2026T02:22:14 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:22:17 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:22:18 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:22:18 - [MESSAGE][INFO] - Receptionist manual search checks in a fresh patient, confirmation card shows balance 2, and profile records manual method, price 275 and balance 2.
+
+20-12-2026T02:22:20 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:22:20 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNjI4Y2VlMDI5NzMzZGE5YWQiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTAwMDAwMDAwMyIsImlhdCI6MTc5NzcyNjEzOSwiZXhwIjoxNzk3NzU0OTM5fQ.ISQcgEnTPqff3S5HjAzGP8iYIOO-4P0VHBDMR_F3aKw"); localStorage.setItem('user', "{\"id\":\"6b25bfc628cee029733da9ad\",\"name\":\"Nour Hassan\",\"phone\":\"01000000003\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:22:20 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:22:21 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:22:21 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:22:22 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:22:23 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:22:24 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:22:24 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:22:25 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:22:25 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('input not found: '+"#search-patient");} var proto=el.tagName==='TEXTAREA'?window.HTMLTextAreaElement.prototype:window.HTMLInputElement.prototype; var setter=Object.getOwnPropertyDescriptor(proto,'value').set; setter.call(el, ''); el.dispatchEvent(new Event('input',{bubbles:true})); setter.call(el, "01538766001"); el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true})); return true;})()' successfully
+
+20-12-2026T02:22:25 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI 38165-1')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:22:25 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI 38165-1')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:22:25 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI 38165-1')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI 38165-1')]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:22:26 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:22:26 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:22:27 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:22:27 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=Array.from(document.querySelectorAll('h3')).find(function(e){return e.textContent.trim()==="KAT CI 38165-1";}); if(!h) return ''; var card=h.closest('div.fixed') || h.parentElement; return card ? (card.innerText || '').trim() : '';})()' successfully
+
+20-12-2026T02:22:27 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Next Check-in']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Next Check-in']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:22:27 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//h3[normalize-space()='KAT CI 38165-1']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:22:27 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:22:28 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-11.png]]
+
+20-12-2026T02:22:29 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-12 Zero balance patient is blocked with Insufficient balance dialog and unknown search shows no results" time="15.018" classname="Test Cases/S2/S2-KAT-12 Zero balance patient is blocked with Insufficient balance dialog and unknown search shows no results" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:22:29 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-12 Zero balance patient is blocked with Insufficient balance dialog and unknown search shows no results: Test Cases/S2/S2-KAT-12 Zero balance patient is blocked with Insufficient balance dialog and unknown search shows no results
+
+20-12-2026T02:22:29 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-12"): Browser is closed
+
+20-12-2026T02:22:29 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:22:29 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:22:29 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:22:31 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:22:31 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:22:31 - [MESSAGE][INFO] - Unknown manual search query shows no-results text; a zero-balance patient is blocked with Check-in Blocked / Insufficient balance and no attendance is created.
+
+20-12-2026T02:22:33 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:22:33 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNjI4Y2VlMDI5NzMzZGE5YWQiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTAwMDAwMDAwMyIsImlhdCI6MTc5NzcyNjEzOSwiZXhwIjoxNzk3NzU0OTM5fQ.ISQcgEnTPqff3S5HjAzGP8iYIOO-4P0VHBDMR_F3aKw"); localStorage.setItem('user', "{\"id\":\"6b25bfc628cee029733da9ad\",\"name\":\"Nour Hassan\",\"phone\":\"01000000003\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:22:34 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:22:34 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:22:34 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:22:35 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:22:36 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:22:37 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:22:37 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:22:37 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:22:37 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('input not found: '+"#search-patient");} var proto=el.tagName==='TEXTAREA'?window.HTMLTextAreaElement.prototype:window.HTMLInputElement.prototype; var setter=Object.getOwnPropertyDescriptor(proto,'value').set; setter.call(el, ''); el.dispatchEvent(new Event('input',{bubbles:true})); setter.call(el, "zzz-no-patient-x 57888-3"); el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true})); return true;})()' successfully
+
+20-12-2026T02:22:38 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:22:38 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('input not found: '+"#search-patient");} var proto=el.tagName==='TEXTAREA'?window.HTMLTextAreaElement.prototype:window.HTMLInputElement.prototype; var setter=Object.getOwnPropertyDescriptor(proto,'value').set; setter.call(el, ''); el.dispatchEvent(new Event('input',{bubbles:true})); setter.call(el, "01551835002"); el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true})); return true;})()' successfully
+
+20-12-2026T02:22:38 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Zero 51834-2')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:22:38 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Zero 51834-2')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:22:38 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Zero 51834-2')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Zero 51834-2')]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:22:39 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:22:39 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var d=document.querySelector("dialog[open]"); return d ? (d.innerText || "").trim() : "";})()' successfully
+
+20-12-2026T02:22:39 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var d=document.querySelector("dialog[open]"); return d ? (d.innerText || "").trim() : "";})()' successfully
+
+20-12-2026T02:22:39 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Close']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//dialog[@open]//button[normalize-space()='Close']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:22:40 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: dialog[open]' is not present after '15' second(s)
+
+20-12-2026T02:22:43 - [MESSAGE][INFO] - Unable to find the element located by 'By.xpath: //h3[normalize-space()='KAT CI Zero 51834-2']'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:22:43 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:22:43 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-12.png]]
+
+20-12-2026T02:22:44 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-13 Tab toggle exposes QR patient ID input and QR check-in records method qr" time="17.131" classname="Test Cases/S2/S2-KAT-13 Tab toggle exposes QR patient ID input and QR check-in records method qr" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:22:44 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-13 Tab toggle exposes QR patient ID input and QR check-in records method qr: Test Cases/S2/S2-KAT-13 Tab toggle exposes QR patient ID input and QR check-in records method qr
+
+20-12-2026T02:22:44 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-13"): Browser is closed
+
+20-12-2026T02:22:44 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:22:44 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:22:44 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:22:46 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:22:46 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:22:46 - [MESSAGE][INFO] - Tabs toggle between QR Scanner and Manual Search; entering a patient ID in the QR tab records a qr check-in with self-pay price 240.
+
+20-12-2026T02:22:48 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:22:48 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNjI4Y2VlMDI5NzMzZGE5YWQiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTAwMDAwMDAwMyIsImlhdCI6MTc5NzcyNjEzOSwiZXhwIjoxNzk3NzU0OTM5fQ.ISQcgEnTPqff3S5HjAzGP8iYIOO-4P0VHBDMR_F3aKw"); localStorage.setItem('user', "{\"id\":\"6b25bfc628cee029733da9ad\",\"name\":\"Nour Hassan\",\"phone\":\"01000000003\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:22:48 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:22:48 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:22:48 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:22:49 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:22:50 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:22:51 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:22:52 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:22:52 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:22:53 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:22:53 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:22:57 - [MESSAGE][INFO] - Unable to find the element located by 'By.xpath: //input[@placeholder='Patient ID (e.g. PT-2024-0841)']'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:22:57 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:22:57 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='QR Scanner']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='QR Scanner']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:22:58 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:22:58 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("input[placeholder=\"Patient ID (e.g. PT-2024-0841)\"]"); if(!el){throw new Error('input not found: '+"input[placeholder=\"Patient ID (e.g. PT-2024-0841)\"]");} var proto=el.tagName==='TEXTAREA'?window.HTMLTextAreaElement.prototype:window.HTMLInputElement.prototype; var setter=Object.getOwnPropertyDescriptor(proto,'value').set; setter.call(el, ''); el.dispatchEvent(new Event('input',{bubbles:true})); setter.call(el, "6b271fd6bc545f5944163b26"); el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true})); return true;})()' successfully
+
+20-12-2026T02:22:58 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//button[normalize-space()='Check In Patient']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue; if(!el) return 'missing'; return el.disabled ? 'true' : 'false';})()' successfully
+
+20-12-2026T02:22:58 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Check In Patient']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Check In Patient']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:22:59 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:22:59 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:22:59 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:22:59 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=Array.from(document.querySelectorAll('h3')).find(function(e){return e.textContent.trim()==="KAT CI QR 66733-4";}); if(!h) return ''; var card=h.closest('div.fixed') || h.parentElement; return card ? (card.innerText || '').trim() : '';})()' successfully
+
+20-12-2026T02:23:00 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Next Check-in']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Next Check-in']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//h3[normalize-space()='KAT CI QR 66733-4']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:23:01 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-13.png]]
+
+20-12-2026T02:23:01 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-14 On-hold warning requires a reason - Cancel leaves balance intact, Confirm override succeeds and audits" time="19.678" classname="Test Cases/S2/S2-KAT-14 On-hold warning requires a reason - Cancel leaves balance intact, Confirm override succeeds and audits" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:23:01 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-14 On-hold warning requires a reason - Cancel leaves balance intact, Confirm override succeeds and audits: Test Cases/S2/S2-KAT-14 On-hold warning requires a reason - Cancel leaves balance intact, Confirm override succeeds and audits
+
+20-12-2026T02:23:01 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-14"): Browser is closed
+
+20-12-2026T02:23:01 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:23:01 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:23:01 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:23:03 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:23:03 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:23:03 - [MESSAGE][INFO] - On-hold warning dialog requires a reason: Cancel leaves balance intact; re-selecting and confirming with a reason succeeds and audits with on_hold condition.
+
+20-12-2026T02:23:05 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:23:05 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNjI4Y2VlMDI5NzMzZGE5YWQiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTAwMDAwMDAwMyIsImlhdCI6MTc5NzcyNjEzOSwiZXhwIjoxNzk3NzU0OTM5fQ.ISQcgEnTPqff3S5HjAzGP8iYIOO-4P0VHBDMR_F3aKw"); localStorage.setItem('user', "{\"id\":\"6b25bfc628cee029733da9ad\",\"name\":\"Nour Hassan\",\"phone\":\"01000000003\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:23:06 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:23:06 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:23:06 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:23:07 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:23:09 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:10 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:10 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:11 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:11 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('input not found: '+"#search-patient");} var proto=el.tagName==='TEXTAREA'?window.HTMLTextAreaElement.prototype:window.HTMLInputElement.prototype; var setter=Object.getOwnPropertyDescriptor(proto,'value').set; setter.call(el, ''); el.dispatchEvent(new Event('input',{bubbles:true})); setter.call(el, "01583979004"); el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true})); return true;})()' successfully
+
+20-12-2026T02:23:11 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Hold 83977-5')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:23:11 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Hold 83977-5')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:23:12 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Hold 83977-5')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Hold 83977-5')]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:12 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:13 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var d=document.querySelector("dialog[open]"); return d ? (d.innerText || "").trim() : "";})()' successfully
+
+20-12-2026T02:23:13 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var d=document.querySelector("dialog[open]"); return d ? (d.innerText || "").trim() : "";})()' successfully
+
+20-12-2026T02:23:13 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Confirm Check-in']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue; if(!el) return 'missing'; return el.disabled ? 'true' : 'false';})()' successfully
+
+20-12-2026T02:23:13 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Cancel']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//dialog[@open]//button[normalize-space()='Cancel']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:14 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: dialog[open]' is not present after '15' second(s)
+
+20-12-2026T02:23:14 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:23:15 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:15 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:16 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:16 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('input not found: '+"#search-patient");} var proto=el.tagName==='TEXTAREA'?window.HTMLTextAreaElement.prototype:window.HTMLInputElement.prototype; var setter=Object.getOwnPropertyDescriptor(proto,'value').set; setter.call(el, ''); el.dispatchEvent(new Event('input',{bubbles:true})); setter.call(el, "01583979004"); el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true})); return true;})()' successfully
+
+20-12-2026T02:23:16 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Hold 83977-5')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:23:16 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Hold 83977-5')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:23:17 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Hold 83977-5')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Hold 83977-5')]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:17 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:17 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var d=document.querySelector("dialog[open]"); return d ? (d.innerText || "").trim() : "";})()' successfully
+
+20-12-2026T02:23:17 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var d=document.querySelector("dialog[open]"); return d ? (d.innerText || "").trim() : "";})()' successfully
+
+20-12-2026T02:23:18 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Confirm Check-in']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue; if(!el) return 'missing'; return el.disabled ? 'true' : 'false';})()' successfully
+
+20-12-2026T02:23:18 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("dialog[open] textarea"); if(!el){throw new Error('input not found: '+"dialog[open] textarea");} var proto=el.tagName==='TEXTAREA'?window.HTMLTextAreaElement.prototype:window.HTMLInputElement.prototype; var setter=Object.getOwnPropertyDescriptor(proto,'value').set; setter.call(el, ''); el.dispatchEvent(new Event('input',{bubbles:true})); setter.call(el, "S2 KAT-14 on-hold override r 98043-6"); el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true})); return true;})()' successfully
+
+20-12-2026T02:23:18 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Confirm Check-in']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue; if(!el) return 'missing'; return el.disabled ? 'true' : 'false';})()' successfully
+
+20-12-2026T02:23:18 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Confirm Check-in']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//dialog[@open]//button[normalize-space()='Confirm Check-in']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:19 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:19 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:23:19 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:19 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=Array.from(document.querySelectorAll('h3')).find(function(e){return e.textContent.trim()==="KAT CI Hold 83977-5";}); if(!h) return ''; var card=h.closest('div.fixed') || h.parentElement; return card ? (card.innerText || '').trim() : '';})()' successfully
+
+20-12-2026T02:23:19 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Next Check-in']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Next Check-in']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:20 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//h3[normalize-space()='KAT CI Hold 83977-5']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:23:20 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-14.png]]
+
+20-12-2026T02:23:21 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-15 Daily, weekly and monthly limit warnings all render and override audit records all conditions" time="13.652" classname="Test Cases/S2/S2-KAT-15 Daily, weekly and monthly limit warnings all render and override audit records all conditions" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:23:21 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-15 Daily, weekly and monthly limit warnings all render and override audit records all conditions: Test Cases/S2/S2-KAT-15 Daily, weekly and monthly limit warnings all render and override audit records all conditions
+
+20-12-2026T02:23:21 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-15"): Browser is closed
+
+20-12-2026T02:23:21 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:23:21 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:23:21 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:23:23 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:23:23 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:23:23 - [MESSAGE][INFO] - After a seeded attendance and the 5s guard, daily/weekly/monthly limit warnings all render; override succeeds and audit records all three conditions.
+
+20-12-2026T02:23:24 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:23:24 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNjI4Y2VlMDI5NzMzZGE5YWQiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTAwMDAwMDAwMyIsImlhdCI6MTc5NzcyNjEzOSwiZXhwIjoxNzk3NzU0OTM5fQ.ISQcgEnTPqff3S5HjAzGP8iYIOO-4P0VHBDMR_F3aKw"); localStorage.setItem('user', "{\"id\":\"6b25bfc628cee029733da9ad\",\"name\":\"Nour Hassan\",\"phone\":\"01000000003\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:23:25 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:23:25 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:23:25 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:23:26 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:23:27 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:28 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:29 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:30 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:30 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('input not found: '+"#search-patient");} var proto=el.tagName==='TEXTAREA'?window.HTMLTextAreaElement.prototype:window.HTMLInputElement.prototype; var setter=Object.getOwnPropertyDescriptor(proto,'value').set; setter.call(el, ''); el.dispatchEvent(new Event('input',{bubbles:true})); setter.call(el, "01503533005"); el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true})); return true;})()' successfully
+
+20-12-2026T02:23:30 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Limits 3530-7')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:23:30 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Limits 3530-7')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:23:30 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Limits 3530-7')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Limits 3530-7')]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:31 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:31 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var d=document.querySelector("dialog[open]"); return d ? (d.innerText || "").trim() : "";})()' successfully
+
+20-12-2026T02:23:31 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var d=document.querySelector("dialog[open]"); return d ? (d.innerText || "").trim() : "";})()' successfully
+
+20-12-2026T02:23:31 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("dialog[open] textarea"); if(!el){throw new Error('input not found: '+"dialog[open] textarea");} var proto=el.tagName==='TEXTAREA'?window.HTMLTextAreaElement.prototype:window.HTMLInputElement.prototype; var setter=Object.getOwnPropertyDescriptor(proto,'value').set; setter.call(el, ''); el.dispatchEvent(new Event('input',{bubbles:true})); setter.call(el, "S2 KAT-15 limits override r 11664-8"); el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true})); return true;})()' successfully
+
+20-12-2026T02:23:31 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Confirm Check-in']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue; if(!el) return 'missing'; return el.disabled ? 'true' : 'false';})()' successfully
+
+20-12-2026T02:23:31 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Confirm Check-in']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//dialog[@open]//button[normalize-space()='Confirm Check-in']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:32 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:32 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:23:33 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:33 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=Array.from(document.querySelectorAll('h3')).find(function(e){return e.textContent.trim()==="KAT CI Limits 3530-7";}); if(!h) return ''; var card=h.closest('div.fixed') || h.parentElement; return card ? (card.innerText || '').trim() : '';})()' successfully
+
+20-12-2026T02:23:33 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Next Check-in']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Next Check-in']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:33 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//h3[normalize-space()='KAT CI Limits 3530-7']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:23:34 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-15.png]]
+
+20-12-2026T02:23:35 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-16 Duplicate check-in within 5 seconds returns success duplicate without decrement; after 5.2s it decrements" time="16.596" classname="Test Cases/S2/S2-KAT-16 Duplicate check-in within 5 seconds returns success duplicate without decrement; after 5.2s it decrements" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:23:35 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-16 Duplicate check-in within 5 seconds returns success duplicate without decrement; after 5.2s it decrements: Test Cases/S2/S2-KAT-16 Duplicate check-in within 5 seconds returns success duplicate without decrement; after 5.2s it decrements
+
+20-12-2026T02:23:35 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-16"): Browser is closed
+
+20-12-2026T02:23:35 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:23:35 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:23:35 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:23:36 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:23:36 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:23:36 - [MESSAGE][INFO] - UI check-in inside the 5s window of a fresh attendance returns duplicate success without decrement; after 5.3s the next UI check-in creates a new attendance and decrements.
+
+20-12-2026T02:23:38 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:23:38 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNjI4Y2VlMDI5NzMzZGE5YWQiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTAwMDAwMDAwMyIsImlhdCI6MTc5NzcyNjEzOSwiZXhwIjoxNzk3NzU0OTM5fQ.ISQcgEnTPqff3S5HjAzGP8iYIOO-4P0VHBDMR_F3aKw"); localStorage.setItem('user', "{\"id\":\"6b25bfc628cee029733da9ad\",\"name\":\"Nour Hassan\",\"phone\":\"01000000003\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:23:38 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:23:38 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:23:39 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:23:40 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:23:41 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:41 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:41 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:42 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:42 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('input not found: '+"#search-patient");} var proto=el.tagName==='TEXTAREA'?window.HTMLTextAreaElement.prototype:window.HTMLInputElement.prototype; var setter=Object.getOwnPropertyDescriptor(proto,'value').set; setter.call(el, ''); el.dispatchEvent(new Event('input',{bubbles:true})); setter.call(el, "01516847006"); el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true})); return true;})()' successfully
+
+20-12-2026T02:23:42 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Dup 16847-9')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:23:42 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Dup 16847-9')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:23:43 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Dup 16847-9')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Dup 16847-9')]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:43 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:43 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:23:44 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:44 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=Array.from(document.querySelectorAll('h3')).find(function(e){return e.textContent.trim()==="KAT CI Dup 16847-9";}); if(!h) return ''; var card=h.closest('div.fixed') || h.parentElement; return card ? (card.innerText || '').trim() : '';})()' successfully
+
+20-12-2026T02:23:44 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Next Check-in']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Next Check-in']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:44 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//h3[normalize-space()='KAT CI Dup 16847-9']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:23:48 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Dup 16847-9')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Dup 16847-9')]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:49 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:49 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:23:49 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:49 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=Array.from(document.querySelectorAll('h3')).find(function(e){return e.textContent.trim()==="KAT CI Dup 16847-9";}); if(!h) return ''; var card=h.closest('div.fixed') || h.parentElement; return card ? (card.innerText || '').trim() : '';})()' successfully
+
+20-12-2026T02:23:50 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Next Check-in']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Next Check-in']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:50 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//h3[normalize-space()='KAT CI Dup 16847-9']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:23:51 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-16.png]]
+
+20-12-2026T02:23:51 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-17 Admin check-in opens Clinical Requirements modal with clinical note and proceeds to session" time="12.966" classname="Test Cases/S2/S2-KAT-17 Admin check-in opens Clinical Requirements modal with clinical note and proceeds to session" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:23:51 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-17 Admin check-in opens Clinical Requirements modal with clinical note and proceeds to session: Test Cases/S2/S2-KAT-17 Admin check-in opens Clinical Requirements modal with clinical note and proceeds to session
+
+20-12-2026T02:23:51 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-17"): Browser is closed
+
+20-12-2026T02:23:51 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:23:51 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:23:51 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:23:53 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:23:53 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:23:53 - [MESSAGE][INFO] - Admin check-in for a patient with a clinical note opens the Clinical Requirements modal; Proceed closes it and the confirmation card shows.
+
+20-12-2026T02:23:54 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:23:54 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2MTM4LCJleHAiOjE3OTc3NTQ5Mzh9.J3c7fi7aj9BOQWt9aSqG5s8FleC1sCxJQnij8woBQy8"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:23:55 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:23:55 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:23:55 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:23:56 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:23:57 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:58 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:58 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:23:59 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:23:59 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('input not found: '+"#search-patient");} var proto=el.tagName==='TEXTAREA'?window.HTMLTextAreaElement.prototype:window.HTMLInputElement.prototype; var setter=Object.getOwnPropertyDescriptor(proto,'value').set; setter.call(el, ''); el.dispatchEvent(new Event('input',{bubbles:true})); setter.call(el, "01533495007"); el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true})); return true;})()' successfully
+
+20-12-2026T02:23:59 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Clinical 33493-10')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:23:59 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Clinical 33493-10')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:23:59 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Clinical 33493-10')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:23:59 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Clinical 33493-10')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Clinical 33493-10')]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:00 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:00 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var d=document.querySelector("dialog[open]"); return d ? (d.innerText || "").trim() : "";})()' successfully
+
+20-12-2026T02:24:01 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var d=document.querySelector("dialog[open]"); return d ? (d.innerText || "").trim() : "";})()' successfully
+
+20-12-2026T02:24:01 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Proceed to Session']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue; if(!el) return 'missing'; return el.disabled ? 'true' : 'false';})()' successfully
+
+20-12-2026T02:24:01 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Proceed to Session']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//dialog[@open]//button[normalize-space()='Proceed to Session']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:01 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: dialog[open]' is not present after '15' second(s)
+
+20-12-2026T02:24:02 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:02 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:24:03 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:03 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=Array.from(document.querySelectorAll('h3')).find(function(e){return e.textContent.trim()==="KAT CI Clinical 33493-10";}); if(!h) return ''; var card=h.closest('div.fixed') || h.parentElement; return card ? (card.innerText || '').trim() : '';})()' successfully
+
+20-12-2026T02:24:03 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Next Check-in']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Next Check-in']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:03 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//h3[normalize-space()='KAT CI Clinical 33493-10']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:24:04 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-17.png]]
+
+20-12-2026T02:24:04 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-18 Unread doctor note blocks admin check-in until acknowledged, then Proceed and re-check-in succeed" time="16.854" classname="Test Cases/S2/S2-KAT-18 Unread doctor note blocks admin check-in until acknowledged, then Proceed and re-check-in succeed" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:24:04 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-18 Unread doctor note blocks admin check-in until acknowledged, then Proceed and re-check-in succeed: Test Cases/S2/S2-KAT-18 Unread doctor note blocks admin check-in until acknowledged, then Proceed and re-check-in succeed
+
+20-12-2026T02:24:04 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-18"): Browser is closed
+
+20-12-2026T02:24:04 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:24:04 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:24:04 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:24:06 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:24:06 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:24:06 - [MESSAGE][INFO] - Unread doctor note blocks admin check-in and disables Proceed; Acknowledge enables Proceed, and re-selecting the patient then checks in successfully without reopening the modal before Next Check-in.
+
+20-12-2026T02:24:07 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:24:07 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2MTM4LCJleHAiOjE3OTc3NTQ5Mzh9.J3c7fi7aj9BOQWt9aSqG5s8FleC1sCxJQnij8woBQy8"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:24:08 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:24:08 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:24:08 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:24:09 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:24:10 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:10 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:10 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:11 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:11 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('input not found: '+"#search-patient");} var proto=el.tagName==='TEXTAREA'?window.HTMLTextAreaElement.prototype:window.HTMLInputElement.prototype; var setter=Object.getOwnPropertyDescriptor(proto,'value').set; setter.call(el, ''); el.dispatchEvent(new Event('input',{bubbles:true})); setter.call(el, "01546310008"); el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true})); return true;})()' successfully
+
+20-12-2026T02:24:11 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Note 46309-12')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:24:11 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Note 46309-12')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:24:12 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Note 46309-12')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Note 46309-12')]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:12 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:12 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var d=document.querySelector("dialog[open]"); return d ? (d.innerText || "").trim() : "";})()' successfully
+
+20-12-2026T02:24:13 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var d=document.querySelector("dialog[open]"); return d ? (d.innerText || "").trim() : "";})()' successfully
+
+20-12-2026T02:24:13 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Proceed to Session']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue; if(!el) return 'missing'; return el.disabled ? 'true' : 'false';})()' successfully
+
+20-12-2026T02:24:13 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Acknowledge']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//dialog[@open]//button[normalize-space()='Acknowledge']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:13 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var d=document.querySelector("dialog[open]"); return d ? (d.innerText || "").trim() : "";})()' successfully
+
+20-12-2026T02:24:13 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Proceed to Session']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue; if(!el) return 'missing'; return el.disabled ? 'true' : 'false';})()' successfully
+
+20-12-2026T02:24:13 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Proceed to Session']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//dialog[@open]//button[normalize-space()='Proceed to Session']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:14 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: dialog[open]' is not present after '15' second(s)
+
+20-12-2026T02:24:14 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:14 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:14 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('input not found: '+"#search-patient");} var proto=el.tagName==='TEXTAREA'?window.HTMLTextAreaElement.prototype:window.HTMLInputElement.prototype; var setter=Object.getOwnPropertyDescriptor(proto,'value').set; setter.call(el, ''); el.dispatchEvent(new Event('input',{bubbles:true})); setter.call(el, "01546310008"); el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true})); return true;})()' successfully
+
+20-12-2026T02:24:14 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Note 46309-12')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:24:15 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Note 46309-12')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:24:15 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Note 46309-12')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Note 46309-12')]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:16 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:16 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:24:16 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:16 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=Array.from(document.querySelectorAll('h3')).find(function(e){return e.textContent.trim()==="KAT CI Note 46309-12";}); if(!h) return ''; var card=h.closest('div.fixed') || h.parentElement; return card ? (card.innerText || '').trim() : '';})()' successfully
+
+20-12-2026T02:24:20 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:24:20 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:24:20 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Next Check-in']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Next Check-in']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:20 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//h3[normalize-space()='KAT CI Note 46309-12']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:24:20 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-18.png]]
+
+20-12-2026T02:24:21 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-19 Invalid and unknown patient IDs entered in QR ID field show Error modal and Retry resets the page" time="13.935" classname="Test Cases/S2/S2-KAT-19 Invalid and unknown patient IDs entered in QR ID field show Error modal and Retry resets the page" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:24:21 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-19 Invalid and unknown patient IDs entered in QR ID field show Error modal and Retry resets the page: Test Cases/S2/S2-KAT-19 Invalid and unknown patient IDs entered in QR ID field show Error modal and Retry resets the page
+
+20-12-2026T02:24:21 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-19"): Browser is closed
+
+20-12-2026T02:24:21 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:24:21 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:24:21 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:24:23 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:24:23 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:24:23 - [MESSAGE][INFO] - Malformed and unknown patient IDs entered in the QR ID field show the Error modal; Retry closes it and resets the page to idle.
+
+20-12-2026T02:24:24 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:24:24 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNjI4Y2VlMDI5NzMzZGE5YWQiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTAwMDAwMDAwMyIsImlhdCI6MTc5NzcyNjEzOSwiZXhwIjoxNzk3NzU0OTM5fQ.ISQcgEnTPqff3S5HjAzGP8iYIOO-4P0VHBDMR_F3aKw"); localStorage.setItem('user', "{\"id\":\"6b25bfc628cee029733da9ad\",\"name\":\"Nour Hassan\",\"phone\":\"01000000003\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:24:25 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:24:25 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:24:25 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:24:26 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:24:27 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:27 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:28 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='QR Scanner']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='QR Scanner']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:28 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:28 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("input[placeholder=\"Patient ID (e.g. PT-2024-0841)\"]"); if(!el){throw new Error('input not found: '+"input[placeholder=\"Patient ID (e.g. PT-2024-0841)\"]");} var proto=el.tagName==='TEXTAREA'?window.HTMLTextAreaElement.prototype:window.HTMLInputElement.prototype; var setter=Object.getOwnPropertyDescriptor(proto,'value').set; setter.call(el, ''); el.dispatchEvent(new Event('input',{bubbles:true})); setter.call(el, "not-an-objectid"); el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true})); return true;})()' successfully
+
+20-12-2026T02:24:28 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//button[normalize-space()='Check In Patient']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue; if(!el) return 'missing'; return el.disabled ? 'true' : 'false';})()' successfully
+
+20-12-2026T02:24:29 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Check In Patient']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Check In Patient']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:29 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:29 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var d=document.querySelector("dialog[open]"); return d ? (d.innerText || "").trim() : "";})()' successfully
+
+20-12-2026T02:24:30 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var d=document.querySelector("dialog[open]"); return d ? (d.innerText || "").trim() : "";})()' successfully
+
+20-12-2026T02:24:30 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Retry']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//dialog[@open]//button[normalize-space()='Retry']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:30 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: dialog[open]' is not present after '15' second(s)
+
+20-12-2026T02:24:30 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='QR Scanner']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='QR Scanner']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:31 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:31 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("input[placeholder=\"Patient ID (e.g. PT-2024-0841)\"]"); if(!el){throw new Error('input not found: '+"input[placeholder=\"Patient ID (e.g. PT-2024-0841)\"]");} var proto=el.tagName==='TEXTAREA'?window.HTMLTextAreaElement.prototype:window.HTMLInputElement.prototype; var setter=Object.getOwnPropertyDescriptor(proto,'value').set; setter.call(el, ''); el.dispatchEvent(new Event('input',{bubbles:true})); setter.call(el, "000000000000000000000000"); el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true})); return true;})()' successfully
+
+20-12-2026T02:24:31 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//button[normalize-space()='Check In Patient']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue; if(!el) return 'missing'; return el.disabled ? 'true' : 'false';})()' successfully
+
+20-12-2026T02:24:31 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Check In Patient']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Check In Patient']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:32 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:32 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var d=document.querySelector("dialog[open]"); return d ? (d.innerText || "").trim() : "";})()' successfully
+
+20-12-2026T02:24:32 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var d=document.querySelector("dialog[open]"); return d ? (d.innerText || "").trim() : "";})()' successfully
+
+20-12-2026T02:24:32 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Retry']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//dialog[@open]//button[normalize-space()='Retry']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:33 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.cssSelector: dialog[open]' is not present after '15' second(s)
+
+20-12-2026T02:24:34 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:34 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-19.png]]
+
+20-12-2026T02:24:35 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/S2-KAT-20 Check-in below the daily limit after guard window succeeds without warning dialog" time="15.861" classname="Test Cases/S2/S2-KAT-20 Check-in below the daily limit after guard window succeeds without warning dialog" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:24:35 - [TEST_CASE][PASSED] - Test Cases/S2/S2-KAT-20 Check-in below the daily limit after guard window succeeds without warning dialog: Test Cases/S2/S2-KAT-20 Check-in below the daily limit after guard window succeeds without warning dialog
+
+20-12-2026T02:24:35 - [TEST_STEP][PASSED] - S2Cases.run("S2-KAT-20"): Browser is closed
+
+20-12-2026T02:24:35 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:24:35 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:24:35 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:24:37 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:24:37 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:24:37 - [MESSAGE][INFO] - Below the daily limit after the 5s guard window, a UI check-in succeeds directly with no warning dialog and decrements balance 2 -> 1.
+
+20-12-2026T02:24:38 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:24:38 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNjI4Y2VlMDI5NzMzZGE5YWQiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTAwMDAwMDAwMyIsImlhdCI6MTc5NzcyNjEzOSwiZXhwIjoxNzk3NzU0OTM5fQ.ISQcgEnTPqff3S5HjAzGP8iYIOO-4P0VHBDMR_F3aKw"); localStorage.setItem('user', "{\"id\":\"6b25bfc628cee029733da9ad\",\"name\":\"Nour Hassan\",\"phone\":\"01000000003\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:24:39 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:24:39 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:24:39 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:24:40 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:24:42 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:42 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:43 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:44 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:44 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('input not found: '+"#search-patient");} var proto=el.tagName==='TEXTAREA'?window.HTMLTextAreaElement.prototype:window.HTMLInputElement.prototype; var setter=Object.getOwnPropertyDescriptor(proto,'value').set; setter.call(el, ''); el.dispatchEvent(new Event('input',{bubbles:true})); setter.call(el, "01577369009"); el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true})); return true;})()' successfully
+
+20-12-2026T02:24:44 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Below 77369-14')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:24:44 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Below 77369-14')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:24:44 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Below 77369-14')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'shadow-lg') and contains(@class,'divide-y')]//button[contains(., 'KAT CI Below 77369-14')]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:45 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:45 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:24:46 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:24:46 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var h=Array.from(document.querySelectorAll('h3')).find(function(e){return e.textContent.trim()==="KAT CI Below 77369-14";}); if(!h) return ''; var card=h.closest('div.fixed') || h.parentElement; return card ? (card.innerText || '').trim() : '';})()' successfully
+
+20-12-2026T02:24:49 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:24:49 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:24:49 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Next Check-in']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Next Check-in']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:24:49 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return document.evaluate("//h3[normalize-space()='KAT CI Below 77369-14']", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue ? 'true' : 'false';}catch(e){return 'false';}})()' successfully
+
+20-12-2026T02:24:50 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S2\S2-KAT-20.png]]
+
+20-12-2026T02:24:51 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[20-12-2026T02:22:12 - [TEST_SUITE][PASSED] - S2-M2 Manual Check-In, Limits & Overrides: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

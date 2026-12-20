@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-16 - Next Check-in resets state and a second patient with an unread note gets the blocking modal again</description>
+   <name>S4-KAT-16 Next Check-in resets state and a second patient with an unread note gets the blocking modal again</name>
+   <tag>CS442</tag>
+   <comment>S4-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0f095a01-ec89-54b4-ab14-cd25c983c1fc</testCaseGuid>
+</TestCaseEntity>

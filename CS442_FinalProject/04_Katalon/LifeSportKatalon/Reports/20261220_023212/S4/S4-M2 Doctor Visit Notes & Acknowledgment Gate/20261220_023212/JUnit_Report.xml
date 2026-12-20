@@ -1,0 +1,1422 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="S4-M2 Doctor Visit Notes &amp; Acknowledgment Gate" time="280.807" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="S4-M2 Doctor Visit Notes &amp; Acknowledgment Gate" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0" time="280.807" timestamp="2026-12-20T00:32:18.682Z" hostname="mosal - host.docker.internal" id="Test Suites/S4/S4-M2 Doctor Visit Notes &amp; Acknowledgment Gate" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_023212\\S4\\S4-M2 Doctor Visit Notes &amp; Acknowledgment Gate\\20261220_023212"/>
+         <property name="logFiles" value="D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_023212\\S4\\S4-M2 Doctor Visit Notes &amp; Acknowledgment Gate\\20261220_023212\\console0.log, D:\\construction quality project\\cs442\\submission\\04_Katalon\\LifeSportKatalon\\Reports\\20261220_023212\\S4\\S4-M2 Doctor Visit Notes &amp; Acknowledgment Gate\\20261220_023212\\execution0.log"/>
+         <property name="attachments" value="C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-11.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-12.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-13.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-14.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-15.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-16.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-17.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-18.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-19.png, C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-20.png"/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="mosal - host.docker.internal"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.8.0"/>
+         <property name="browser" value="Chrome 159.0.8154.59"/>
+         <property name="userFullName" value="Mohamed Salah Mohamed Saied"/>
+         <property name="hostAddress" value="192.168.1.11"/>
+         <property name="sessionId" value="26ff2f0364bc0831025b15320e1b00bc"/>
+         <property name="projectName" value="LifeSportKatalon"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/S4/S4-KAT-11 Admin adds a full doctor visit note via UI; card shows Unread badge, details and Instructions, API forces unacknowledged" time="16.146" classname="Test Cases/S4/S4-KAT-11 Admin adds a full doctor visit note via UI; card shows Unread badge, details and Instructions, API forces unacknowledged" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:32:18 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-11 Admin adds a full doctor visit note via UI; card shows Unread badge, details and Instructions, API forces unacknowledged: Test Cases/S4/S4-KAT-11 Admin adds a full doctor visit note via UI; card shows Unread badge, details and Instructions, API forces unacknowledged
+
+20-12-2026T02:32:19 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-11"): Browser is closed
+
+20-12-2026T02:32:20 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:32:20 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:32:20 - [MESSAGE][WARNING] - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+
+20-12-2026T02:32:20 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:32:22 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:32:22 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:32:22 - [MESSAGE][INFO] - Admin adds a full doctor visit note; disabled today date, Unread card, Instructions line and API acknowledged=false are verified.
+
+20-12-2026T02:32:24 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:32:24 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2NzQzLCJleHAiOjE3OTc3NTU1NDN9.hKqAW9EBEzkDroSEjpfjbZVatLJlN4WXCc4etgKFk2o"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:32:25 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/6b2722174c29ab554a849d25' successfully
+
+20-12-2026T02:32:25 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:32:25 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:32:25 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:32:25 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:32:26 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:26 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:26 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:26 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:27 - [MESSAGE][PASSED] - Text of object '' is: 'Doctor Visit Notes
+Add Doctor Visit
+No notes for this session'
+
+20-12-2026T02:32:27 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Doctor Visit']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Doctor Visit']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:32:27 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:27 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:28 - [MESSAGE][PASSED] - Text of object '' is: 'Cancel'
+
+20-12-2026T02:32:28 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//input[@disabled]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (el.disabled);})()' successfully
+
+20-12-2026T02:32:28 - [MESSAGE][PASSED] - Execute JavaScript 'return new Date().toLocaleDateString()' successfully
+
+20-12-2026T02:32:28 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:28 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//input[@disabled]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (el.value == null ? '' : String(el.value));})()' successfully
+
+20-12-2026T02:32:28 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:28 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("(//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//input[not(@disabled) and (not(@type) or @type='text')])[1]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"(//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//input[not(@disabled) and (not(@type) or @type='text')])[1]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:32:29 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:32:29 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:32:29 - [MESSAGE][PASSED] - Keys 'Orthopedic' sent to object: ''
+
+20-12-2026T02:32:29 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:29 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:32:30 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:32:30 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:32:30 - [MESSAGE][PASSED] - Keys 'Patient shows improved range of motion' sent to object: ''
+
+20-12-2026T02:32:31 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:31 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("(//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//input[not(@disabled) and (not(@type) or @type='text')])[2]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"(//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//input[not(@disabled) and (not(@type) or @type='text')])[2]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:32:31 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:32:31 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:32:32 - [MESSAGE][PASSED] - Keys 'Continue current stretching plan' sent to object: ''
+
+20-12-2026T02:32:32 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/doctor-visits'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:32:32 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:32:32 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/doctor-visits'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:32:32 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/doctor-visits'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:32:32 - [MESSAGE][PASSED] - Execute JavaScript 'var list=performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/doctor-visits'));}catch(err){return false;}}); if(!list.length) return 0; var st=list[list.length-1].responseStatus; return (st === undefined || st === null) ? -1 : st;' successfully
+
+20-12-2026T02:32:32 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.xpath: //h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form' is not present after '15' second(s)
+
+20-12-2026T02:32:33 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:32:33 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:32:33 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:33 - [MESSAGE][PASSED] - Text of object '' is: 'ORTHOPEDIC
+12/20/2026
+Unread
+Patient shows improved range of motion
+Instructions: Continue current stretching plan'
+
+20-12-2026T02:32:34 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:34 - [MESSAGE][PASSED] - Text of object '' is: 'Unread'
+
+20-12-2026T02:32:34 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-11.png]]
+
+20-12-2026T02:32:35 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-12 Empty doctor type or empty notes body is blocked silently client-side without requests" time="19.087" classname="Test Cases/S4/S4-KAT-12 Empty doctor type or empty notes body is blocked silently client-side without requests" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:32:35 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-12 Empty doctor type or empty notes body is blocked silently client-side without requests: Test Cases/S4/S4-KAT-12 Empty doctor type or empty notes body is blocked silently client-side without requests
+
+20-12-2026T02:32:35 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-12"): Browser is closed
+
+20-12-2026T02:32:35 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:32:35 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:32:35 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:32:36 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:32:36 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:32:36 - [MESSAGE][INFO] - Submitting the doctor visit form without doctor type or without notes body is blocked silently client-side.
+
+20-12-2026T02:32:38 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:32:38 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2NzQzLCJleHAiOjE3OTc3NTU1NDN9.hKqAW9EBEzkDroSEjpfjbZVatLJlN4WXCc4etgKFk2o"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:32:38 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/6b2722254c29ab554a849d43' successfully
+
+20-12-2026T02:32:38 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:32:38 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:32:39 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:32:39 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:32:39 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:39 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:39 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:39 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Doctor Visit']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Doctor Visit']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:32:40 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:40 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/doctor-visits'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:32:40 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:40 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:32:40 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:32:41 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:32:41 - [MESSAGE][PASSED] - Keys 'Note body without doctor type' sent to object: ''
+
+20-12-2026T02:32:41 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:32:41 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/doctor-visits'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:32:42 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:45 - [MESSAGE][INFO] - Unable to find the element located by 'By.xpath: //h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//div[contains(@class,'space-y-4')]/div'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:32:45 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:32:48 - [MESSAGE][INFO] - Unable to find the element located by 'By.xpath: //h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//*[@role='alert']'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:32:48 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:32:48 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:48 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("(//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//input[not(@disabled) and (not(@type) or @type='text')])[1]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"(//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//input[not(@disabled) and (not(@type) or @type='text')])[1]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:32:48 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:32:49 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:32:49 - [MESSAGE][PASSED] - Keys 'Orthopedic' sent to object: ''
+
+20-12-2026T02:32:49 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:49 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:32:49 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:32:50 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:32:50 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:32:50 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/doctor-visits'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:32:50 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:53 - [MESSAGE][INFO] - Unable to find the element located by 'By.xpath: //h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//div[contains(@class,'space-y-4')]/div'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:32:53 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:32:53 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-12.png]]
+
+20-12-2026T02:32:54 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-13 Doctor visit form Cancel works and a minimal note without instructions renders without an Instructions line" time="11.387" classname="Test Cases/S4/S4-KAT-13 Doctor visit form Cancel works and a minimal note without instructions renders without an Instructions line" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:32:54 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-13 Doctor visit form Cancel works and a minimal note without instructions renders without an Instructions line: Test Cases/S4/S4-KAT-13 Doctor visit form Cancel works and a minimal note without instructions renders without an Instructions line
+
+20-12-2026T02:32:54 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-13"): Browser is closed
+
+20-12-2026T02:32:54 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:32:54 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:32:54 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:32:55 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:32:55 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:32:55 - [MESSAGE][INFO] - Doctor visit form Cancel hides the form; a minimal note without instructions renders with Unread badge and no Instructions line.
+
+20-12-2026T02:32:57 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:32:57 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2NzQzLCJleHAiOjE3OTc3NTU1NDN9.hKqAW9EBEzkDroSEjpfjbZVatLJlN4WXCc4etgKFk2o"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:32:57 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/patients/6b2722374c29ab554a849d58' successfully
+
+20-12-2026T02:32:57 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:32:57 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:32:58 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:32:58 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:32:58 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:58 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:58 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:58 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Doctor Visit']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Doctor Visit']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:32:59 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:59 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:59 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("(//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//input[not(@disabled) and (not(@type) or @type='text')])[1]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (el.value == null ? '' : String(el.value));})()' successfully
+
+20-12-2026T02:32:59 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:32:59 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (el.value == null ? '' : String(el.value));})()' successfully
+
+20-12-2026T02:32:59 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Cancel']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Cancel']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:00 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.xpath: //h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form' is not present after '15' second(s)
+
+20-12-2026T02:33:00 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:00 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Doctor Visit']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//button[normalize-space()='Add Doctor Visit']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:00 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:00 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:00 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("(//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//input[not(@disabled) and (not(@type) or @type='text')])[1]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"(//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//input[not(@disabled) and (not(@type) or @type='text')])[1]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:01 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:33:01 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:33:01 - [MESSAGE][PASSED] - Keys 'General Practitioner' sent to object: ''
+
+20-12-2026T02:33:02 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:02 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//textarea");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:02 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:33:02 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:33:02 - [MESSAGE][PASSED] - Keys 'Minimal visit body' sent to object: ''
+
+20-12-2026T02:33:03 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/doctor-visits'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:33:03 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form//button[@type='submit']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:03 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/doctor-visits'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:33:03 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/doctor-visits'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:33:03 - [MESSAGE][PASSED] - Execute JavaScript 'var list=performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/doctor-visits'));}catch(err){return false;}}); if(!list.length) return 0; var st=list[list.length-1].responseStatus; return (st === undefined || st === null) ? -1 : st;' successfully
+
+20-12-2026T02:33:03 - [MESSAGE][PASSED] - Web element with id: '' located by 'By.xpath: //h2[normalize-space()='Doctor Visit Notes']/ancestor::div[contains(@class,'bg-white')][1]//form' is not present after '15' second(s)
+
+20-12-2026T02:33:03 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:33:03 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:33:04 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:04 - [MESSAGE][PASSED] - Text of object '' is: 'GENERAL PRACTITIONER
+12/20/2026
+Unread
+Minimal visit body'
+
+20-12-2026T02:33:04 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:04 - [MESSAGE][PASSED] - Text of object '' is: 'Unread'
+
+20-12-2026T02:33:05 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-13.png]]
+
+20-12-2026T02:33:05 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-14 Unread doctor note opens blocking Clinical Requirements modal; Acknowledge enables Proceed which only closes the dialog" time="27.646" classname="Test Cases/S4/S4-KAT-14 Unread doctor note opens blocking Clinical Requirements modal; Acknowledge enables Proceed which only closes the dialog" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:33:05 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-14 Unread doctor note opens blocking Clinical Requirements modal; Acknowledge enables Proceed which only closes the dialog: Test Cases/S4/S4-KAT-14 Unread doctor note opens blocking Clinical Requirements modal; Acknowledge enables Proceed which only closes the dialog
+
+20-12-2026T02:33:05 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-14"): Browser is closed
+
+20-12-2026T02:33:05 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:33:05 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:33:05 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:33:07 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:33:07 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:33:07 - [MESSAGE][INFO] - Unread doctor note blocks check-in with Clinical Requirements modal; Acknowledge clears the gate but Proceed only closes the dialog.
+
+20-12-2026T02:33:08 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:33:08 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2NzQzLCJleHAiOjE3OTc3NTU1NDN9.hKqAW9EBEzkDroSEjpfjbZVatLJlN4WXCc4etgKFk2o"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:33:09 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:33:09 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:33:09 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:33:10 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:33:10 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:33:10 - [MESSAGE][PASSED] - Execute JavaScript 'document.querySelectorAll('[aria-live="assertive"]').forEach(function(el){ el.style.display='none'; });' successfully
+
+20-12-2026T02:33:11 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:11 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:12 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:12 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:33:12 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:13 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:13 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:14 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:33:15 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:33:18 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:33:18 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:33:19 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:19 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:20 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:33:21 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:33:22 - [MESSAGE][PASSED] - Keys '01587157004' sent to object: ''
+
+20-12-2026T02:33:23 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:23 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01587157004')]]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01587157004')]]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:23 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:33:23 - [MESSAGE][PASSED] - Execute JavaScript 'var list=performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}); if(!list.length) return 0; var st=list[list.length-1].responseStatus; return (st === undefined || st === null) ? -1 : st;' successfully
+
+20-12-2026T02:33:23 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("dialog[open]")' successfully
+
+20-12-2026T02:33:23 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:33:24 - [MESSAGE][PASSED] - Text of object '' is: 'Clinical Requirements
+Doctor Notes
+Action Required
+Unread gate note body
+Orthopedic
+Acknowledge
+Acknowledge all required notes to proceed
+Proceed to Session'
+
+20-12-2026T02:33:24 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:33:25 - [MESSAGE][PASSED] - Text of object '' is: 'Clinical Requirements
+Doctor Notes
+Action Required
+Unread gate note body
+Orthopedic
+Acknowledge
+Acknowledge all required notes to proceed
+Proceed to Session'
+
+20-12-2026T02:33:26 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:26 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Proceed to Session']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (el.disabled);})()' successfully
+
+20-12-2026T02:33:26 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Acknowledge']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//dialog[@open]//button[normalize-space()='Acknowledge']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:26 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("dialog[open]")' successfully
+
+20-12-2026T02:33:26 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:33:27 - [MESSAGE][PASSED] - Text of object '' is: 'Clinical Requirements
+Doctor Notes
+Unread gate note body
+Orthopedic
+Acknowledged
+Ready to proceed to session
+Proceed to Session'
+
+20-12-2026T02:33:27 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:33:28 - [MESSAGE][PASSED] - Text of object '' is: 'Clinical Requirements
+Doctor Notes
+Unread gate note body
+Orthopedic
+Acknowledged
+Ready to proceed to session
+Proceed to Session'
+
+20-12-2026T02:33:28 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Proceed to Session']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (!el.disabled);})()' successfully
+
+20-12-2026T02:33:28 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:33:28 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Proceed to Session']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//dialog[@open]//button[normalize-space()='Proceed to Session']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:31 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:33:31 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:33:31 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:33:32 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:33:32 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-14.png]]
+
+20-12-2026T02:33:33 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-15 Reselecting the same patient after acknowledgment completes check-in and View Profile navigates to the profile" time="45.005" classname="Test Cases/S4/S4-KAT-15 Reselecting the same patient after acknowledgment completes check-in and View Profile navigates to the profile" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:33:33 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-15 Reselecting the same patient after acknowledgment completes check-in and View Profile navigates to the profile: Test Cases/S4/S4-KAT-15 Reselecting the same patient after acknowledgment completes check-in and View Profile navigates to the profile
+
+20-12-2026T02:33:33 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-15"): Browser is closed
+
+20-12-2026T02:33:33 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:33:33 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:33:33 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:33:34 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:33:34 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:33:34 - [MESSAGE][INFO] - After acknowledge/proceed, re-selecting the same patient completes check-in with balance 2; View Profile navigates to the patient profile.
+
+20-12-2026T02:33:35 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:33:35 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2NzQzLCJleHAiOjE3OTc3NTU1NDN9.hKqAW9EBEzkDroSEjpfjbZVatLJlN4WXCc4etgKFk2o"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:33:36 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:33:36 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:33:36 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:33:37 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:33:37 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:33:37 - [MESSAGE][PASSED] - Execute JavaScript 'document.querySelectorAll('[aria-live="assertive"]').forEach(function(el){ el.style.display='none'; });' successfully
+
+20-12-2026T02:33:38 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:38 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:39 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:39 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:40 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:40 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:41 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:33:42 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:33:45 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:33:45 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:33:46 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:46 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:47 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:33:48 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:33:49 - [MESSAGE][PASSED] - Keys '01514829005' sent to object: ''
+
+20-12-2026T02:33:50 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:50 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01514829005')]]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01514829005')]]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:50 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("dialog[open]")' successfully
+
+20-12-2026T02:33:51 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:33:51 - [MESSAGE][PASSED] - Text of object '' is: 'Clinical Requirements
+Doctor Notes
+Action Required
+Ack then check in UI
+Ortho
+Acknowledge
+Acknowledge all required notes to proceed
+Proceed to Session'
+
+20-12-2026T02:33:52 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:33:52 - [MESSAGE][PASSED] - Text of object '' is: 'Clinical Requirements
+Doctor Notes
+Action Required
+Ack then check in UI
+Ortho
+Acknowledge
+Acknowledge all required notes to proceed
+Proceed to Session'
+
+20-12-2026T02:33:52 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Acknowledge']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//dialog[@open]//button[normalize-space()='Acknowledge']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:52 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("dialog[open]")' successfully
+
+20-12-2026T02:33:53 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:33:53 - [MESSAGE][PASSED] - Text of object '' is: 'Clinical Requirements
+Doctor Notes
+Ack then check in UI
+Ortho
+Acknowledged
+Ready to proceed to session
+Proceed to Session'
+
+20-12-2026T02:33:53 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Proceed to Session']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (!el.disabled);})()' successfully
+
+20-12-2026T02:33:53 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Proceed to Session']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//dialog[@open]//button[normalize-space()='Proceed to Session']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:57 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:33:57 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:33:57 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:33:57 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/session'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:33:57 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:58 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:33:58 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:33:59 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:34:00 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:34:03 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:34:03 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:34:04 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:04 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:34:05 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:34:06 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:34:07 - [MESSAGE][PASSED] - Keys '01514829005' sent to object: ''
+
+20-12-2026T02:34:08 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:08 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01514829005')]]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01514829005')]]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:34:08 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:34:08 - [MESSAGE][PASSED] - Execute JavaScript 'var list=performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}); if(!list.length) return 0; var st=list[list.length-1].responseStatus; return (st === undefined || st === null) ? -1 : st;' successfully
+
+20-12-2026T02:34:08 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.evaluate("//div[contains(@class,'fixed') and contains(@class,'top-24')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue' successfully
+
+20-12-2026T02:34:09 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:09 - [MESSAGE][PASSED] - Text of object '' is: 'KAT S4 Gate Complete 14829-5
+Checked in successfully
+Balance:
+2
+View Profile
+Next Check-in'
+
+20-12-2026T02:34:10 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:10 - [MESSAGE][PASSED] - Text of object '' is: 'KAT S4 Gate Complete 14829-5
+Checked in successfully
+Balance:
+2
+View Profile
+Next Check-in'
+
+20-12-2026T02:34:11 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:11 - [MESSAGE][PASSED] - Text of object '' is: 'KAT S4 Gate Complete 14829-5
+Checked in successfully
+Balance:
+2
+View Profile
+Next Check-in'
+
+20-12-2026T02:34:12 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:12 - [MESSAGE][PASSED] - Text of object '' is: '2'
+
+20-12-2026T02:34:13 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/session'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:34:16 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:34:16 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:34:16 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'fixed') and contains(@class,'top-24')]//button[normalize-space()='View Profile']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'fixed') and contains(@class,'top-24')]//button[normalize-space()='View Profile']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:34:16 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:34:16 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:17 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:34:17 - [MESSAGE][PASSED] - Text of object '' is: 'KAT S4 Gate Complete 14829-5'
+
+20-12-2026T02:34:17 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-15.png]]
+
+20-12-2026T02:34:18 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-16 Next Check-in resets state and a second patient with an unread note gets the blocking modal again" time="55.834" classname="Test Cases/S4/S4-KAT-16 Next Check-in resets state and a second patient with an unread note gets the blocking modal again" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:34:18 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-16 Next Check-in resets state and a second patient with an unread note gets the blocking modal again: Test Cases/S4/S4-KAT-16 Next Check-in resets state and a second patient with an unread note gets the blocking modal again
+
+20-12-2026T02:34:18 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-16"): Browser is closed
+
+20-12-2026T02:34:18 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:34:18 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:34:18 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:34:19 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:34:19 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:34:19 - [MESSAGE][INFO] - Next Check-in dismisses the confirmation and resets state; a second patient with an unread note gets the blocking modal again.
+
+20-12-2026T02:34:21 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:34:21 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2NzQzLCJleHAiOjE3OTc3NTU1NDN9.hKqAW9EBEzkDroSEjpfjbZVatLJlN4WXCc4etgKFk2o"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:34:21 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:34:21 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:34:21 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:34:22 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:34:22 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:34:22 - [MESSAGE][PASSED] - Execute JavaScript 'document.querySelectorAll('[aria-live="assertive"]').forEach(function(el){ el.style.display='none'; });' successfully
+
+20-12-2026T02:34:23 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:23 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:34:24 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:24 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:25 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:25 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:34:26 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:34:27 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:34:30 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:34:30 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:34:31 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:31 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:34:32 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:34:33 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:34:34 - [MESSAGE][PASSED] - Keys '01559726006' sent to object: ''
+
+20-12-2026T02:34:35 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:35 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01559726006')]]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01559726006')]]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:34:35 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("dialog[open]")' successfully
+
+20-12-2026T02:34:36 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:34:36 - [MESSAGE][PASSED] - Text of object '' is: 'Clinical Requirements
+Doctor Notes
+Action Required
+Unread note for patient A
+Ortho
+Acknowledge
+Acknowledge all required notes to proceed
+Proceed to Session'
+
+20-12-2026T02:34:37 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:34:37 - [MESSAGE][PASSED] - Text of object '' is: 'Clinical Requirements
+Doctor Notes
+Action Required
+Unread note for patient A
+Ortho
+Acknowledge
+Acknowledge all required notes to proceed
+Proceed to Session'
+
+20-12-2026T02:34:37 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Acknowledge']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//dialog[@open]//button[normalize-space()='Acknowledge']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:34:37 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("dialog[open]")' successfully
+
+20-12-2026T02:34:38 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:34:38 - [MESSAGE][PASSED] - Text of object '' is: 'Clinical Requirements
+Doctor Notes
+Unread note for patient A
+Ortho
+Acknowledged
+Ready to proceed to session
+Proceed to Session'
+
+20-12-2026T02:34:38 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Proceed to Session']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (!el.disabled);})()' successfully
+
+20-12-2026T02:34:38 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Proceed to Session']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//dialog[@open]//button[normalize-space()='Proceed to Session']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:34:42 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:34:42 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:34:42 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:34:42 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:43 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:43 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:34:44 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:34:45 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:34:48 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:34:48 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:34:49 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:49 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:34:50 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:34:51 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:34:52 - [MESSAGE][PASSED] - Keys '01559726006' sent to object: ''
+
+20-12-2026T02:34:53 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:53 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01559726006')]]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01559726006')]]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:34:53 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:34:53 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.evaluate("//div[contains(@class,'fixed') and contains(@class,'top-24')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue' successfully
+
+20-12-2026T02:34:53 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:54 - [MESSAGE][PASSED] - Text of object '' is: 'KAT S4 Gate Reset A 59726-6
+Checked in successfully
+Balance:
+2
+View Profile
+Next Check-in'
+
+20-12-2026T02:34:55 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:55 - [MESSAGE][PASSED] - Text of object '' is: 'KAT S4 Gate Reset A 59726-6
+Checked in successfully
+Balance:
+2
+View Profile
+Next Check-in'
+
+20-12-2026T02:34:55 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'fixed') and contains(@class,'top-24')]//button[normalize-space()='Next Check-in']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'fixed') and contains(@class,'top-24')]//button[normalize-space()='Next Check-in']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:34:55 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.evaluate("//div[contains(@class,'fixed') and contains(@class,'top-24')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue' successfully
+
+20-12-2026T02:34:56 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:34:59 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:34:59 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:34:59 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:35:00 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:35:00 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:35:01 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:35:02 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:35:06 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:35:06 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:35:06 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:35:06 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:35:07 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:35:08 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:35:09 - [MESSAGE][PASSED] - Keys '01559906007' sent to object: ''
+
+20-12-2026T02:35:10 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:35:10 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01559906007')]]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01559906007')]]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:35:10 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("dialog[open]")' successfully
+
+20-12-2026T02:35:11 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:35:11 - [MESSAGE][PASSED] - Text of object '' is: 'Clinical Requirements
+Doctor Notes
+Action Required
+Unread note for patient B
+Neuro
+Acknowledge
+Acknowledge all required notes to proceed
+Proceed to Session'
+
+20-12-2026T02:35:12 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:35:12 - [MESSAGE][PASSED] - Text of object '' is: 'Clinical Requirements
+Doctor Notes
+Action Required
+Unread note for patient B
+Neuro
+Acknowledge
+Acknowledge all required notes to proceed
+Proceed to Session'
+
+20-12-2026T02:35:12 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.evaluate("//div[contains(@class,'fixed') and contains(@class,'top-24')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue' successfully
+
+20-12-2026T02:35:13 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-16.png]]
+
+20-12-2026T02:35:14 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-17 Defect - receptionist check-in with an unread doctor note is silently blocked with no dialog, card or balance change" time="22.885" classname="Test Cases/S4/S4-KAT-17 Defect - receptionist check-in with an unread doctor note is silently blocked with no dialog, card or balance change" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:35:14 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-17 Defect - receptionist check-in with an unread doctor note is silently blocked with no dialog, card or balance change: Test Cases/S4/S4-KAT-17 Defect - receptionist check-in with an unread doctor note is silently blocked with no dialog, card or balance change
+
+20-12-2026T02:35:14 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-17"): Browser is closed
+
+20-12-2026T02:35:14 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:35:14 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:35:14 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:35:15 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:35:15 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:35:15 - [MESSAGE][INFO] - Defect: receptionist check-in with an unread doctor note is silently blocked by the API (unread_doctor_notes) but the UI shows no dialog, card or message.
+
+20-12-2026T02:35:16 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:35:16 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNjI4Y2VlMDI5NzMzZGE5YWQiLCJyb2xlIjoicmVjZXB0aW9uaXN0IiwicGhvbmUiOiIwMTAwMDAwMDAwMyIsImlhdCI6MTc5NzcyNjkxNSwiZXhwIjoxNzk3NzU1NzE1fQ.q7wcE88gVx5plxFZHVV42ikaePWWrdhaEVhIIaJTbNU"); localStorage.setItem('user', "{\"id\":\"6b25bfc628cee029733da9ad\",\"name\":\"Nour Hassan\",\"phone\":\"01000000003\",\"role\":\"receptionist\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:35:17 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:35:17 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:35:17 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:35:18 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:35:18 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:35:18 - [MESSAGE][PASSED] - Execute JavaScript 'document.querySelectorAll('[aria-live="assertive"]').forEach(function(el){ el.style.display='none'; });' successfully
+
+20-12-2026T02:35:19 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:35:19 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:35:20 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:35:20 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:35:20 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:35:21 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:35:21 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:35:22 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:35:23 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:35:26 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:35:26 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:35:27 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:35:27 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:35:28 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:35:29 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:35:30 - [MESSAGE][PASSED] - Keys '01515522008' sent to object: ''
+
+20-12-2026T02:35:31 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:35:31 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01515522008')]]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01515522008')]]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:35:31 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:35:31 - [MESSAGE][PASSED] - Execute JavaScript 'var list=performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}); if(!list.length) return 0; var st=list[list.length-1].responseStatus; return (st === undefined || st === null) ? -1 : st;' successfully
+
+20-12-2026T02:35:31 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("dialog[open]")' successfully
+
+20-12-2026T02:35:31 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.evaluate("//div[contains(@class,'fixed') and contains(@class,'top-24')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue' successfully
+
+20-12-2026T02:35:31 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:35:35 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:35:35 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:35:35 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.evaluate("//div[contains(@class,'fixed') and contains(@class,'top-24')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue' successfully
+
+20-12-2026T02:35:35 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:35:35 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:35:36 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-17.png]]
+
+20-12-2026T02:35:37 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-18 Zero balance takes precedence over unread note and shows Check-in Blocked dialog with Close" time="23.821" classname="Test Cases/S4/S4-KAT-18 Zero balance takes precedence over unread note and shows Check-in Blocked dialog with Close" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:35:37 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-18 Zero balance takes precedence over unread note and shows Check-in Blocked dialog with Close: Test Cases/S4/S4-KAT-18 Zero balance takes precedence over unread note and shows Check-in Blocked dialog with Close
+
+20-12-2026T02:35:37 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-18"): Browser is closed
+
+20-12-2026T02:35:37 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:35:37 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:35:37 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:35:38 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:35:38 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:35:38 - [MESSAGE][INFO] - Zero balance plus unread note shows Check-in Blocked / Insufficient balance (zero balance precedence) and Close dismisses it.
+
+20-12-2026T02:35:39 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:35:39 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2NzQzLCJleHAiOjE3OTc3NTU1NDN9.hKqAW9EBEzkDroSEjpfjbZVatLJlN4WXCc4etgKFk2o"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:35:40 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:35:40 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:35:40 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:35:41 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:35:41 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:35:41 - [MESSAGE][PASSED] - Execute JavaScript 'document.querySelectorAll('[aria-live="assertive"]').forEach(function(el){ el.style.display='none'; });' successfully
+
+20-12-2026T02:35:42 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:35:42 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:35:42 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:35:42 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:35:43 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:35:44 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:35:44 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:35:45 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:35:46 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:35:49 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:35:49 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:35:49 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:35:49 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:35:50 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:35:51 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:35:52 - [MESSAGE][PASSED] - Keys '01538372009' sent to object: ''
+
+20-12-2026T02:35:53 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:35:53 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01538372009')]]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01538372009')]]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:35:54 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:35:54 - [MESSAGE][PASSED] - Execute JavaScript 'var list=performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}); if(!list.length) return 0; var st=list[list.length-1].responseStatus; return (st === undefined || st === null) ? -1 : st;' successfully
+
+20-12-2026T02:35:54 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("dialog[open]")' successfully
+
+20-12-2026T02:35:54 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:35:55 - [MESSAGE][PASSED] - Text of object '' is: 'Check-in Blocked
+Insufficient balance
+Please top up sessions to continue.
+Close'
+
+20-12-2026T02:35:55 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:35:55 - [MESSAGE][PASSED] - Text of object '' is: 'Check-in Blocked
+Insufficient balance
+Please top up sessions to continue.
+Close'
+
+20-12-2026T02:35:56 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:35:56 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Close']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//dialog[@open]//button[normalize-space()='Close']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:35:59 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:35:59 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:36:00 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-18.png]]
+
+20-12-2026T02:36:00 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-19 Successful check-in with acknowledged note, clinical note and treatment opens informational modal without Action Required" time="28.489" classname="Test Cases/S4/S4-KAT-19 Successful check-in with acknowledged note, clinical note and treatment opens informational modal without Action Required" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:36:00 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-19 Successful check-in with acknowledged note, clinical note and treatment opens informational modal without Action Required: Test Cases/S4/S4-KAT-19 Successful check-in with acknowledged note, clinical note and treatment opens informational modal without Action Required
+
+20-12-2026T02:36:00 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-19"): Browser is closed
+
+20-12-2026T02:36:00 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:36:00 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:36:00 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:36:02 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:36:02 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:36:02 - [MESSAGE][INFO] - Check-in with only acknowledged doctor note, clinical note and treatment succeeds and opens an informational Clinical Requirements modal with Proceed enabled.
+
+20-12-2026T02:36:03 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:36:03 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2NzQzLCJleHAiOjE3OTc3NTU1NDN9.hKqAW9EBEzkDroSEjpfjbZVatLJlN4WXCc4etgKFk2o"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:36:04 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:36:04 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:36:04 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:36:05 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:36:05 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:36:05 - [MESSAGE][PASSED] - Execute JavaScript 'document.querySelectorAll('[aria-live="assertive"]').forEach(function(el){ el.style.display='none'; });' successfully
+
+20-12-2026T02:36:06 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:06 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:36:06 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:06 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:36:07 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:08 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:08 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:36:09 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:36:10 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:36:13 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:36:13 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:36:13 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:13 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:36:14 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:36:15 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:36:16 - [MESSAGE][PASSED] - Keys '01562262010' sent to object: ''
+
+20-12-2026T02:36:17 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:17 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01562262010')]]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01562262010')]]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:36:17 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:36:18 - [MESSAGE][PASSED] - Execute JavaScript 'var list=performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}); if(!list.length) return 0; var st=list[list.length-1].responseStatus; return (st === undefined || st === null) ? -1 : st;' successfully
+
+20-12-2026T02:36:18 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.evaluate("//div[contains(@class,'fixed') and contains(@class,'top-24')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue' successfully
+
+20-12-2026T02:36:18 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:19 - [MESSAGE][PASSED] - Text of object '' is: 'KAT S4 Gate Info Modal 62262-10
+Checked in successfully
+Balance:
+2
+View Profile
+Next Check-in'
+
+20-12-2026T02:36:20 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:20 - [MESSAGE][PASSED] - Text of object '' is: 'KAT S4 Gate Info Modal 62262-10
+Checked in successfully
+Balance:
+2
+View Profile
+Next Check-in'
+
+20-12-2026T02:36:20 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("dialog[open]")' successfully
+
+20-12-2026T02:36:21 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:36:22 - [MESSAGE][PASSED] - Text of object '' is: 'Clinical Requirements
+Doctor Notes
+Acked doctor note body
+Neuro
+Acknowledged
+Clinical Notes
+Clinical note body for modal
+Treatment Program
+MAGN
+20 min
+Ready to proceed to session
+Proceed to Session'
+
+20-12-2026T02:36:22 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:36:23 - [MESSAGE][PASSED] - Text of object '' is: 'Clinical Requirements
+Doctor Notes
+Acked doctor note body
+Neuro
+Acknowledged
+Clinical Notes
+Clinical note body for modal
+Treatment Program
+MAGN
+20 min
+Ready to proceed to session
+Proceed to Session'
+
+20-12-2026T02:36:23 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Proceed to Session']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el) return null; return (!el.disabled);})()' successfully
+
+20-12-2026T02:36:23 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//dialog[@open]//button[normalize-space()='Proceed to Session']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//dialog[@open]//button[normalize-space()='Proceed to Session']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:36:26 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: dialog[open]'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:36:26 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:36:26 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.evaluate("//div[contains(@class,'fixed') and contains(@class,'top-24')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue' successfully
+
+20-12-2026T02:36:27 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:28 - [MESSAGE][PASSED] - Text of object '' is: '2'
+
+20-12-2026T02:36:28 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-19.png]]
+
+20-12-2026T02:36:29 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S4/S4-KAT-20 Quirk - manual search no-match shows raw common.no_results key; clean patient checks in without any clinical modal" time="30.163" classname="Test Cases/S4/S4-KAT-20 Quirk - manual search no-match shows raw common.no_results key; clean patient checks in without any clinical modal" status="PASSED" tag="CS442">
+         <system-out><![CDATA[20-12-2026T02:36:29 - [TEST_CASE][PASSED] - Test Cases/S4/S4-KAT-20 Quirk - manual search no-match shows raw common.no_results key; clean patient checks in without any clinical modal: Test Cases/S4/S4-KAT-20 Quirk - manual search no-match shows raw common.no_results key; clean patient checks in without any clinical modal
+
+20-12-2026T02:36:29 - [TEST_STEP][PASSED] - S4Cases.run("S4-KAT-20"): Browser is closed
+
+20-12-2026T02:36:29 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T02:36:29 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T02:36:29 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T02:36:30 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T02:36:30 - [MESSAGE][PASSED] - Current window maximized
+
+20-12-2026T02:36:30 - [MESSAGE][INFO] - Quirk: manual search no-match shows raw common.no_results; a clean patient then checks in successfully without any clinical modal.
+
+20-12-2026T02:36:31 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/login' successfully
+
+20-12-2026T02:36:31 - [MESSAGE][PASSED] - Execute JavaScript 'localStorage.clear(); localStorage.setItem('i18nextLng', "en"); localStorage.setItem('accessToken', "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI1YmZjNTI4Y2VlMDI5NzMzZGE5OWEiLCJyb2xlIjoiYWRtaW4iLCJwaG9uZSI6IjAxMDAwMDAwMDAxIiwiaWF0IjoxNzk3NzI2NzQzLCJleHAiOjE3OTc3NTU1NDN9.hKqAW9EBEzkDroSEjpfjbZVatLJlN4WXCc4etgKFk2o"); localStorage.setItem('user', "{\"id\":\"6b25bfc528cee029733da99a\",\"name\":\"Mohamed Salah\",\"phone\":\"01000000001\",\"role\":\"admin\",\"active\":true}"); return true;' successfully
+
+20-12-2026T02:36:32 - [MESSAGE][PASSED] - Navigate to 'http://127.0.0.1:5173/dashboard/checkins' successfully
+
+20-12-2026T02:36:32 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:36:32 - [MESSAGE][PASSED] - Execute JavaScript 'return !!localStorage.getItem('accessToken')' successfully
+
+20-12-2026T02:36:33 - [MESSAGE][PASSED] - Object '' is present
+
+20-12-2026T02:36:33 - [MESSAGE][PASSED] - Execute JavaScript 'return (function(){try{return new URL(window.location.href).pathname;}catch(e){return window.location.href;}})()' successfully
+
+20-12-2026T02:36:33 - [MESSAGE][PASSED] - Execute JavaScript 'document.querySelectorAll('[aria-live="assertive"]').forEach(function(el){ el.style.display='none'; });' successfully
+
+20-12-2026T02:36:34 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:34 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//button[normalize-space()='Manual Search']",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//button[normalize-space()='Manual Search']");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:36:35 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:35 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:35 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:36:36 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:36:37 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:36:39 - [MESSAGE][PASSED] - Keys 'zzzz-no-such-patient-424242' sent to object: ''
+
+20-12-2026T02:36:39 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:36:42 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:36:42 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:36:42 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:36:42 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:36:42 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/session'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:36:43 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:43 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:43 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:36:44 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:36:45 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:36:49 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: div.divide-y > button'. Please recheck the objects properties to make sure the desired element is located. 
+
+20-12-2026T02:36:49 - [MESSAGE][PASSED] - Found web elements by test object 
+
+20-12-2026T02:36:49 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:49 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.querySelector("#search-patient"); if(!el){throw new Error('Element not found: '+"#search-patient");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:36:50 - [MESSAGE][PASSED] - Keys 'CONTROL + a' sent to object: ''
+
+20-12-2026T02:36:51 - [MESSAGE][PASSED] - Keys 'BACK_SPACE + ' sent to object: ''
+
+20-12-2026T02:36:52 - [MESSAGE][PASSED] - Keys '01590723011' sent to object: ''
+
+20-12-2026T02:36:53 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:53 - [MESSAGE][PASSED] - Execute JavaScript '(function(){var el=document.evaluate("//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01590723011')]]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue; if(!el){throw new Error('XPath not found: '+"//div[contains(@class,'divide-y')]/button[.//p[contains(normalize-space(),'01590723011')]]");} el.scrollIntoView({block:'center'}); el.click(); return true;})()' successfully
+
+20-12-2026T02:36:53 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:36:54 - [MESSAGE][PASSED] - Execute JavaScript 'var list=performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p === '/api/checkins');}catch(err){return false;}}); if(!list.length) return 0; var st=list[list.length-1].responseStatus; return (st === undefined || st === null) ? -1 : st;' successfully
+
+20-12-2026T02:36:54 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.evaluate("//div[contains(@class,'fixed') and contains(@class,'top-24')]",document,null,XPathResult.FIRST_ORDERED_NODE_TYPE,null).singleNodeValue' successfully
+
+20-12-2026T02:36:55 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:55 - [MESSAGE][PASSED] - Text of object '' is: 'KAT S4 Clean Checkin 90723-11
+Checked in successfully
+Balance:
+2
+View Profile
+Next Check-in'
+
+20-12-2026T02:36:56 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:56 - [MESSAGE][PASSED] - Text of object '' is: 'KAT S4 Clean Checkin 90723-11
+Checked in successfully
+Balance:
+2
+View Profile
+Next Check-in'
+
+20-12-2026T02:36:56 - [MESSAGE][PASSED] - Execute JavaScript 'return performance.getEntriesByType('resource').filter(function(e){try{var p=new URL(e.name).pathname; return (p.endsWith('/session'));}catch(err){return false;}}).length;' successfully
+
+20-12-2026T02:36:57 - [MESSAGE][PASSED] - Execute JavaScript 'return !!document.querySelector("dialog[open]")' successfully
+
+20-12-2026T02:36:57 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:36:57 - [MESSAGE][PASSED] - Execute JavaScript 'return document.body ? document.body.innerText : ''' successfully
+
+20-12-2026T02:36:57 - [MESSAGE][PASSED] - Object '' is visible
+
+20-12-2026T02:36:58 - [MESSAGE][PASSED] - Text of object '' is: '2'
+
+20-12-2026T02:36:58 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\Users\mosal\AppData\Local\Temp\codo\katalon-evidence\S4\S4-KAT-20.png]]
+
+20-12-2026T02:36:59 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[20-12-2026T02:32:18 - [TEST_SUITE][PASSED] - S4-M2 Doctor Visit Notes & Acknowledgment Gate: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

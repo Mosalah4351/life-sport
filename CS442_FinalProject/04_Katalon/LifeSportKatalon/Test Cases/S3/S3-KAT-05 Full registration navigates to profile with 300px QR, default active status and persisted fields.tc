@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S3-KAT-05 - Full registration navigates to profile with 300px QR, default active status and persisted fields</description>
+   <name>S3-KAT-05 Full registration navigates to profile with 300px QR, default active status and persisted fields</name>
+   <tag>CS442</tag>
+   <comment>S3-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>099f5bb0-04f3-5458-bd33-49b24760f15d</testCaseGuid>
+</TestCaseEntity>

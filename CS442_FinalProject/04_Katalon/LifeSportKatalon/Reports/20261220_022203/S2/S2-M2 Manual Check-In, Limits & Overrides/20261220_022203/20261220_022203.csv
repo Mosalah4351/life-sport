@@ -1,0 +1,32 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+"S2-M2 Manual Check-In, Limits & Overrides",Chrome 159.0.8154.59,"S2-M2 Manual Check-In, Limits & Overrides - 10 Katalon WebUI cases",,20-12-2026 02:22:12,20-12-2026 02:24:51,2m - 39.294s,PASSED
+,,,,,,,
+"Test Cases/S2/S2-KAT-11 Manual search selects a fresh patient, checks in with confirmation card and decrements 3→2",Chrome 159.0.8154.59,"S2-KAT-11 - Manual search selects a fresh patient, checks in with confirmation card and decrements 3→2",CS442,20-12-2026 02:22:12,20-12-2026 02:22:29,17.185s,PASSED
+"S2Cases.run(""S2-KAT-11"")",Chrome 159.0.8154.59,,,20-12-2026 02:22:13,20-12-2026 02:22:29,16.526s,PASSED
+,,,,,,,
+Test Cases/S2/S2-KAT-12 Zero balance patient is blocked with Insufficient balance dialog and unknown search shows no results,Chrome 159.0.8154.59,S2-KAT-12 - Zero balance patient is blocked with Insufficient balance dialog and unknown search shows no results,CS442,20-12-2026 02:22:29,20-12-2026 02:22:44,15.018s,PASSED
+"S2Cases.run(""S2-KAT-12"")",Chrome 159.0.8154.59,,,20-12-2026 02:22:29,20-12-2026 02:22:44,14.969s,PASSED
+,,,,,,,
+Test Cases/S2/S2-KAT-13 Tab toggle exposes QR patient ID input and QR check-in records method qr,Chrome 159.0.8154.59,S2-KAT-13 - Tab toggle exposes QR patient ID input and QR check-in records method qr,CS442,20-12-2026 02:22:44,20-12-2026 02:23:01,17.131s,PASSED
+"S2Cases.run(""S2-KAT-13"")",Chrome 159.0.8154.59,,,20-12-2026 02:22:44,20-12-2026 02:23:01,17.085s,PASSED
+,,,,,,,
+"Test Cases/S2/S2-KAT-14 On-hold warning requires a reason - Cancel leaves balance intact, Confirm override succeeds and audits",Chrome 159.0.8154.59,"S2-KAT-14 - On-hold warning requires a reason: Cancel leaves balance intact, Confirm override succeeds and audits",CS442,20-12-2026 02:23:01,20-12-2026 02:23:21,19.678s,PASSED
+"S2Cases.run(""S2-KAT-14"")",Chrome 159.0.8154.59,,,20-12-2026 02:23:01,20-12-2026 02:23:21,19.633s,PASSED
+,,,,,,,
+"Test Cases/S2/S2-KAT-15 Daily, weekly and monthly limit warnings all render and override audit records all conditions",Chrome 159.0.8154.59,"S2-KAT-15 - Daily, weekly and monthly limit warnings all render and override audit records all conditions",CS442,20-12-2026 02:23:21,20-12-2026 02:23:35,13.652s,PASSED
+"S2Cases.run(""S2-KAT-15"")",Chrome 159.0.8154.59,,,20-12-2026 02:23:21,20-12-2026 02:23:35,13.589s,PASSED
+,,,,,,,
+Test Cases/S2/S2-KAT-16 Duplicate check-in within 5 seconds returns success duplicate without decrement; after 5.2s it decrements,Chrome 159.0.8154.59,S2-KAT-16 - Duplicate check-in within 5 seconds returns success duplicate without decrement; after 5.2s it decrements,CS442,20-12-2026 02:23:35,20-12-2026 02:23:51,16.596s,PASSED
+"S2Cases.run(""S2-KAT-16"")",Chrome 159.0.8154.59,,,20-12-2026 02:23:35,20-12-2026 02:23:51,16.553s,PASSED
+,,,,,,,
+Test Cases/S2/S2-KAT-17 Admin check-in opens Clinical Requirements modal with clinical note and proceeds to session,Chrome 159.0.8154.59,S2-KAT-17 - Admin check-in opens Clinical Requirements modal with clinical note and proceeds to session,CS442,20-12-2026 02:23:51,20-12-2026 02:24:04,12.966s,PASSED
+"S2Cases.run(""S2-KAT-17"")",Chrome 159.0.8154.59,,,20-12-2026 02:23:51,20-12-2026 02:24:04,12.917s,PASSED
+,,,,,,,
+"Test Cases/S2/S2-KAT-18 Unread doctor note blocks admin check-in until acknowledged, then Proceed and re-check-in succeed",Chrome 159.0.8154.59,"S2-KAT-18 - Unread doctor note blocks admin check-in until acknowledged, then Proceed and re-check-in succeed",CS442,20-12-2026 02:24:04,20-12-2026 02:24:21,16.854s,PASSED
+"S2Cases.run(""S2-KAT-18"")",Chrome 159.0.8154.59,,,20-12-2026 02:24:04,20-12-2026 02:24:21,16.813s,PASSED
+,,,,,,,
+Test Cases/S2/S2-KAT-19 Invalid and unknown patient IDs entered in QR ID field show Error modal and Retry resets the page,Chrome 159.0.8154.59,S2-KAT-19 - Invalid and unknown patient IDs entered in QR ID field show Error modal and Retry resets the page,CS442,20-12-2026 02:24:21,20-12-2026 02:24:35,13.935s,PASSED
+"S2Cases.run(""S2-KAT-19"")",Chrome 159.0.8154.59,,,20-12-2026 02:24:21,20-12-2026 02:24:35,13.898s,PASSED
+,,,,,,,
+Test Cases/S2/S2-KAT-20 Check-in below the daily limit after guard window succeeds without warning dialog,Chrome 159.0.8154.59,S2-KAT-20 - Check-in below the daily limit after guard window succeeds without warning dialog,CS442,20-12-2026 02:24:35,20-12-2026 02:24:51,15.861s,PASSED
+"S2Cases.run(""S2-KAT-20"")",Chrome 159.0.8154.59,,,20-12-2026 02:24:35,20-12-2026 02:24:51,15.821s,PASSED

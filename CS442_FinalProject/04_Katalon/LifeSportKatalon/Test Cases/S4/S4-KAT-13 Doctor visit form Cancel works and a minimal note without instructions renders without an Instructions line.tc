@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S4-KAT-13 - Doctor visit form Cancel works and a minimal note without instructions renders without an Instructions line</description>
+   <name>S4-KAT-13 Doctor visit form Cancel works and a minimal note without instructions renders without an Instructions line</name>
+   <tag>CS442</tag>
+   <comment>S4-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4fcd46ad-88b9-5d08-b07d-9f02ec2b3076</testCaseGuid>
+</TestCaseEntity>

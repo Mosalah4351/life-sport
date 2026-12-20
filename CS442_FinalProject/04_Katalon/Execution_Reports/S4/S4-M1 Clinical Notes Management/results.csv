@@ -1,0 +1,32 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+S4-M1 Clinical Notes Management,Chrome 159.0.8154.59,S4-M1 Clinical Notes Management - 10 Katalon WebUI cases,,20-12-2026 02:29:18,20-12-2026 02:31:15,1m - 57.348s,PASSED
+,,,,,,,
+Test Cases/S4/S4-KAT-01 Admin patient profile shows Clinical Notes empty state and Add -Cancel form toggle,Chrome 159.0.8154.59,S4-KAT-01 - Admin patient profile shows Clinical Notes empty state and Add/Cancel form toggle,CS442,20-12-2026 02:29:18,20-12-2026 02:29:40,22.003s,PASSED
+"S4Cases.run(""S4-KAT-01"")",Chrome 159.0.8154.59,,,20-12-2026 02:29:19,20-12-2026 02:29:40,21.524s,PASSED
+,,,,,,,
+Test Cases/S4/S4-KAT-02 Physio adds a default-severity clinical note and it renders with an Information badge,Chrome 159.0.8154.59,S4-KAT-02 - Physio adds a default-severity clinical note and it renders with an Information badge,CS442,20-12-2026 02:29:40,20-12-2026 02:29:50,10.019s,PASSED
+"S4Cases.run(""S4-KAT-02"")",Chrome 159.0.8154.59,,,20-12-2026 02:29:40,20-12-2026 02:29:50,9.975s,PASSED
+,,,,,,,
+Test Cases/S4/S4-KAT-03 Admin adds warning and critical notes and both render with their severity badges,Chrome 159.0.8154.59,S4-KAT-03 - Admin adds warning and critical notes and both render with their severity badges,CS442,20-12-2026 02:29:50,20-12-2026 02:30:05,14.604s,PASSED
+"S4Cases.run(""S4-KAT-03"")",Chrome 159.0.8154.59,,,20-12-2026 02:29:50,20-12-2026 02:30:05,14.566s,PASSED
+,,,,,,,
+Test Cases/S4/S4-KAT-04 Empty clinical note body is blocked silently client-side with no request and no error,Chrome 159.0.8154.59,S4-KAT-04 - Empty clinical note body is blocked silently client-side with no request and no error,CS442,20-12-2026 02:30:05,20-12-2026 02:30:18,12.765s,PASSED
+"S4Cases.run(""S4-KAT-04"")",Chrome 159.0.8154.59,,,20-12-2026 02:30:05,20-12-2026 02:30:18,12.732s,PASSED
+,,,,,,,
+Test Cases/S4/S4-KAT-05 Quirk - whitespace-only clinical note body is accepted and saved as spaces,Chrome 159.0.8154.59,S4-KAT-05 - Quirk: whitespace-only clinical note body is accepted and saved as spaces,CS442,20-12-2026 02:30:18,20-12-2026 02:30:26,8.542s,PASSED
+"S4Cases.run(""S4-KAT-05"")",Chrome 159.0.8154.59,,,20-12-2026 02:30:18,20-12-2026 02:30:26,8.502s,PASSED
+,,,,,,,
+Test Cases/S4/S4-KAT-06 Quirk - Cancel retains clinical note draft body and severity when the form is reopened,Chrome 159.0.8154.59,S4-KAT-06 - Quirk: Cancel retains clinical note draft body and severity when the form is reopened,CS442,20-12-2026 02:30:26,20-12-2026 02:30:35,9.285s,PASSED
+"S4Cases.run(""S4-KAT-06"")",Chrome 159.0.8154.59,,,20-12-2026 02:30:26,20-12-2026 02:30:35,9.243s,PASSED
+,,,,,,,
+Test Cases/S4/S4-KAT-07 Deactivated clinical notes are hidden in the UI while active notes remain visible,Chrome 159.0.8154.59,S4-KAT-07 - Deactivated clinical notes are hidden in the UI while active notes remain visible,CS442,20-12-2026 02:30:35,20-12-2026 02:30:44,8.461s,PASSED
+"S4Cases.run(""S4-KAT-07"")",Chrome 159.0.8154.59,,,20-12-2026 02:30:35,20-12-2026 02:30:44,8.430s,PASSED
+,,,,,,,
+"Test Cases/S4/S4-KAT-08 Receptionist patient profile hides Clinical Notes, Doctor Visit Notes and Treatment Program cards",Chrome 159.0.8154.59,"S4-KAT-08 - Receptionist patient profile hides Clinical Notes, Doctor Visit Notes and Treatment Program cards",CS442,20-12-2026 02:30:44,20-12-2026 02:30:49,5.349s,PASSED
+"S4Cases.run(""S4-KAT-08"")",Chrome 159.0.8154.59,,,20-12-2026 02:30:44,20-12-2026 02:30:49,5.319s,PASSED
+,,,,,,,
+Test Cases/S4/S4-KAT-09 Admin adds two treatment modalities via UI and view mode lists them with durations,Chrome 159.0.8154.59,S4-KAT-09 - Admin adds two treatment modalities via UI and view mode lists them with durations,CS442,20-12-2026 02:30:49,20-12-2026 02:31:02,12.672s,PASSED
+"S4Cases.run(""S4-KAT-09"")",Chrome 159.0.8154.59,,,20-12-2026 02:30:49,20-12-2026 02:31:02,12.638s,PASSED
+,,,,,,,
+Test Cases/S4/S4-KAT-10 Invalid treatment modality or zero duration is rejected silently; a valid edit then saves,Chrome 159.0.8154.59,S4-KAT-10 - Invalid treatment modality or zero duration is rejected silently; a valid edit then saves,CS442,20-12-2026 02:31:02,20-12-2026 02:31:15,13.287s,PASSED
+"S4Cases.run(""S4-KAT-10"")",Chrome 159.0.8154.59,,,20-12-2026 02:31:02,20-12-2026 02:31:15,13.255s,PASSED

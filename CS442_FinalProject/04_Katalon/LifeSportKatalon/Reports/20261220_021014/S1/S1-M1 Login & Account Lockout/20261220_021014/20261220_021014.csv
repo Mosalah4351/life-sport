@@ -1,0 +1,32 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+S1-M1 Login & Account Lockout,Chrome 159.0.8154.59,S1-M1 Login & Account Lockout - 10 Katalon WebUI cases,,20-12-2026 02:10:25,20-12-2026 02:12:25,2m - 0.589s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-01 Admin login lands on Operations Center with stored session,Chrome 159.0.8154.59,S1-KAT-01 - Admin login lands on Operations Center with stored session,CS442,20-12-2026 02:10:25,20-12-2026 02:10:41,15.484s,PASSED
+"S1Cases.run(""S1-KAT-01"")",Chrome 159.0.8154.59,,,20-12-2026 02:10:26,20-12-2026 02:10:41,14.829s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-02 Receptionist login lands on Check In page,Chrome 159.0.8154.59,S1-KAT-02 - Receptionist login lands on Check In page,CS442,20-12-2026 02:10:41,20-12-2026 02:10:53,11.853s,PASSED
+"S1Cases.run(""S1-KAT-02"")",Chrome 159.0.8154.59,,,20-12-2026 02:10:41,20-12-2026 02:10:53,11.800s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-03 Physio login lands on Clinical Management and has no Check-in nav,Chrome 159.0.8154.59,S1-KAT-03 - Physio login lands on Clinical Management and has no Check-in nav,CS442,20-12-2026 02:10:53,20-12-2026 02:11:04,11.416s,PASSED
+"S1Cases.run(""S1-KAT-03"")",Chrome 159.0.8154.59,,,20-12-2026 02:10:53,20-12-2026 02:11:04,11.368s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-04 Patient login lands on read-only portal without alert bell,Chrome 159.0.8154.59,S1-KAT-04 - Patient login lands on read-only portal without alert bell,CS442,20-12-2026 02:11:04,20-12-2026 02:11:15,11.077s,PASSED
+"S1Cases.run(""S1-KAT-04"")",Chrome 159.0.8154.59,,,20-12-2026 02:11:04,20-12-2026 02:11:15,11.031s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-05 Login submit enablement and password visibility toggle,Chrome 159.0.8154.59,S1-KAT-05 - Login submit enablement and password visibility toggle,CS442,20-12-2026 02:11:15,20-12-2026 02:11:24,9.232s,PASSED
+"S1Cases.run(""S1-KAT-05"")",Chrome 159.0.8154.59,,,20-12-2026 02:11:15,20-12-2026 02:11:24,9.181s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-06 Wrong password and unregistered phone show the generic error,Chrome 159.0.8154.59,S1-KAT-06 - Wrong password and unregistered phone show the generic error,CS442,20-12-2026 02:11:24,20-12-2026 02:11:35,10.479s,PASSED
+"S1Cases.run(""S1-KAT-06"")",Chrome 159.0.8154.59,,,20-12-2026 02:11:24,20-12-2026 02:11:35,10.435s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-07 Invalid phone formats are rejected with generic error,Chrome 159.0.8154.59,S1-KAT-07 - Invalid phone formats are rejected with generic error,CS442,20-12-2026 02:11:35,20-12-2026 02:11:48,13.258s,PASSED
+"S1Cases.run(""S1-KAT-07"")",Chrome 159.0.8154.59,,,20-12-2026 02:11:35,20-12-2026 02:11:48,13.212s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-08 Five wrong passwords lock a disposable account,Chrome 159.0.8154.59,S1-KAT-08 - Five wrong passwords lock a disposable account,CS442,20-12-2026 02:11:48,20-12-2026 02:12:10,22.142s,PASSED
+"S1Cases.run(""S1-KAT-08"")",Chrome 159.0.8154.59,,,20-12-2026 02:11:48,20-12-2026 02:12:10,22.096s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-09 Deactivated account is refused with inactive message,Chrome 159.0.8154.59,S1-KAT-09 - Deactivated account is refused with inactive message,CS442,20-12-2026 02:12:10,20-12-2026 02:12:18,7.570s,PASSED
+"S1Cases.run(""S1-KAT-09"")",Chrome 159.0.8154.59,,,20-12-2026 02:12:10,20-12-2026 02:12:18,7.527s,PASSED
+,,,,,,,
+Test Cases/S1/S1-KAT-10 Arabic RTL default switches live to English,Chrome 159.0.8154.59,S1-KAT-10 - Arabic RTL default switches live to English,CS442,20-12-2026 02:12:18,20-12-2026 02:12:25,7.605s,PASSED
+"S1Cases.run(""S1-KAT-10"")",Chrome 159.0.8154.59,,,20-12-2026 02:12:18,20-12-2026 02:12:25,7.553s,PASSED

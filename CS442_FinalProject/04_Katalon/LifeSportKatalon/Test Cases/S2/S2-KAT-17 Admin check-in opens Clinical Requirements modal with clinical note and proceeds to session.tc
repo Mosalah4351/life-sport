@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-17 - Admin check-in opens Clinical Requirements modal with clinical note and proceeds to session</description>
+   <name>S2-KAT-17 Admin check-in opens Clinical Requirements modal with clinical note and proceeds to session</name>
+   <tag>CS442</tag>
+   <comment>S2-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>04fdf890-03aa-5cf4-8bd8-bbd5020df474</testCaseGuid>
+</TestCaseEntity>

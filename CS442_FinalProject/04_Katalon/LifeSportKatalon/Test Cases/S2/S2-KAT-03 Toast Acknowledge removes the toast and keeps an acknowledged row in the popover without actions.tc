@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-03 - Toast Acknowledge removes the toast and keeps an acknowledged row in the popover without actions</description>
+   <name>S2-KAT-03 Toast Acknowledge removes the toast and keeps an acknowledged row in the popover without actions</name>
+   <tag>CS442</tag>
+   <comment>S2-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>696a3377-9797-5fb9-8ac4-5bec3d48ff67</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-01 - Admin bell shows active alert badge, opens Notifications popover and clears badge on click</description>
+   <name>S2-KAT-01 Admin bell shows active alert badge, opens Notifications popover and clears badge on click</name>
+   <tag>CS442</tag>
+   <comment>S2-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0e1816dc-54c5-58e9-ba1b-b794d9cb83a8</testCaseGuid>
+</TestCaseEntity>

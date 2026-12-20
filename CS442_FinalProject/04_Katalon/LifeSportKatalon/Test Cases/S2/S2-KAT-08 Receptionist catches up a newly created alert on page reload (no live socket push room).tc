@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-08 - Receptionist catches up a newly created alert on page reload (no live socket push room)</description>
+   <name>S2-KAT-08 Receptionist catches up a newly created alert on page reload (no live socket push room)</name>
+   <tag>CS442</tag>
+   <comment>S2-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d01e6be9-c544-5777-aae5-47d3629fca39</testCaseGuid>
+</TestCaseEntity>

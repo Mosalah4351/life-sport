@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S3-KAT-18 - Inactive tab maps to discharged and shows only inactive patients</description>
+   <name>S3-KAT-18 Inactive tab maps to discharged and shows only inactive patients</name>
+   <tag>CS442</tag>
+   <comment>S3-M2</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>426e4a1f-d3db-5014-ae7e-e67aac422a3a</testCaseGuid>
+</TestCaseEntity>

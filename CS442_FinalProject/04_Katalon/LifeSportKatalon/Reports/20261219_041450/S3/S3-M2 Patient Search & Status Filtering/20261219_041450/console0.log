@@ -1,0 +1,134 @@
+[0.021s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "groovy.lang.GroovyClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-19 04:14:57.719 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\mosal\AppData\Local\Temp\codo\katalon\Katalon_Studio_Windows_64-11.8.0\configuration\org.eclipse.osgi\174\0\.cp\resources\logback\logback-execution.xml
+2026-12-19 04:14:57.723 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: D:\construction quality project\cs442\submission\04_Katalon\LifeSportKatalon\Include\config\log.properties
+2026-12-19 04:14:58.781 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/S3/S3-M2 Patient Search & Status Filtering
+2026-12-19 04:14:59.012 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Mohamed Salah Mohamed Saied
+2026-12-19 04:14:59.016 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = LifeSportKatalon
+2026-12-19 04:14:59.019 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = mosal - host.docker.internal
+2026-12-19 04:14:59.021 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-19 04:14:59.022 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.11
+2026-12-19 04:14:59.024 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.8.0
+2026-12-19 04:14:59.393 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:14:59.394 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-11 Patients list renders controls -stats and our fixture row with all table columns
+2026-12-19 04:15:00.063 DEBUG d our fixture row with all table columns - 1: S3Cases.run("S3-KAT-11")
+2026-12-19 04:15:00.855 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:15:00.890 WARN  c.k.k.core.webui.driver.DriverFactory    - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+2026-12-19 04:15:00.988 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:15:04.560 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 209eb233fa4e33ad92c493a83ac753b3
+2026-12-19 04:15:04.567 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:15:04.569 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:15:04.572 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:15:04.593 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:15:04.906 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M2: Patients list renders controls/stats and our fixture row with all table columns.
+2026-12-19 04:15:20.310 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-11 Patients list renders controls -stats and our fixture row with all table columns
+2026-12-19 04:15:20.325 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:15:20.325 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-12 Name search is case-insensitive substring
+2026-12-19 04:15:20.393 DEBUG ame search is case-insensitive substring - 1: S3Cases.run("S3-KAT-12")
+2026-12-19 04:15:20.400 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:15:20.410 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:15:22.288 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 1d0dd3ad233ba47c51b37ab1f70e08a4
+2026-12-19 04:15:22.290 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:15:22.292 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:15:22.292 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:15:22.294 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:15:22.429 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M2: Name search is case-insensitive substring.
+2026-12-19 04:15:36.869 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-12 Name search is case-insensitive substring
+2026-12-19 04:15:36.878 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:15:36.878 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-13 Phone search matches full number and partial digits
+2026-12-19 04:15:36.943 DEBUG h matches full number and partial digits - 1: S3Cases.run("S3-KAT-13")
+2026-12-19 04:15:36.947 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:15:36.950 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:15:38.493 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 745708fdd34902d7753647da3b7fd0b9
+2026-12-19 04:15:38.498 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:15:38.501 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:15:38.505 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:15:38.507 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:15:38.633 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M2: Phone search matches full number and partial digits.
+2026-12-19 04:15:50.704 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-13 Phone search matches full number and partial digits
+2026-12-19 04:15:50.709 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:15:50.709 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-14 Regex metacharacters in search are treated literally
+2026-12-19 04:15:50.765 DEBUG aracters in search are treated literally - 1: S3Cases.run("S3-KAT-14")
+2026-12-19 04:15:50.769 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:15:50.772 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:15:52.275 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 6f35cd18b8b23c58c7f605fb95d03641
+2026-12-19 04:15:52.276 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:15:52.278 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:15:52.280 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:15:52.282 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:15:52.388 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M2: Regex metacharacters in search are treated literally.
+2026-12-19 04:16:06.735 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-14 Regex metacharacters in search are treated literally
+2026-12-19 04:16:06.740 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:16:06.740 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-15 Search is not trimmed for whitespace and does not match non-name -phone fields
+2026-12-19 04:16:06.789 DEBUG nd does not match non-name -phone fields - 1: S3Cases.run("S3-KAT-15")
+2026-12-19 04:16:06.793 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:16:06.797 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:16:08.160 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 9e6d43de39f9702a4035005d3c59a04b
+2026-12-19 04:16:08.161 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:16:08.161 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:16:08.162 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:16:08.163 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:16:08.259 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M2: Search is not trimmed for whitespace and does not match non-name/phone fields.
+2026-12-19 04:16:23.907 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-15 Search is not trimmed for whitespace and does not match non-name -phone fields
+2026-12-19 04:16:23.911 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:16:23.912 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-16 Active tab shows only active patients and includes our active fixtures
+2026-12-19 04:16:23.967 DEBUG atients and includes our active fixtures - 1: S3Cases.run("S3-KAT-16")
+2026-12-19 04:16:23.975 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:16:23.980 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:16:25.488 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 2b51c971dee95341e9f17c38c6f8c9d0
+2026-12-19 04:16:25.489 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:16:25.490 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:16:25.491 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:16:25.491 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:16:25.590 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M2: Active tab shows only active patients and includes our active fixtures.
+2026-12-19 04:16:33.784 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-16 Active tab shows only active patients and includes our active fixtures
+2026-12-19 04:16:33.787 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:16:33.788 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-17 Suspended tab maps to on_hold and shows only suspended patients
+2026-12-19 04:16:33.824 DEBUG n_hold and shows only suspended patients - 1: S3Cases.run("S3-KAT-17")
+2026-12-19 04:16:33.826 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:16:33.834 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:16:35.270 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 5e480ae4e18dd2ec28f7215b8f8e26a8
+2026-12-19 04:16:35.271 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:16:35.272 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:16:35.272 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:16:35.274 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:16:35.384 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M2: Suspended tab maps to on_hold and shows only suspended patients.
+2026-12-19 04:16:41.682 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-17 Suspended tab maps to on_hold and shows only suspended patients
+2026-12-19 04:16:41.685 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:16:41.686 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-18 Inactive tab maps to discharged and shows only inactive patients
+2026-12-19 04:16:41.713 DEBUG charged and shows only inactive patients - 1: S3Cases.run("S3-KAT-18")
+2026-12-19 04:16:41.715 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:16:41.718 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:16:43.220 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 7464bfaa449be0319201fead07be43dd
+2026-12-19 04:16:43.223 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:16:43.224 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:16:43.226 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:16:43.227 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:16:43.321 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M2: Inactive tab maps to discharged and shows only inactive patients.
+2026-12-19 04:16:49.213 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-18 Inactive tab maps to discharged and shows only inactive patients
+2026-12-19 04:16:49.224 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:16:49.224 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-19 Search text and status tab combine with AND semantics
+2026-12-19 04:16:49.258 DEBUG nd status tab combine with AND semantics - 1: S3Cases.run("S3-KAT-19")
+2026-12-19 04:16:49.260 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:16:49.263 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:16:50.603 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = b050ec8c50c298fb088a0508f814506e
+2026-12-19 04:16:50.604 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:16:50.606 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:16:50.607 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:16:50.609 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:16:50.714 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M2: Search text and status tab combine with AND semantics.
+2026-12-19 04:17:02.721 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-19 Search text and status tab combine with AND semantics
+2026-12-19 04:17:02.727 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 04:17:02.727 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S3/S3-KAT-20 Unknown search shows empty state and the clear button resets the search
+2026-12-19 04:17:02.750 DEBUG e and the clear button resets the search - 1: S3Cases.run("S3-KAT-20")
+2026-12-19 04:17:02.752 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-19 04:17:02.756 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 04:17:04.118 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = f2c0ece5545df49f2e8ccfa91c510016
+2026-12-19 04:17:04.119 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.59
+2026-12-19 04:17:04.120 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 04:17:04.121 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 04:17:04.126 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 04:17:04.227 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - S3-M2: Unknown search shows empty state and the clear button resets the search.
+2026-12-19 04:17:17.324 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S3/S3-KAT-20 Unknown search shows empty state and the clear button resets the search
+2026-12-19 04:17:17.394 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-19 04:17:17.394 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/S3/S3-M2 Patient Search & Status Filtering
+2026-12-19 04:17:17.394 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

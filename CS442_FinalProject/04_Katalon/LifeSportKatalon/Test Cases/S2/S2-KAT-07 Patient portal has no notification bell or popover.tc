@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>S2-KAT-07 - Patient portal has no notification bell or popover</description>
+   <name>S2-KAT-07 Patient portal has no notification bell or popover</name>
+   <tag>CS442</tag>
+   <comment>S2-M1</comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b95bfd5c-1687-5a4f-a43a-25df806bd792</testCaseGuid>
+</TestCaseEntity>
